@@ -1,0 +1,370 @@
+{
+ "kumana": {
+  "intro": "Sri Lanka's best-known bird park, where mangrove-fringed lagoons south of Arugam Bay draw nesting waterbirds and far fewer jeeps than Yala.",
+  "desc": [
+   "Kumana National Park lies at the far south-eastern corner of the island, beyond Panama and Okanda, and was once known as Yala East. It shares its wildlife with neighbouring Yala but sees only a fraction of the visitors. The heart of the park is Kumana Villu, a mangrove swamp where painted storks, pelicans, spoonbills and herons gather to nest.",
+   "Safaris are by jeep, usually arranged in Arugam Bay or Panama, and follow sandy tracks past lagoons, open plains and scrub jungle. Expect waterbirds, crocodiles, elephants and deer; leopards live here but sightings are a matter of luck. There are no shops or fuel beyond Panama, so carry water and set off early, when the animals are most active and the heat is kinder."
+  ],
+  "highlights": ["Kumana Villu mangrove swamp", "Nesting colonies of storks and pelicans", "Okanda Devalaya near the park entrance", "Coastal lagoons and open plains"],
+  "todo": ["Take a morning or late-afternoon jeep safari", "Watch nesting waterbirds at Kumana Villu", "Look for elephants and crocodiles around the lagoons", "Stop at the Okanda shrine by the entrance"],
+  "activities": ["Safari", "Birdwatching", "Wildlife watching", "Photography"],
+  "best": "Roughly April to July, the dry months when waterbirds nest",
+  "duration": "Half a day",
+  "travel": "Drive south from Arugam Bay through Panama to the park entrance at Okanda. The last stretch is a rough unsealed road, so most visitors come by safari jeep.",
+  "tips": ["Bring binoculars, as many nesting birds are seen from a distance", "Carry plenty of water and snacks; there is nothing to buy near the park", "Stay in the jeep and keep noise down around nesting colonies"],
+  "access": null,
+  "region": "East Coast"
+ },
+ "bundala": {
+  "intro": "A coastal wetland of lagoons, salt pans and dunes near Hambantota, protected as a Ramsar site for its wintering waterbirds.",
+  "desc": [
+   "Bundala National Park is an internationally important wintering ground for migratory waterbirds and was the first wetland in Sri Lanka to be declared a Ramsar site. Close to two hundred bird species have been recorded across its shallow lagoons, salt pans, thorny scrub and sand dunes. UNESCO also lists it as a biosphere reserve, and it is far quieter than nearby Yala.",
+   "A jeep safari here moves slowly from one lagoon edge to the next, with storks, pelicans, waders and ducks feeding in the shallows and crocodiles basking on the banks. A few elephants, monkeys and deer are often seen too. Flamingo numbers vary greatly from year to year, so treat them as a bonus. The landscape is open and bright, so sun protection matters."
+  ],
+  "highlights": ["Brackish lagoons and salt pans", "Migratory waders and waterbirds", "Mugger and saltwater crocodiles", "Coastal sand dunes"],
+  "todo": ["Take an early-morning jeep safari", "Scan the lagoons for migrant waders with binoculars", "Watch crocodiles along the lagoon banks", "Photograph the dunes and wetlands in soft light"],
+  "activities": ["Safari", "Birdwatching", "Wildlife watching", "Photography"],
+  "best": "September to March, when migratory birds are present",
+  "duration": "Half a day",
+  "travel": "The park entrance is just off the main coast road between Hambantota and Tissamaharama. Safari jeeps can be arranged in either town.",
+  "tips": ["Go at dawn for the most bird activity and cooler air", "Bring binoculars, a hat and sunscreen; there is little shade", "Ask for a tracker or driver who knows birds well"],
+  "access": null,
+  "region": "South East"
+ },
+ "gal-oya": {
+  "intro": "The one national park in Sri Lanka explored by boat, with elephants that swim between islands on the country's largest reservoir.",
+  "desc": [
+   "Gal Oya National Park was established in 1954 as the catchment for Senanayake Samudraya, the largest reservoir in Sri Lanka, created by damming the Gal Oya at Inginiyagala. Forested hills surround a wide sheet of water dotted with islands. What sets it apart is the boat safari: elephants here are known for swimming from island to island in search of fresh grass.",
+   "Boat trips leave from Inginiyagala and cruise quietly along the shore and past rocky islets where cormorants and other waterbirds roost. Elephants can be seen throughout the year, though a swimming herd is never guaranteed. The park is remote and lightly visited, so there are few facilities. Jeep safaris and guided walks on the park fringes are also offered by local lodges."
+  ],
+  "highlights": ["Boat safaris on Senanayake Samudraya", "Swimming elephants", "Bird-covered rocky islets", "Forested hills around the reservoir"],
+  "todo": ["Take a boat safari from Inginiyagala", "Watch for elephants feeding along the shoreline", "Spot waterbirds and raptors from the boat", "Add a jeep safari in the forest"],
+  "activities": ["Boating", "Safari", "Wildlife watching", "Birdwatching", "Photography"],
+  "best": "Elephants are seen all year; March to July is generally considered best for boat safaris",
+  "duration": "Half a day",
+  "travel": "Inginiyagala is a short drive from Ampara town, the nearest centre with buses and shops. Boat safaris start from the jetty beside the dam.",
+  "tips": ["Book the boat in advance where possible, as boats are limited", "Wear a hat and sunscreen; the open water reflects strong sun", "Keep a respectful distance from elephants in the water"],
+  "access": null,
+  "region": "East Coast"
+ },
+ "wasgamuwa": {
+  "intro": "A quiet dry-zone park between two rivers where large elephant herds roam without the jeep queues of better-known reserves.",
+  "desc": [
+   "Wasgamuwa National Park spreads across the Matale and Polonnaruwa districts and was declared in 1984 as a refuge for animals displaced by the Mahaweli Development Project. It is one of the places where Sri Lankan elephants can be seen in large herds. Its name comes from Walas Gamuwa, the wood of the sloth bear, although the bears themselves are shy and rarely seen.",
+   "A jeep safari from the Handungamuwa entrance passes through dry forest, open grassland and old reservoirs, with elephants, deer, water buffalo, crocodiles and plenty of birdlife along the way. Visitor numbers are low, so you may have a herd to yourself. The park is far from the main tourist circuit, with simple facilities, so arrange a jeep and accommodation ahead."
+  ],
+  "highlights": ["Large elephant herds", "Riverine forest along the Mahaweli", "Dry-zone birdlife", "Uncrowded safari tracks"],
+  "todo": ["Take a jeep safari at dawn or late afternoon", "Watch elephant herds on the open plains", "Look for crocodiles and waterbirds at the tanks", "Listen for peafowl and hornbills in the forest"],
+  "activities": ["Safari", "Wildlife watching", "Birdwatching", "Photography"],
+  "best": null,
+  "duration": "Half a day",
+  "travel": "Usually reached by road from Kandy via Hasalaka, or from the Dambulla and Polonnaruwa side via Wilgamuwa. The entrance is at Handungamuwa.",
+  "tips": ["Arrange your safari jeep in advance, as few wait at the gate", "Carry water and snacks for the drive in and out", "Give elephants space and let the driver judge the distance"],
+  "access": null,
+  "region": "Cultural Triangle"
+ },
+ "maduru-oya": {
+  "intro": "A remote elephant sanctuary around the Maduru Oya Reservoir, also home to a community of the indigenous Vedda people.",
+  "desc": [
+   "Maduru Oya National Park was designated in 1983 under the Mahaweli development project to give wildlife, elephants in particular, a sanctuary and to protect the catchments of five reservoirs. It is one of the least visited parks in the country. A community of Vedda people, the indigenous group of Sri Lanka, lives within the park boundary at Henanigala.",
+   "Jeep safaris follow the reservoir shores and grasslands, where elephant herds come to feed and drink, along with deer, buffalo and many waterbirds. The scenery is wide and open, with rocky outcrops beyond the water. Few jeeps operate here and facilities are basic, so plan transport beforehand and bring everything you need for the day."
+  ],
+  "highlights": ["Maduru Oya Reservoir", "Elephant herds on the reservoir grasslands", "Vedda community at Henanigala", "Waterbirds along the shoreline"],
+  "todo": ["Take a jeep safari along the reservoir edge", "Watch elephants gather in the late afternoon", "Look for waterbirds and raptors over the water"],
+  "activities": ["Safari", "Wildlife watching", "Birdwatching", "Photography"],
+  "best": null,
+  "duration": "Half a day",
+  "travel": null,
+  "tips": ["Organise a jeep before you arrive, as few are available locally", "Carry water, food and sun protection", "Ask permission before photographing Vedda people or their homes"],
+  "access": null,
+  "region": "East Coast"
+ },
+ "horton-plains": {
+  "intro": "A cool, windswept plateau of grassland and cloud forest above 2,000 metres, walked on a loop trail to World's End and Baker's Falls.",
+  "desc": [
+   "Horton Plains National Park sits high in the central highlands at over 2,000 metres, a landscape of montane grassland and cloud forest unlike anywhere else on the island. Three major rivers, the Mahaweli, Kelani and Walawe, rise here. Many of its plants and birds are found only in Sri Lanka, and herds of sambar deer graze in the open.",
+   "Unlike most national parks, this one is explored on foot. A circular trail from the visitor centre leads across the plains to the cliff edge at World's End and on to Baker's Falls. Mornings are cold and mist usually hides the view by mid-morning, so an early start is essential. Bags are checked at the gate for plastic and litter."
+  ],
+  "highlights": ["World's End escarpment", "Mini World's End", "Baker's Falls", "Montane grassland and cloud forest", "Sambar deer herds"],
+  "todo": ["Walk the circular trail from the visitor centre", "Reach World's End before the mist rolls in", "Pause at Baker's Falls", "Look for sambar deer and highland endemic birds"],
+  "activities": ["Hiking", "Trekking", "Birdwatching", "Wildlife watching", "Photography"],
+  "best": "January to March, with the clearest views early in the morning",
+  "duration": "Half a day",
+  "travel": "Reached by road from Nuwara Eliya via Pattipola, or from Ohiya on the Haputale side. Both Pattipola and Ohiya have railway stations, with a taxi or tuk-tuk needed for the climb to the park.",
+  "tips": ["Arrive at the gate around sunrise for clear views at World's End", "Dress in warm layers; it is cold and windy at dawn", "Do not feed the sambar deer or leave the marked trail"],
+  "access": "The circular trail is several kilometres long on uneven, rocky and sometimes muddy paths; it is not suitable for wheelchairs.",
+  "region": "Hill Country"
+ },
+ "sinharaja": {
+  "intro": "Sri Lanka's great lowland rainforest and a UNESCO World Heritage Site, walked with a guide in search of endemic birds, reptiles and trees.",
+  "desc": [
+   "Sinharaja Forest Reserve is the largest surviving tract of primary lowland rainforest in Sri Lanka and a UNESCO World Heritage Site. Its tall, dense canopy shelters an exceptional share of the island's endemic trees, birds, amphibians and butterflies. Visits are on foot only, which makes it a very different experience from the jeep safaris of the dry-zone parks.",
+   "From the Kudawa entrance, guided walks follow forest trails where mixed flocks of birds move through the canopy, often including the Sri Lanka blue magpie and red-faced malkoha. Lizards, frogs and giant squirrels are common sightings; large mammals are not. Longer treks climb to viewpoints such as Mulawella. It rains often, the paths are slippery and leeches are plentiful, so come prepared."
+  ],
+  "highlights": ["Primary lowland rainforest", "Mixed-species bird flocks", "Sri Lanka blue magpie and other endemics", "Mulawella peak trail", "Forest streams and giant trees"],
+  "todo": ["Walk the forest trails with a local guide", "Watch for mixed feeding flocks of endemic birds", "Trek to the Mulawella viewpoint", "Look for lizards, frogs and butterflies along the path"],
+  "activities": ["Trekking", "Hiking", "Birdwatching", "Wildlife watching", "Photography"],
+  "best": "January to April and August to September, the drier spells",
+  "duration": "Half a day to a full day",
+  "travel": "The Kudawa entrance is reached by road through Kalawana, coming from Ratnapura or from the west coast via Matugama. The final stretch is narrow, and there is no railway nearby.",
+  "tips": ["Wear leech socks or long socks tucked over trousers", "Bring a rain jacket and shoes with good grip", "Start early, when the birds are most active"],
+  "access": "Visits are on foot along uneven, often wet and slippery forest trails.",
+  "region": "Sabaragamuwa"
+ },
+ "kanneliya": {
+  "intro": "A rainforest reserve inland from Galle with shaded trails, clear streams and small waterfalls, and far fewer visitors than Sinharaja.",
+  "desc": [
+   "Kanneliya is part of the Kanneliya-Dediyagala-Nakiyadeniya forest complex, a UNESCO biosphere reserve and the last large rainforest in Sri Lanka other than Sinharaja. It is counted among the floristically richest areas in South Asia and feeds two of the south's main rivers, the Gin and the Nilwala. Its closeness to Galle makes it an easy rainforest day out from the coast.",
+   "Guided walks from the entrance follow a broad track and narrower side paths through tall forest to streams, bathing spots and waterfalls such as Anagimala Ella and Narangas Ella. Birds, butterflies, lizards and the occasional monkey are the usual sightings. The forest is humid and wet for much of the year, so expect muddy ground and leeches, and carry drinking water."
+  ],
+  "highlights": ["Anagimala Ella waterfall", "Narangas Ella waterfall", "Lowland rainforest trails", "Forest streams and natural pools", "Endemic birds and butterflies"],
+  "todo": ["Walk the forest trail with a guide", "Cool off in a stream or natural pool", "Visit Anagimala Ella waterfall", "Look for endemic birds and lizards"],
+  "activities": ["Hiking", "Trekking", "Birdwatching", "Waterfall bathing", "Wildlife watching", "Photography"],
+  "best": "December to April, though rain is possible at any time",
+  "duration": "Half a day",
+  "travel": "From Galle, drive inland through Udugama to the forest entrance at Kanneliya. Buses run as far as Udugama, with a tuk-tuk for the last stretch.",
+  "tips": ["Protect against leeches with long socks and repellent", "Wear shoes that can get wet and muddy", "Bathe only where your guide says it is safe, as streams rise quickly after rain"],
+  "access": null,
+  "region": "South Coast"
+ },
+ "pigeon-island": {
+  "intro": "Two small rocky islands off Nilaveli ringed by coral reef, where snorkellers swim among reef fish, turtles and blacktip reef sharks.",
+  "desc": [
+   "Pigeon Island National Park is one of Sri Lanka's three marine national parks, lying about a kilometre off the coast at Nilaveli. Named after the rock pigeons that colonised it, the park protects some of the best remaining coral reefs in the country. Its shallow, sheltered water makes the reef unusually easy to reach, even for first-time snorkellers.",
+   "A short boat ride from Nilaveli beach lands you on a small sandy cove, from where you can wade straight in. Reef fish are abundant, and blacktip reef sharks and sea turtles are regularly seen in the shallows. The island has little shade and no shops. The coral is fragile and has suffered from trampling, so float above it and never stand on it."
+  ],
+  "highlights": ["Shallow coral reef", "Blacktip reef sharks", "Sea turtles", "Sandy landing cove", "Rock pigeon nesting cliffs"],
+  "todo": ["Snorkel over the reef from the beach", "Look for blacktip reef sharks and turtles", "Take the boat across from Nilaveli", "Join a dive on the reefs around the island"],
+  "activities": ["Snorkelling", "Diving", "Swimming", "Boating", "Photography"],
+  "best": "May to September, when the east coast sea is calm and clear",
+  "duration": "Half a day",
+  "travel": "Boats cross from Nilaveli beach, north of Trincomalee, in a few minutes. Nilaveli is reached by road from Trincomalee, which has bus and rail links.",
+  "tips": ["Go early in the morning before the island gets crowded", "Never stand on or touch the coral", "Bring water, a hat and a rash vest; there is little shade"],
+  "access": null,
+  "region": "East Coast"
+ },
+ "pidurangala": {
+  "intro": "The rock facing Sigiriya, climbed through an old cave temple for a wide summit view of the Lion Rock at sunrise.",
+  "desc": [
+   "Pidurangala Rock stands about a kilometre north of Sigiriya and carries an ancient Buddhist temple, Pidurangala Vihara, on its slopes. It is lower-key than its famous neighbour, with no palace ruins on top, but it offers something Sigiriya cannot: a full view of Sigiriya rock itself rising from the forest. That view has made it a favourite at sunrise and sunset.",
+   "The path begins at the temple at the foot of the rock, climbs stone steps through forest and passes a large reclining Buddha beneath an overhang. The final section is a scramble over and between boulders before you step out onto the broad, bare summit. Bring a torch for dawn or dusk climbs, and cover shoulders and knees for the temple grounds."
+  ],
+  "highlights": ["Summit view of Sigiriya rock", "Reclining Buddha in the rock shelter", "Pidurangala Vihara cave temple", "Sunrise over the forest plain"],
+  "todo": ["Climb before dawn to watch the sunrise", "Photograph Sigiriya from the summit", "Visit the cave temple and reclining Buddha", "Stay for sunset over the plains"],
+  "activities": ["Hiking", "Temple visit", "Photography", "Sunset viewing"],
+  "best": "January to September, at sunrise or late afternoon",
+  "duration": "2 to 3 hours",
+  "travel": "A short tuk-tuk ride or a walk of a few kilometres from Sigiriya village. The path starts at the Pidurangala temple.",
+  "tips": ["Carry a torch if climbing in the dark", "Cover shoulders and knees when passing through the temple", "Wear shoes with grip for the boulder scramble near the top"],
+  "access": "A steep climb on uneven stone steps, ending with a scramble over large boulders that needs hands as well as feet.",
+  "region": "Cultural Triangle"
+ },
+ "ella-rock": {
+  "intro": "The big cliff-topped hill overlooking Ella, reached by a half-day walk along the railway line and up through tea and forest.",
+  "desc": [
+   "Ella Rock is the high forested bluff that dominates the view south of Ella town, dropping away sharply into the Ella Gap. It is the longest and most demanding of the popular walks around Ella, and the reward is a summit ledge looking straight across the valley to Little Adam's Peak and down towards the southern plains.",
+   "The usual route follows the railway tracks out of Ella, then turns off through tea plots and farmland before a steep final climb through woodland. Signposting is poor and the many side paths cause confusion, so use an offline map or hire a guide. Start early for clear views and cooler air, and step well off the tracks whenever a train approaches."
+  ],
+  "highlights": ["Summit ledge above the Ella Gap", "Walk along the hill country railway line", "Tea plots and eucalyptus woodland", "Views across to Little Adam's Peak"],
+  "todo": ["Hike to the summit viewpoint", "Follow the railway tracks out of Ella", "Watch the morning light fill the Ella Gap", "Stop for tea at a trailside stall"],
+  "activities": ["Hiking", "Trekking", "Photography"],
+  "best": "January to April, starting early in the morning",
+  "duration": "Half a day",
+  "travel": "The walk starts on foot from Ella town or Ella railway station, following the tracks towards Kithal Ella.",
+  "tips": ["Download an offline map, as the turn-off from the tracks is easy to miss", "Listen for trains and move clear of the line in good time", "Carry water and wear proper walking shoes for the steep last section"],
+  "access": "A long walk on railway ballast and rough footpaths, with a steep, uneven final climb.",
+  "region": "Hill Country"
+ },
+ "little-adams-peak": {
+  "intro": "An easy tea-estate walk from Ella to a grassy ridge with open views of Ella Rock and the valley below.",
+  "desc": [
+   "Little Adam's Peak is a pointed hill just outside Ella, named for its likeness in shape to the sacred Adam's Peak. It is the gentlest of Ella's well-known walks, which is why families and casual walkers favour it over Ella Rock. The path runs through working tea fields before climbing to a ridge with views in every direction.",
+   "Most of the way is a wide estate track, followed by a flight of steps to the first summit. From there a rougher path dips and rises along the ridge to further viewpoints with fewer people. Sunrise and late afternoon bring the best light and the mildest temperatures. A zipline operates near the foot of the hill for those wanting more excitement."
+  ],
+  "highlights": ["Ridge-top views of Ella Rock", "Tea fields along the path", "Ella Gap panorama", "Zipline near the base of the hill"],
+  "todo": ["Walk up for sunrise or sunset", "Continue along the ridge to the quieter far summits", "Watch tea pluckers at work on the way", "Ride the zipline at the foot of the hill"],
+  "activities": ["Hiking", "Photography", "Sunset viewing", "Ziplining"],
+  "best": "January to April, early morning or late afternoon",
+  "duration": "1 to 2 hours",
+  "travel": "The path leaves the Ella to Passara road a short walk or tuk-tuk ride from the centre of Ella town.",
+  "tips": ["Go at sunrise to avoid both crowds and midday heat", "Bring water and a hat; the ridge has no shade", "Combine it with a walk on to the Nine Arch Bridge"],
+  "access": "A fairly gentle estate track followed by a flight of steps to the first summit; the ridge beyond is rough and uneven.",
+  "region": "Hill Country"
+ },
+ "adams-peak": {
+  "intro": "A sacred 2,243-metre mountain climbed by night on thousands of steps, with pilgrims of several faiths gathering at the summit for sunrise.",
+  "desc": [
+   "Adam's Peak, or Sri Pada, is a conical mountain revered for the footprint-shaped hollow in the rock near its summit. Buddhists regard it as the footprint of the Buddha, Hindus as that of Shiva or Hanuman, and some Muslims and Christians as that of Adam or St Thomas. Few places in Sri Lanka bring so many traditions together on a single path.",
+   "Most people climb overnight to reach the top for sunrise, when the mountain casts a sharp triangular shadow across the hills. During the pilgrimage season the stairway is lit and lined with tea stalls, and you climb alongside families and elderly pilgrims. It is steep and tiring, and cold and windy at the summit. Shoes come off at the shrine."
+  ],
+  "highlights": ["Sri Pada sacred footprint shrine", "Sunrise from the summit", "The mountain's triangular shadow", "Lamp-lit pilgrim stairway", "Views over the central highlands"],
+  "todo": ["Climb through the night to arrive for sunrise", "Watch the peak's shadow form at dawn", "Ring the summit bell as pilgrims do", "Rest at tea stalls along the stairway"],
+  "activities": ["Hiking", "Trekking", "Temple visit", "Photography"],
+  "best": "December to May, the pilgrimage season",
+  "duration": "One night, with the climb and descent taking several hours",
+  "travel": "Most climbers start from Nallathanniya (Dalhousie), reached by road from Hatton, which is on the Main Line railway. Longer, quieter routes climb from the Ratnapura side.",
+  "tips": ["Bring warm layers for the summit, which is cold before dawn", "Dress modestly and remove shoes and hats at the shrine", "Avoid weekends and full moon days if you dislike crowds"],
+  "access": "A long, steep climb on several thousand steps; it is strenuous and hard on the knees coming down.",
+  "region": "Sabaragamuwa"
+ },
+ "knuckles": {
+  "intro": "A mist-wrapped massif north-east of Kandy with cloud forest, remote villages and some of the island's most serious trekking.",
+  "desc": [
+   "The Knuckles Mountain Range, known in Sinhala as Dumbara Kanduvetiya or mist-laden mountains, takes its English name from peaks that resemble a clenched fist when seen from parts of Kandy District. It is part of the Central Highlands World Heritage Site. The range packs every climatic zone of the island into one massif, and its isolated cloud forests hold many plants and animals found nowhere else.",
+   "Walking here ranges from short strolls to viewpoints to multi-day treks linking villages, waterfalls, grassland and forest. Trails are rough, weather changes quickly and cloud can close in without warning, so a local guide is strongly advised and required on many routes. Accommodation is mostly simple guesthouses, homestays and campsites around the edges of the range."
+  ],
+  "highlights": ["The five Knuckles peaks", "Mini World's End near Deanston", "Corbet's Gap viewpoint", "Cloud forest and montane grassland", "Traditional villages such as Meemure"],
+  "todo": ["Trek with a local guide through forest and grassland", "Walk to Mini World's End from Deanston", "Camp or stay in a village homestay", "Look for endemic birds, lizards and orchids"],
+  "activities": ["Trekking", "Hiking", "Camping", "Birdwatching", "Wildlife watching", "Photography"],
+  "best": null,
+  "duration": "1 to 3 days",
+  "travel": "The main access points are Deanston, above Hunnasgiriya on the Kandy side, and Riverston, above Rattota on the Matale side. Trailheads are reached by road, and public transport is sparse.",
+  "tips": ["Hire a guide who knows the route; paths are unmarked and mist is common", "Pack rain gear, warm layers and leech protection", "Carry out all litter from this protected forest"],
+  "access": "Trails are steep, rough and often slippery, and suit fit walkers only.",
+  "region": "Kandy and surrounds"
+ },
+ "riverston": {
+  "intro": "A windy mountain pass above Matale on the edge of the Knuckles range, with short walks to cliff-edge viewpoints and grassland.",
+  "desc": [
+   "Riverston sits high on the road that climbs from Matale and Rattota over the northern flank of the Knuckles range. It gives road access to scenery that elsewhere in the Knuckles needs a long trek: rolling grassland, cloud forest and steep escarpments. Strong winds and fast-moving mist are part of its character, and the temperature drops sharply compared with the town below.",
+   "The best-known walks are short. One follows a track up to the telecommunications tower on the ridge; another crosses the flat rock grassland of Pitawala Pathana to a sheer drop known as Mini World's End. Sera Ella waterfall lies further down the road. Views vanish quickly when cloud rolls in, so mornings are the safer bet. Bring a windproof layer."
+  ],
+  "highlights": ["Pitawala Pathana grassland", "Mini World's End at Pitawala Pathana", "Riverston tower ridge walk", "Sera Ella waterfall"],
+  "todo": ["Walk across Pitawala Pathana to the cliff edge", "Hike the track up to the Riverston tower", "Visit Sera Ella waterfall", "Stop at roadside viewpoints on the drive up"],
+  "activities": ["Hiking", "Trekking", "Photography", "Picnicking"],
+  "best": null,
+  "duration": "Half a day to a full day",
+  "travel": "By road from Matale through Rattota, on the route towards Illukkumbura. There is no railway and buses are infrequent, so most visitors come by car, van or tuk-tuk.",
+  "tips": ["Bring a jacket; it is windy and much cooler than Matale", "Keep back from cliff edges, especially in mist or strong gusts", "Fill up with fuel and supplies in Matale or Rattota"],
+  "access": null,
+  "region": "Kandy and surrounds"
+ },
+ "meemure": {
+  "intro": "One of Sri Lanka's most isolated villages, deep in the Knuckles range beneath the sharp peak of Lakegala.",
+  "desc": [
+   "Meemure is a small farming village of a few hundred people near the border of Kandy and Matale districts, deep within the Knuckles Mountain Range. For generations it was reached only by a long trail from Loolwatte, and it remains one of the least populated and most cut-off settlements in the country. Villagers grow pepper, cardamom, paddy and ginger beneath the pyramid-shaped Lakegala mountain.",
+   "Visitors come for the journey as much as the destination: a slow, winding approach through the mountains, then simple village life with rice terraces, river bathing and walks to nearby streams and viewpoints. Stays are in basic homestays or campsites with home-cooked food. Phone signal is patchy and there are no banks or large shops, so bring cash and essentials."
+  ],
+  "highlights": ["Lakegala mountain", "Terraced paddy fields", "Traditional village houses", "Mountain streams and natural pools", "The approach via Corbet's Gap"],
+  "todo": ["Stay overnight in a village homestay", "Bathe in the river pools near the village", "Walk through the paddy terraces with a local guide", "Hike towards Lakegala for views of the peak"],
+  "activities": ["Hiking", "Trekking", "Camping", "Swimming", "Photography"],
+  "best": null,
+  "duration": "1 to 2 nights",
+  "travel": "From Kandy, travel to Hunnasgiriya on the Mahiyangana road, then turn off through Loolwatte and Corbet's Gap. The last stretch is narrow and rough, and best tackled in a sturdy vehicle with good clearance.",
+  "tips": ["Bring enough cash, as there are no banks or card facilities", "Dress modestly and ask before photographing villagers", "Avoid the approach road in heavy rain"],
+  "access": null,
+  "region": "Kandy and surrounds"
+ },
+ "worlds-end": {
+  "intro": "A sheer cliff on the edge of Horton Plains where the highlands fall away about 1,200 metres to the lowlands.",
+  "desc": [
+   "World's End is the best-known sight inside Horton Plains National Park: a sheer escarpment with a drop of about 1,200 metres. On a clear day the view runs across tea estates and forested hills far below, and the Indian Ocean can be made out to the south. About a kilometre away is a smaller cliff, known as Mini World's End, with a drop of roughly 300 metres.",
+   "Both viewpoints lie on the park's circular walking trail, so reaching them means an early start and a steady walk across open grassland and through patches of cloud forest. Timing matters more than anything: cloud rises from the valley and usually fills the view by mid-morning. Take care near the edge, as the rock can be slippery."
+  ],
+  "highlights": ["The main World's End precipice", "Mini World's End", "Views towards the southern lowlands", "Grassland and cloud forest along the trail"],
+  "todo": ["Reach the viewpoint early, before the cloud rises", "Walk on to Mini World's End", "Continue round the loop to Baker's Falls", "Watch for sambar deer on the plains"],
+  "activities": ["Hiking", "Trekking", "Photography", "Birdwatching"],
+  "best": "January to March, early in the morning",
+  "duration": "Half a day",
+  "travel": "World's End is reached only on foot, along the circular trail from the Horton Plains visitor centre. The park is reached by road from Nuwara Eliya via Pattipola, or from Ohiya.",
+  "tips": ["Aim to be at the cliff soon after sunrise", "Stay well back from the edge", "Wear warm layers and sturdy shoes for the cold, uneven trail"],
+  "access": "Reached only by a walk of several kilometres on uneven, rocky paths.",
+  "region": "Hill Country"
+ },
+ "liptons-seat": {
+  "intro": "The hilltop lookout above Dambatenne tea estate near Haputale, where Sir Thomas Lipton is said to have surveyed his plantations.",
+  "desc": [
+   "Lipton's Seat is a viewpoint high on the ridge above Haputale, at the top of the Dambatenne tea estate once owned by the Scottish tea merchant Sir Thomas Lipton. It is said to have been his favourite spot for looking out over his plantations. On a clear morning the view sweeps across tea-covered slopes and down to the southern plains.",
+   "The climb from Dambatenne tea factory follows a narrow estate road that winds up through neatly clipped tea bushes, passing pluckers at work and estate workers' lines. You can walk it or take a tuk-tuk most of the way. A small stall at the top sells tea and snacks. Cloud usually covers the view by mid-morning, so set off at dawn."
+  ],
+  "highlights": ["Panoramic viewpoint over the southern plains", "Dambatenne tea estate", "Statue of Sir Thomas Lipton", "Tea fields along the estate road"],
+  "todo": ["Walk up through the tea estate from Dambatenne", "Watch sunrise from the viewpoint", "Drink a cup of tea at the summit stall", "Visit the Dambatenne tea factory on the way down"],
+  "activities": ["Hiking", "Tea tasting", "Photography"],
+  "best": "January to March, at sunrise or in the early morning",
+  "duration": "Half a day",
+  "travel": "From Haputale, take a bus or tuk-tuk to Dambatenne tea factory, then walk up through the estate or continue by tuk-tuk on the narrow road to the viewpoint.",
+  "tips": ["Leave Haputale before dawn to beat the mist", "Bring a warm layer for the chilly, breezy top", "Walk down rather than up if you want an easier outing"],
+  "access": null,
+  "region": "Hill Country"
+ },
+ "ella": {
+  "intro": "A small hill town at the head of the Ella Gap, loved for its walks, tea-country scenery and famous railway journey.",
+  "desc": [
+   "Ella is a small town in the Uva hills, sitting at just over 1,000 metres with a cooler climate than the lowlands below. Tea plantations and forested hills surround it, and the Ella Gap opens a long view across the southern plains. It has grown into the most popular base in the hill country, with walks that begin almost at the guesthouse door.",
+   "Days here tend to revolve around walking: up Little Adam's Peak, along the tracks to the Nine Arch Bridge, or the longer climb to Ella Rock. Ravana Falls is a short ride down the road, and tea factories nearby offer tours. The main street is busy with cafes and can feel crowded in peak months. Arriving by train is part of the experience."
+  ],
+  "highlights": ["Nine Arch Bridge", "Little Adam's Peak", "Ella Rock", "Ravana Falls", "Views through the Ella Gap"],
+  "todo": ["Walk to the Nine Arch Bridge and watch a train cross", "Climb Little Adam's Peak at sunrise", "Hike to the top of Ella Rock", "Tour a nearby tea factory", "Ride the train through the hills"],
+  "activities": ["Hiking", "Trekking", "Train journey", "Tea tasting", "Photography", "Ziplining"],
+  "best": "January to April",
+  "duration": "2 to 3 nights",
+  "travel": "Ella has a station on the Main Line railway from Kandy and Nanu Oya towards Badulla. By road it lies between Wellawaya and Bandarawela, with buses up from the south coast.",
+  "tips": ["Reserve train seats well ahead, as this line sells out", "Pack a light jumper for cool evenings", "Start walks early, before the heat and the afternoon cloud"],
+  "access": null,
+  "region": "Hill Country"
+ },
+ "ohiya": {
+  "intro": "A tiny highland railway village on the Main Line, the quiet back door to Horton Plains and its surrounding forests.",
+  "desc": [
+   "Ohiya is a rural village in the hills of Badulla District, known mainly for its small railway station and as the nearest settlement to Horton Plains National Park. It serves as a gateway to the park and to other nature reserves around it. There is little here beyond the station, a few houses and shops, forest and tea, which is exactly its appeal.",
+   "Travellers step off the train into cold, misty air and either take a tuk-tuk or walk the steep road up to the park. The railway on either side runs through tunnels, forest and tea estates, and makes one of the most scenic stretches of the hill country line. Accommodation is limited and simple, so book ahead and bring warm clothing."
+  ],
+  "highlights": ["Ohiya railway station", "The road up to Horton Plains", "Railway tunnels and forest scenery", "Surrounding tea estates and cloud forest"],
+  "todo": ["Arrive by train on the hill country line", "Walk or ride up to Horton Plains National Park", "Stroll through nearby tea estates", "Watch for highland birds in the forest"],
+  "activities": ["Hiking", "Trekking", "Train journey", "Birdwatching", "Photography"],
+  "best": "January to March",
+  "duration": "Half a day, or one night if visiting Horton Plains",
+  "travel": "Ohiya station is on the Main Line between Pattipola and Idalgashinna, served by trains running between Nanu Oya and Haputale. Narrow roads also link it with Boralanda and Horton Plains.",
+  "tips": ["Bring warm and waterproof clothing; it is cold, damp and often misty", "Arrange a tuk-tuk in advance for an early trip to Horton Plains", "Carry cash and snacks, as shops are few"],
+  "access": null,
+  "region": "Hill Country"
+ },
+ "haputale": {
+  "intro": "A ridge-top tea town with views down to the southern plains, and a calmer base than Ella for estate walks.",
+  "desc": [
+   "Haputale is a town perched on a narrow ridge at around 1,400 metres, with tea plantations and cloud forest on all sides. From the Haputale pass the land falls away steeply, giving long views over the southern plains. It is a working hill town rather than a resort, and sees far fewer visitors than Ella while offering scenery that is just as good.",
+   "The classic outing is an early trip through Dambatenne tea estate to Lipton's Seat. Adisham Bungalow, a stone country house that is now a Benedictine monastery, is another popular visit. Mornings are usually clear, but mist often sweeps over the ridge by afternoon and evenings are cool. The town itself is small, busy and practical, with simple guesthouses."
+  ],
+  "highlights": ["Lipton's Seat", "Dambatenne tea estate and factory", "Adisham Bungalow", "Views from the Haputale pass", "Hill country railway line"],
+  "todo": ["Watch sunrise from Lipton's Seat", "Tour the Dambatenne tea factory", "Visit Adisham Bungalow", "Walk through tea estates around the town", "Take the train towards Ella or Ohiya"],
+  "activities": ["Hiking", "Tea tasting", "Train journey", "Photography", "Birdwatching"],
+  "best": "January to March",
+  "duration": "1 to 2 nights",
+  "travel": "Haputale has a station on the Main Line between Nanu Oya and Ella. By road it is linked to Bandarawela and, via Beragala, to the main highway towards Colombo.",
+  "tips": ["Plan viewpoints for early morning, before the mist arrives", "Bring warm clothes for evenings", "Check visiting days for Adisham before setting out"],
+  "access": null,
+  "region": "Hill Country"
+ },
+ "belihuloya": {
+  "intro": "A riverside village on the southern slopes below Horton Plains, known for cool streams, waterfalls and outdoor pursuits.",
+  "desc": [
+   "Belihuloya is a village in Ratnapura District named after the Belihul Oya, the river that tumbles through it. It sits at around 600 metres in a transitional zone between the wet and dry regions and between the hills and the low country. That mix gives it a mild climate, varied greenery and a steady supply of clear mountain water.",
+   "People come to slow down beside the river, bathe in natural rock pools and walk to nearby waterfalls and viewpoints. Local operators run hiking, camping and other outdoor activities in the surrounding hills, and Bambarakanda Falls, the tallest waterfall in Sri Lanka, is a short drive away. River levels rise quickly after rain upstream, so take local advice before swimming."
+  ],
+  "highlights": ["Belihul Oya river and rock pools", "Pahanthudawa Falls", "Bambarakanda Falls nearby", "Samanalawewa Reservoir", "Hill views towards Horton Plains"],
+  "todo": ["Bathe in the river's natural pools", "Hike to Pahanthudawa Falls", "Take a trip to Bambarakanda Falls", "Camp beside the river or in the hills"],
+  "activities": ["Hiking", "Trekking", "Waterfall bathing", "Swimming", "Camping", "Photography"],
+  "best": "January to April",
+  "duration": "1 to 2 nights",
+  "travel": "Belihuloya lies on the main A4 road from Colombo to the hill country, between Balangoda and Beragala. Buses on this route stop in the village.",
+  "tips": ["Ask locally before swimming; water can rise fast after rain", "Wear shoes with grip on wet riverside rocks", "Use a guide for waterfall hikes, as paths are unmarked"],
+  "access": null,
+  "region": "Sabaragamuwa"
+ },
+ "namunukula": {
+  "intro": "The nine-peaked mountain of Uva, rising to 2,036 metres above the tea estates between Badulla and Ella.",
+  "desc": [
+   "Namunukula, meaning nine peaks in Sinhala, is a mountain range in Uva Province whose main summit reaches 2,036 metres. It was once a navigation landmark: the Chinese fleets of Admiral Zheng He in the fifteenth century used it as the first visible sign of Sri Lanka on the crossing from Sumatra. Today it is a far quieter hike than the well-trodden trails around Ella.",
+   "The walk climbs through tea estates and then forest to a grassy summit with wide views over the Uva hills when the weather is clear. Many hikers camp at the top to catch sunrise. The trail is not well marked and mist can settle quickly, so going with a local guide is sensible. Carry all the water and food you need."
+  ],
+  "highlights": ["Main summit at 2,036 metres", "Views over the Uva hills", "Tea estates on the lower slopes", "Summit sunrise"],
+  "todo": ["Hike to the main summit", "Camp overnight for the sunrise", "Walk through the tea estates on the approach", "Photograph the surrounding ridges on a clear morning"],
+  "activities": ["Hiking", "Trekking", "Camping", "Photography"],
+  "best": "January to April",
+  "duration": "A full day",
+  "travel": "The mountain rises between Badulla, Passara and Ella. Hikers usually start from the Namunukula town side, reached by road from Ella or Badulla.",
+  "tips": ["Start early to reach the top before cloud builds", "Take a local guide, as the path is easy to lose", "Bring warm clothing if camping; nights are cold"],
+  "access": "A sustained uphill hike on rough, unpaved paths.",
+  "region": "Hill Country"
+ }
+}

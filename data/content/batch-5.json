@@ -1,0 +1,817 @@
+{
+ "kitulgala": {
+  "intro": "Sri Lanka's white-water rafting base, where the Kelani River runs through rainforest and a famous war film was shot.",
+  "desc": [
+   "Kitulgala is a small town in the wet, forested hills of Kegalle District, strung along the Kelani River. It is the country's best-known base for white-water rafting, with trips starting a short way upstream of town. Film fans know it for another reason: The Bridge on the River Kwai was shot on this stretch of river, though only the concrete foundations of the bridge remain.",
+   "Most visitors come for a rafting run, often paired with canyoning in the side streams, where you slide, jump and scramble down rock pools with a guide. The surrounding rainforest is good for birdwatching walks too. Operators along the main road supply helmets, life jackets and guides. Expect to get thoroughly soaked, and remember that river levels change with recent rain."
+  ],
+  "highlights": [
+   "Kelani River rapids",
+   "Bridge on the River Kwai film site",
+   "Canyoning streams and rock pools",
+   "Riverside rainforest"
+  ],
+  "todo": [
+   "Raft the Kelani River rapids with a licensed operator",
+   "Try canyoning down natural rock slides and pools",
+   "Walk to the film location and its bridge foundations",
+   "Look for rainforest birds on a guided forest walk"
+  ],
+  "activities": [
+   "White-water rafting",
+   "Canyoning",
+   "Birdwatching",
+   "Trekking",
+   "Waterfall bathing"
+  ],
+  "best": "December to April for drier weather; the river is fuller and faster after rain",
+  "duration": "Half a day to a full day",
+  "travel": "Kitulgala lies on the main road between Colombo and Hatton, reached by bus or car via Avissawella. Rafting operators and guesthouses line the road beside the river.",
+  "tips": [
+   "Choose an operator that provides helmets, life jackets and trained river guides",
+   "Bring a full change of clothes and a dry bag for phones and cameras",
+   "Wear leech socks or closed shoes on forest walks in wet weather"
+  ],
+  "access": null,
+  "region": "Sabaragamuwa"
+ },
+ "trincomalee": {
+  "intro": "The east coast's great harbour city mixes a clifftop Hindu temple with whale watching, diving and long sandy beaches nearby.",
+  "desc": [
+   "Trincomalee is the main city of the Eastern Province, built on a peninsula that divides its inner and outer harbours. It has been a centre of Tamil-speaking culture for close to a thousand years and grew up around Koneswaram temple, which stands on a headland above the sea. Few places in Sri Lanka combine a working port, living Hindu heritage and good beaches so closely.",
+   "Visitors usually split their time between the town's temples and the sea. Boats head out in season to look for whales and dolphins, dive centres run trips to nearby reefs and wrecks, and the beaches north of town suit swimming when the sea is calm. The east coast has its own season, so plan for the middle of the year rather than the winter months."
+  ],
+  "highlights": [
+   "Koneswaram temple",
+   "Trincomalee Harbour",
+   "Bhadrakali Amman Temple",
+   "Whale and dolphin watching trips",
+   "Reef snorkelling and diving"
+  ],
+  "todo": [
+   "Visit Koneswaram temple on its sea cliff",
+   "Join a morning boat trip to look for whales and dolphins",
+   "Snorkel or dive on the reefs offshore",
+   "Swim at the beaches north of the city",
+   "Explore the Hindu temples in the town centre"
+  ],
+  "activities": [
+   "Whale watching",
+   "Dolphin watching",
+   "Diving",
+   "Snorkelling",
+   "Swimming",
+   "Temple visit"
+  ],
+  "best": "May to September, when the east coast is dry and the sea is calm",
+  "duration": "2 to 3 nights",
+  "travel": "Trincomalee has its own railway station with trains from Colombo, and is linked by road to Habarana and the Cultural Triangle. Buses run from Colombo, Kandy and Anuradhapura.",
+  "tips": [
+   "Cover shoulders and knees and remove shoes at Koneswaram and other temples",
+   "Pick whale watching operators who keep a respectful distance from the animals",
+   "Outside the main season the sea can be rough, so check conditions before swimming"
+  ],
+  "access": null,
+  "region": "East Coast"
+ },
+ "flying-ravana": {
+  "intro": "A zipline adventure park beside Little Adam's Peak in Ella, sending riders high over tea bushes with wide hill views.",
+  "desc": [
+   "Flying Ravana Adventure Park sits on the tea-covered slopes beside Little Adam's Peak, a short way from Ella town. Its main draw is a long two-line zipline that carries riders side by side above the tea estate, facing the hills around Ella Gap. It is the best-known zipline in the country and an easy add-on to the Little Adam's Peak walk.",
+   "After a safety briefing and harness fitting, staff take you up to the launch platform for the ride down, which lasts only a short while but covers a lot of ground. The park also offers a few other adventure activities. Weight and age limits apply to the zipline, so check before you go, and expect a wait on busy holiday afternoons."
+  ],
+  "highlights": [
+   "Two-line zipline over a tea estate",
+   "Views of Little Adam's Peak",
+   "Ella hill scenery"
+  ],
+  "todo": [
+   "Ride the zipline above the tea bushes",
+   "Combine the visit with the walk up Little Adam's Peak",
+   "Photograph the Ella hills from the launch area"
+  ],
+  "activities": [
+   "Ziplining",
+   "Hiking",
+   "Photography"
+  ],
+  "best": "January to April for the clearest weather; mornings are usually less misty",
+  "duration": "1 to 2 hours",
+  "travel": "The park is reached from Ella town along the road and footpath to Little Adam's Peak, on foot or by tuk-tuk. Ella itself is on the hill country railway line.",
+  "tips": [
+   "Check the park's weight and age limits before you set out",
+   "Wear closed shoes and secure loose items such as phones and sunglasses",
+   "Go in the morning, as mist and rain often build up later in the day"
+  ],
+  "access": null,
+  "region": "Hill Country"
+ },
+ "bolgoda-lake": {
+  "intro": "A broad freshwater lake just south of Colombo, popular for boating, kayaking and quiet waterside afternoons away from the city.",
+  "desc": [
+   "Bolgoda Lake is a large freshwater lake in the Western Province, straddling the border between Colombo and Kalutara districts. It is made up of a northern and a southern body of water joined by the Bolgoda River, and drains to the sea at Panadura. The lake and its waterways form a protected environmental area, and it has been a watersports venue for decades.",
+   "For visitors it works best as an easy escape from Colombo. Lakeside hotels and clubs arrange boat rides, kayaking and other watersports, and the calmer corners are good for spotting waterbirds among the mangroves. Much of the shore is private, so access is usually through a hotel, restaurant or boat operator rather than a public beach or promenade."
+  ],
+  "highlights": [
+   "Bolgoda North Lake",
+   "Bolgoda South Lake",
+   "Mangrove-lined waterways",
+   "Lakeside watersports centres"
+  ],
+  "todo": [
+   "Take a boat ride across the lake",
+   "Kayak along the quieter mangrove edges",
+   "Watch for kingfishers, herons and cormorants",
+   "Have lunch at a lakeside restaurant"
+  ],
+  "activities": [
+   "Boating",
+   "Kayaking",
+   "Birdwatching",
+   "Fishing",
+   "Sunset viewing"
+  ],
+  "best": "December to April",
+  "duration": "Half a day",
+  "travel": "The lake is reached by road from Colombo via Moratuwa, Piliyandala or Panadura. Most visitors arrive by car, taxi or tuk-tuk at a lakeside hotel or boat operator.",
+  "tips": [
+   "Arrange boats and kayaks through a lakeside hotel or established operator",
+   "Wear a life jacket on the water, as the lake is wide and can get choppy in wind",
+   "Early morning and late afternoon are cooler and better for birds"
+  ],
+  "access": null,
+  "region": "Colombo and surrounds"
+ },
+ "koggala-lake": {
+  "intro": "A calm lagoon behind the south coast at Koggala, explored by boat among small islands, mangroves and cinnamon growers.",
+  "desc": [
+   "Koggala Lake is a coastal lagoon in Galle District, lying just inland from the beach at Koggala. Its sheltered water is dotted with eight small islands, each with its own character, and fringed with mangroves. Where most of the south coast is about surf and sand, this is a place for slow boat trips and a look at lagoon life.",
+   "Boatmen at the jetties take visitors on a circuit of the lagoon, stopping at islands along the way. Typical stops include a family cinnamon plot where you can watch bark being peeled, and an island with a small Buddhist temple. You are likely to see water monitors, kingfishers and egrets from the boat. Agree the route and what is included before setting off."
+  ],
+  "highlights": [
+   "Lagoon islands",
+   "Cinnamon island",
+   "Island Buddhist temple",
+   "Madol Duwa",
+   "Mangrove channels"
+  ],
+  "todo": [
+   "Take a boat safari around the islands",
+   "Watch cinnamon being peeled and rolled",
+   "Visit the small island temple",
+   "Spot waterbirds and water monitors along the mangroves"
+  ],
+  "activities": [
+   "Boating",
+   "Kayaking",
+   "Birdwatching",
+   "Temple visit",
+   "Photography"
+  ],
+  "best": "December to April",
+  "duration": "1 to 2 hours",
+  "travel": "Koggala is on the coast road and railway line between Galle and Matara. Boat jetties on the lagoon are a short tuk-tuk ride from the main road.",
+  "tips": [
+   "Agree the route, stops and length of the boat trip before you board",
+   "Dress modestly if your trip includes the island temple",
+   "Take a hat and water, as the boats offer little shade at midday"
+  ],
+  "access": null,
+  "region": "South Coast"
+ },
+ "delft-island": {
+  "intro": "A windswept island in the Palk Strait where wild ponies roam past coral-stone walls, colonial ruins and an old baobab.",
+  "desc": [
+   "Delft Island, known in Tamil as Neduntheevu, lies in the Palk Strait off the Jaffna Peninsula. It still carries its Dutch name, and its dry, flat landscape feels unlike anywhere else in Sri Lanka. Fields are divided by walls of stacked coral stone, palmyra palms stand against the sky, and herds of wild ponies, descended from horses brought in colonial times, graze the open plains.",
+   "A visit is a full day out from Jaffna. After the ferry crossing, local drivers take visitors around the sights, which include the ponies, a huge baobab tree, coral-built colonial ruins and an old pigeon house. Facilities are very simple and shade is scarce. Ferry sailings are limited, so check the timetable and be at the jetty early to be sure of a place."
+  ],
+  "highlights": [
+   "Wild ponies",
+   "Coral-stone walls",
+   "Baobab tree",
+   "Dutch fort ruins",
+   "Old pigeon house"
+  ],
+  "todo": [
+   "Take the ferry across from Kurikadduwan jetty",
+   "Tour the island with a local driver",
+   "Watch the wild ponies on the open plains",
+   "Stand inside the hollow of the baobab tree",
+   "Walk around the coral-built colonial ruins"
+  ],
+  "activities": [
+   "Boating",
+   "Heritage walk",
+   "Wildlife watching",
+   "Photography"
+  ],
+  "best": "January to September; rain and rougher crossings are more likely from October to December",
+  "duration": "A full day",
+  "travel": "Ferries leave from Kurikadduwan jetty on Punkudutivu, which is linked to Jaffna by road and causeway. On the island, visitors get around with local drivers who wait at the pier.",
+  "tips": [
+   "Reach the jetty early, as ferry places are limited and sailings are few",
+   "Carry water, snacks, a hat and sun cream, as shops and shade are scarce",
+   "Keep your distance from the ponies and do not feed them"
+  ],
+  "access": null,
+  "region": "North"
+ },
+ "nainativu": {
+  "intro": "A small island off Jaffna that is sacred to both Hindus and Buddhists, with two revered shrines a short walk apart.",
+  "desc": [
+   "Nainativu is a small island off the Jaffna Peninsula, known in Sinhala as Nagadeepa. Its name recalls the Naga people of local folklore, and it appears in ancient Tamil literature and in the Mahavamsa. It is home to the Hindu Nagapooshani Amman Temple, an important Shakta shrine, and to the Buddhist Nagadeepa Purana Viharaya, which draws pilgrims from across the country.",
+   "Visitors arrive by a short boat crossing, usually in the company of pilgrims carrying offerings. The Hindu temple, with its brightly painted gateway towers, and the quieter Buddhist temple with its silver-coloured stupa are linked by a road you can walk. Both are active places of worship, so expect crowds on festival and poya days and dress with care."
+  ],
+  "highlights": [
+   "Nagapooshani Amman Temple",
+   "Nagadeepa Purana Viharaya",
+   "Pilgrim boat crossing"
+  ],
+  "todo": [
+   "Cross by boat from Kurikadduwan jetty",
+   "Watch a puja at Nagapooshani Amman Temple",
+   "Pay your respects at Nagadeepa Purana Viharaya",
+   "Walk the road between the two shrines"
+  ],
+  "activities": [
+   "Temple visit",
+   "Boating",
+   "Heritage walk",
+   "Photography"
+  ],
+  "best": "January to September; the sea is rougher and wetter from October to December",
+  "duration": "Half a day",
+  "travel": "Boats run from Kurikadduwan jetty on Punkudutivu, reached from Jaffna by road across the island causeways. The crossing is short and the temples are close to the landing piers.",
+  "tips": [
+   "Cover shoulders and knees and remove shoes and hats at both temples",
+   "Men may be asked to remove their shirts inside the Hindu temple",
+   "Boats can be crowded on poya days and during festivals, so go early"
+  ],
+  "access": null,
+  "region": "North"
+ },
+ "mannar-island": {
+  "intro": "A dry, sandy island reaching towards India, known for its Dutch fort, ancient baobab, free-roaming donkeys and migrant birds.",
+  "desc": [
+   "Mannar Island is a long, low island on the north-west coast, joined to the mainland by a causeway and bridge, with Mannar town at its landward end. The landscape is flat, sandy and dotted with palmyra palms, quite unlike the green south. A colonial fort guards the entrance to the island, an enormous baobab stands in town, and donkeys wander the streets.",
+   "This is a place for unhurried exploring rather than big sights. You can walk the fort ramparts, visit the baobab, and drive the length of the island to Talaimannar, where the land runs out towards India. The lagoons and wetlands around the causeway attract flamingos and other migrant waterbirds in season. Tourism is low-key, so expect simple places to stay and eat."
+  ],
+  "highlights": [
+   "Mannar Fort",
+   "Mannar baobab tree",
+   "Feral donkeys",
+   "Talaimannar",
+   "Wetland birdlife around the causeway"
+  ],
+  "todo": [
+   "Walk around the ramparts of Mannar Fort",
+   "See the giant baobab tree in Mannar town",
+   "Drive to Talaimannar at the island's far tip",
+   "Scan the lagoons for flamingos and migrant waders"
+  ],
+  "activities": [
+   "Birdwatching",
+   "Heritage walk",
+   "Wildlife watching",
+   "Photography",
+   "Kitesurfing"
+  ],
+  "best": "November to March for migrant birds",
+  "duration": "1 to 2 nights",
+  "travel": "Mannar is reached by road from Anuradhapura via Medawachchiya, crossing the causeway onto the island. A railway line also runs through Mannar to Talaimannar.",
+  "tips": [
+   "Bring binoculars and view birds from a distance without flushing the flocks",
+   "The island is hot, dry and windy, so carry water and sun protection",
+   "Drive carefully, as donkeys often stand in the road"
+  ],
+  "access": null,
+  "region": "North"
+ },
+ "baththalangunduwa": {
+  "intro": "A remote, sandy fishing island north of Kalpitiya, reached only by boat and far removed from ordinary tourist routes.",
+  "desc": [
+   "Baththalangunduwa is a narrow strip of sand in the sea off the Kalpitiya peninsula, in Puttalam District. It is home to a fishing community whose life revolves entirely around the catch, with simple huts, boats pulled up on the beach and fish laid out to dry in the sun. There are no resorts or sights in the usual sense, which is exactly its appeal.",
+   "Getting there means a long open-boat ride from Kalpitiya, so the journey is a large part of the experience. On the island you can walk the beach, watch the fishermen at work and see how dried fish is prepared. Facilities for visitors are minimal. Go with a reliable boatman, take everything you need for the day and ask before photographing people."
+  ],
+  "highlights": [
+   "Baththalangunduwa fishing village",
+   "Fish-drying racks on the beach",
+   "Open sandy shoreline"
+  ],
+  "todo": [
+   "Take a boat out from Kalpitiya",
+   "Walk the length of the village beach",
+   "Watch fishermen sort and dry the catch"
+  ],
+  "activities": [
+   "Boating",
+   "Photography",
+   "Fishing"
+  ],
+  "best": "November to April, when the sea off Kalpitiya is calmer",
+  "duration": "A full day",
+  "travel": "The island is reached by boat from Kalpitiya, at the tip of the peninsula north of Puttalam. Boats need to be arranged in advance through a local operator or guesthouse.",
+  "tips": [
+   "Carry plenty of drinking water, food and sun protection",
+   "Travel only in settled weather and insist on life jackets",
+   "Ask permission before photographing residents or their homes"
+  ],
+  "access": null,
+  "region": "North West"
+ },
+ "taprobane-island": {
+  "intro": "A tiny rocky island with a single villa in Weligama Bay, close enough to wade to yet privately owned.",
+  "desc": [
+   "Taprobane Island is a small, tree-covered rock just off the beach in Weligama Bay, carrying one villa and its garden. The house was built in the 1920s by the Count de Mauny-Talvande, and later owned by the American writer Paul Bowles. The island takes its name from the ancient Greek word for Sri Lanka, and it is among the most photographed sights on the south coast.",
+   "The island is private and the villa is let to staying guests, so most travellers enjoy it from the sand rather than setting foot on it. From Weligama beach you can see the house among the palms and watch guests and staff wade across through the shallows. It is at its most photogenic early in the morning and towards sunset."
+  ],
+  "highlights": [
+   "Island villa and garden",
+   "Weligama Bay views",
+   "Shallow-water crossing from the beach"
+  ],
+  "todo": [
+   "Photograph the island from Weligama beach",
+   "Watch the sunset behind the bay",
+   "Book a stay at the villa for a special occasion"
+  ],
+  "activities": [
+   "Photography",
+   "Sunset viewing",
+   "Swimming"
+  ],
+  "best": "December to April",
+  "duration": "A brief stop from the beach, unless you are staying at the villa",
+  "travel": "The island lies just off Weligama beach, beside the coast road between Galle and Matara. Weligama has a railway station on the coastal line.",
+  "tips": [
+   "The island is private property, so do not cross unless you are a guest",
+   "Come at low tide for the clearest view of the crossing",
+   "Take care when swimming nearby, as the bay is shared with fishing boats and surf schools"
+  ],
+  "access": null,
+  "region": "South Coast"
+ },
+ "madol-duwa": {
+  "intro": "The small mangrove-fringed islet in Koggala Lake that inspired Martin Wickramasinghe's much-loved children's novel of the same name.",
+  "desc": [
+   "Madol Duwa is an islet in Koggala Lake, known to almost every Sri Lankan through Martin Wickramasinghe's novel Madol Doova, first published in 1947. The story follows a boy named Upali and his friend Jinna as they try to make a life on a deserted island. Wickramasinghe grew up in Koggala, and the real islet gave him his setting.",
+   "The islet is visited by boat as part of a trip around the lagoon. There is little on it beyond trees, mangroves and the pleasure of standing where the story is set, so it means most to those who know the book or the 1976 film. Reading the novel beforehand, or visiting the writer's museum in Koggala, adds a good deal."
+  ],
+  "highlights": [
+   "Setting of the novel Madol Doova",
+   "Mangrove-fringed shoreline",
+   "Koggala Lake boat ride"
+  ],
+  "todo": [
+   "Take a boat across Koggala Lake to the islet",
+   "Read Madol Doova before you visit",
+   "Combine the trip with the Martin Wickramasinghe museum in Koggala"
+  ],
+  "activities": [
+   "Boating",
+   "Birdwatching",
+   "Photography"
+  ],
+  "best": "December to April",
+  "duration": "1 to 2 hours, including the boat ride",
+  "travel": "Boats leave from jetties on Koggala Lake, a short tuk-tuk ride from the Galle to Matara coast road. Koggala also has a station on the coastal railway line.",
+  "tips": [
+   "Confirm with the boatman that Madol Duwa is included in the route",
+   "Wear sandals you do not mind getting wet when stepping ashore",
+   "Bring insect repellent for the mangroves"
+  ],
+  "access": null,
+  "region": "South Coast"
+ },
+ "sembuwatta-lake": {
+  "intro": "A spring-fed lake set among tea bushes and pines on the Elkaduwa estate, high above Matale.",
+  "desc": [
+   "Sembuwatta Lake is a man-made lake on the Elkaduwa tea plantation in Matale District, next to the Campbell's Lane Forest Reserve. Fed by a natural spring, it sits in a bowl of tea slopes and forest, often with mist drifting across the water. The same spring fills a nearby swimming pool, which gives the place a feel all of its own among hill-country lakes.",
+   "Visitors come to stroll the lakeside paths, take in the views over the tea estates and towards the Hanthana range, and cool off in the spring pool. Swimming in the lake itself is not allowed, as it is deep. The approach road through the estate is narrow and rough in places, so allow extra time and bring a warm layer for the mist."
+  ],
+  "highlights": [
+   "Sembuwatta Lake",
+   "Spring-fed swimming pool",
+   "Elkaduwa tea estate views",
+   "Hunnas waterfall nearby"
+  ],
+  "todo": [
+   "Walk the paths around the lake",
+   "Swim in the spring-fed pool",
+   "Photograph the tea slopes and misty forest",
+   "Add a stop at Hunnas waterfall"
+  ],
+  "activities": [
+   "Swimming",
+   "Hiking",
+   "Photography",
+   "Picnicking",
+   "Birdwatching"
+  ],
+  "best": "January to April",
+  "duration": "2 to 3 hours",
+  "travel": "The lake is reached by estate roads through Elkaduwa, approached from Matale or from Kandy via Wattegama. The final stretch is narrow and bumpy, so many visitors switch to a tuk-tuk or a vehicle with good clearance.",
+  "tips": [
+   "Swim only in the pool, not in the lake",
+   "Arrive early on weekends and holidays, when it gets busy",
+   "Carry a light jacket, as mist and drizzle can roll in quickly"
+  ],
+  "access": null,
+  "region": "Kandy and surrounds"
+ },
+ "parakrama-samudraya": {
+  "intro": "King Parakramabahu's vast medieval reservoir at Polonnaruwa, so wide that it was named a sea.",
+  "desc": [
+   "Parakrama Samudraya, the Sea of King Parakrama, is a great shallow reservoir on the western edge of Polonnaruwa. It is made up of several older tanks joined by channels, the oldest of which, Topa Wewa, dates from around 386 AD. King Parakramabahu I enlarged and linked them under his famous resolve that no drop of rain should reach the sea unused.",
+   "The reservoir still waters the rice fields around the city today. Visitors walk or cycle along the bund, watching fishermen, cormorants and pelicans, with the ruins of the ancient capital close by. Late afternoon is the time to come, when the heat eases and the sun drops across the water. It fits easily into a day spent exploring the Polonnaruwa ruins."
+  ],
+  "highlights": [
+   "Reservoir bund",
+   "Topa Wewa",
+   "Sunset over the water",
+   "Polonnaruwa ruins beside the shore"
+  ],
+  "todo": [
+   "Cycle along the bund in the late afternoon",
+   "Watch the sunset over the reservoir",
+   "Look for pelicans, cormorants and herons",
+   "Pair the visit with the ancient city ruins"
+  ],
+  "activities": [
+   "Cycling",
+   "Sunset viewing",
+   "Birdwatching",
+   "Heritage walk",
+   "Photography"
+  ],
+  "best": "February to September",
+  "duration": "1 to 2 hours",
+  "travel": "The reservoir borders Polonnaruwa town and its archaeological site, and the bund road is easily reached by bicycle or tuk-tuk. Polonnaruwa is linked by road and rail to Colombo and by road to Habarana and Dambulla.",
+  "tips": [
+   "Come late in the day, as the bund has little shade in the midday heat",
+   "Hire a bicycle in town to cover both the ruins and the lakeside",
+   "Do not swim, as crocodiles live in dry-zone reservoirs"
+  ],
+  "access": "The bund road is level and surfaced.",
+  "region": "Cultural Triangle"
+ },
+ "kala-wewa": {
+  "intro": "A fifth-century royal reservoir near Kekirawa, admired for its ancient engineering and the elephants that gather on its shores.",
+  "desc": [
+   "Kala Wewa was built by King Datusena in 460 CE and forms a twin reservoir with the adjoining Balalu Wewa. Its stone spillway and sluices are fine examples of ancient Sri Lankan hydraulic engineering. From here a canal winds some 87 km to Tissa Wewa in Anuradhapura, falling at a gradient of only a few inches per mile, and it still feeds thousands of acres of paddy.",
+   "Travellers stop to walk the bund, look out over the water and see the old stonework. The reservoir's surroundings are protected as a national park, and when the water recedes in the dry months, herds of elephants come out to graze on the exposed grassland. Many visitors combine Kala Wewa with the towering Avukana Buddha statue, which stands a short drive away."
+  ],
+  "highlights": [
+   "Ancient bund and stone spillway",
+   "Balalu Wewa",
+   "Elephant herds on the lakebed",
+   "Avukana Buddha statue nearby"
+  ],
+  "todo": [
+   "Walk along the ancient bund",
+   "Watch for elephants grazing on the receding shoreline",
+   "Visit the Avukana Buddha statue",
+   "Photograph the reservoir at sunset"
+  ],
+  "activities": [
+   "Wildlife watching",
+   "Safari",
+   "Birdwatching",
+   "Photography",
+   "Sunset viewing"
+  ],
+  "best": "June to September, when lower water draws elephants onto the grassland",
+  "duration": "2 to 3 hours",
+  "travel": "Kala Wewa is a short drive west of Kekirawa, which lies on the main road between Dambulla and Anuradhapura. It is usually visited by car or tuk-tuk, often together with Avukana.",
+  "tips": [
+   "Watch elephants from a vehicle and never approach them on foot",
+   "Bring binoculars, as herds are often far out on the lakebed",
+   "Dress modestly if you plan to go on to the Avukana statue"
+  ],
+  "access": null,
+  "region": "Cultural Triangle"
+ },
+ "tissa-wewa": {
+  "intro": "One of Anuradhapura's oldest reservoirs, built in the third century BC and still a peaceful spot for sunset.",
+  "desc": [
+   "Tissa Wewa is an artificial reservoir built by King Devanampiya Tissa in the 3rd century BC to increase the water supply to his capital, Anuradhapura. Only two of the city's tanks are older. Its embankment runs for 2 miles and once fed the royal gardens below. In later centuries it was enlarged and tied into a regional network of canals, receiving water from distant Kala Wewa.",
+   "The reservoir lies on the south-western side of the sacred city, close to Isurumuniya temple and the old royal pleasure gardens. Visitors walk the embankment in the cool of the evening, with birds over the water and the city's great stupas on the skyline. It makes a calm end to a day of temples and can be reached easily by bicycle."
+  ],
+  "highlights": [
+   "Ancient embankment",
+   "Sunset over the water",
+   "Royal pleasure gardens below the bund",
+   "Isurumuniya temple nearby"
+  ],
+  "todo": [
+   "Walk the embankment at sunset",
+   "Cycle here from the sacred city",
+   "Visit Isurumuniya and the royal gardens beside the tank",
+   "Watch waterbirds along the shore"
+  ],
+  "activities": [
+   "Sunset viewing",
+   "Cycling",
+   "Birdwatching",
+   "Heritage walk",
+   "Photography"
+  ],
+  "best": "February to September",
+  "duration": "1 hour",
+  "travel": "Tissa Wewa is on the south-western edge of Anuradhapura's ancient city, a short bicycle or tuk-tuk ride from the main monuments. Anuradhapura is served by trains and buses from Colombo.",
+  "tips": [
+   "Visit in the late afternoon, when the heat has eased",
+   "Do not swim or wade, as crocodiles may be present",
+   "Carry water and insect repellent for the evening"
+  ],
+  "access": null,
+  "region": "Cultural Triangle"
+ },
+ "kandalama-lake": {
+  "intro": "A scenic irrigation reservoir near Dambulla, ringed by forested hills and rich in birdlife all year round.",
+  "desc": [
+   "Kandalama Lake is properly a reservoir, held back by a dam some 1,600 m wide across a tributary that feeds Kala Wewa. It supplies irrigation water as far as Kekirawa and holds water all year, which keeps its forested shores green even in the dry season. It lies close to Dambulla, and a well-known hotel designed by Geoffrey Bawa overlooks the water from the hillside.",
+   "People come for the quiet and the scenery rather than for specific sights. You can walk or cycle along the dam, take a boat out with local fishermen and look for waterbirds in the shallows. Elephants sometimes come down to the shore towards dusk. It is an easy detour for anyone staying in Dambulla or Sigiriya."
+  ],
+  "highlights": [
+   "Kandalama Dam walk",
+   "Forested lakeshore",
+   "Waterbirds in the shallows",
+   "Kaludiya Pokuna forest and ruins nearby"
+  ],
+  "todo": [
+   "Walk or cycle along the dam",
+   "Take a boat ride on the reservoir",
+   "Watch the sunset over the hills",
+   "Look for birds along the water's edge"
+  ],
+  "activities": [
+   "Birdwatching",
+   "Boating",
+   "Cycling",
+   "Sunset viewing",
+   "Photography"
+  ],
+  "best": "February to September",
+  "duration": "2 to 3 hours",
+  "travel": "The reservoir is reached by a side road from Dambulla, by car, tuk-tuk or bicycle. Dambulla is a main road junction in the Cultural Triangle with buses from Colombo and Kandy.",
+  "tips": [
+   "Keep well away from any elephants you meet near the shore, especially at dusk",
+   "Early morning is the best time for birds",
+   "Avoid swimming, as crocodiles may be present"
+  ],
+  "access": null,
+  "region": "Cultural Triangle"
+ },
+ "negombo-lagoon": {
+  "intro": "A large estuarine lagoon beside Negombo, alive with fishing boats, mangroves and water birds close to the airport.",
+  "desc": [
+   "Negombo Lagoon is a large estuarine lagoon in south-west Sri Lanka, fed by small rivers and the Dutch-built Hamilton Canal and open to the sea through a narrow channel near Negombo city. Extensive mangrove swamps line its edges and draw cormorants, herons, egrets, gulls and terns. Fishing is the heart of local life here, and the lagoon's crabs and prawns are highly prized.",
+   "Most visitors see the lagoon by boat, gliding past mangroves and fishermen working from traditional craft. Trips often continue along the canal or into the marshes to the south. Back on shore, the seafood restaurants of Negombo serve the day's lagoon catch. Because it lies so near the international airport, it suits a first or last day in the country."
+  ],
+  "highlights": [
+   "Mangrove swamps",
+   "Traditional lagoon fishing",
+   "Hamilton Canal",
+   "Lagoon crab and prawns"
+  ],
+  "todo": [
+   "Take a boat trip through the mangroves",
+   "Watch fishermen cast nets from their boats",
+   "Look for herons, egrets and terns",
+   "Eat lagoon crab or prawns in Negombo"
+  ],
+  "activities": [
+   "Boating",
+   "Birdwatching",
+   "Fishing",
+   "Kayaking",
+   "Sunset viewing"
+  ],
+  "best": "December to April",
+  "duration": "2 to 3 hours",
+  "travel": "The lagoon borders Negombo, a short drive from Bandaranaike International Airport at Katunayake. Boat trips can be arranged through hotels and operators in Negombo.",
+  "tips": [
+   "Go early in the morning for birds and calmer water",
+   "Wear sun protection, as open boats give little shade",
+   "Choose operators who keep to slow speeds among the mangroves"
+  ],
+  "access": null,
+  "region": "West Coast"
+ },
+ "puttalam-lagoon": {
+  "intro": "A vast brackish lagoon sheltered by the Kalpitiya peninsula, edged with mangroves, salt pans and fishing villages.",
+  "desc": [
+   "Puttalam Lagoon is a large lagoon of 327 square kilometres in Puttalam District, on the north-west coast. Fed by the Kala Oya and Mi Oya rivers, its water is brackish to saline and bordered by mangroves, seagrass beds and salt marshes. The shores are worked for prawn fishing, salt and rice, which gives the area a hard-working character quite different from the resort coasts.",
+   "There is no single viewpoint or visitor centre. Travellers experience the lagoon along the road up the Kalpitiya peninsula, passing salt pans, fishing hamlets and wide sheets of shallow water. Boat trips from the Kalpitiya side explore mangroves and sandbars, and the wetlands attract ducks and other waterbirds. Sunrise over the lagoon is especially good, as the peninsula faces east across the water."
+  ],
+  "highlights": [
+   "Mangroves and seagrass shallows",
+   "Puttalam salt pans",
+   "Lagoon fishing villages",
+   "Waterbird flocks"
+  ],
+  "todo": [
+   "Take a boat trip from the Kalpitiya side",
+   "Watch salt being harvested near Puttalam",
+   "Look for ducks and waders in the shallows",
+   "Catch sunrise across the lagoon"
+  ],
+  "activities": [
+   "Boating",
+   "Birdwatching",
+   "Fishing",
+   "Kayaking",
+   "Photography"
+  ],
+  "best": "November to April",
+  "duration": "Half a day",
+  "travel": "The lagoon stretches north from Puttalam town, which is on the main coast road and railway from Colombo. The road along the Kalpitiya peninsula follows its western shore.",
+  "tips": [
+   "Arrange boat trips through a guesthouse or operator in Kalpitiya",
+   "Bring binoculars for the birdlife",
+   "The area is hot and exposed, so carry water and a hat"
+  ],
+  "access": null,
+  "region": "North West"
+ },
+ "batticaloa-lagoon": {
+  "intro": "A long east-coast lagoon wrapped around Batticaloa, famous for the legend of singing fish heard beneath Kallady Bridge.",
+  "desc": [
+   "Batticaloa Lagoon is a long, narrow estuarine lagoon on the east coast, stretching 56 km from Eravur in the north to Kalmunai in the south. The city of Batticaloa sits on land between the lagoon and the Indian Ocean. It is the largest lagoon in the district and is best known for a curious tradition: the singing fish said to be heard from Kallady Bridge.",
+   "According to local lore, faint musical notes rise from the water on calm, moonlit nights, and boatmen will take you out to listen. Whether or not you hear anything, an evening on the lagoon is a pleasure, with fishermen casting nets and the old bridge in silhouette. By day, visit the Dutch fort on the lagoon's edge."
+  ],
+  "highlights": [
+   "Kallady Bridge",
+   "Singing fish legend",
+   "Batticaloa Dutch Fort",
+   "Cast-net fishermen"
+  ],
+  "todo": [
+   "Walk across the old Kallady Bridge",
+   "Take an evening boat ride to listen for the singing fish",
+   "Explore the Dutch fort beside the lagoon",
+   "Watch fishermen throwing cast nets at dusk"
+  ],
+  "activities": [
+   "Boating",
+   "Fishing",
+   "Birdwatching",
+   "Sunset viewing",
+   "Photography"
+  ],
+  "best": "April to September",
+  "duration": "2 to 3 hours",
+  "travel": "Kallady Bridge is on the southern side of Batticaloa town, a short tuk-tuk ride from the centre. Batticaloa is the end of the railway line from Colombo and is linked by road to Polonnaruwa and Trincomalee.",
+  "tips": [
+   "Calm nights around the full moon are traditionally best for the singing fish",
+   "Treat the legend as part of the fun, as the sounds are faint and not guaranteed",
+   "Use insect repellent for evening boat rides"
+  ],
+  "access": null,
+  "region": "East Coast"
+ },
+ "diyasaru-park": {
+  "intro": "An urban wetland park in Kotte where boardwalks lead past marshes and ponds full of birds, butterflies and dragonflies.",
+  "desc": [
+   "Diyasaru Park is a 60 acre urban wetland park at Thalawathugoda in Sri Jayawardenepura Kotte, formerly known as the Thalawathugoda Biodiversity Study Park. It protects a mix of marshes, flooded woodland, lakes and ponds inside Greater Colombo. Relaunched to the public in 2017, it shows how much wildlife survives in the capital's wetlands, only minutes from busy roads and offices.",
+   "Paths and boardwalks loop through the wetland, with hides and viewing points for watching waterbirds. Butterflies and dragonflies are plentiful, and water monitors are a common sight. It is a place for walking quietly rather than for picnics or play areas. Come soon after opening for the most bird activity, and check the opening days in advance, as the park does not open daily."
+  ],
+  "highlights": [
+   "Wetland boardwalks",
+   "Bird hides",
+   "Butterfly garden",
+   "Marshes and lily ponds"
+  ],
+  "todo": [
+   "Walk the boardwalk trails through the marsh",
+   "Watch waterbirds from the hides",
+   "Photograph butterflies and dragonflies",
+   "Look for water monitors along the banks"
+  ],
+  "activities": [
+   "Birdwatching",
+   "Wildlife watching",
+   "Photography",
+   "Hiking"
+  ],
+  "best": "December to April; early mornings are best for birds",
+  "duration": "1 to 2 hours",
+  "travel": "The park is at Thalawathugoda in Sri Jayawardenepura Kotte, reached by taxi or tuk-tuk from central Colombo. It is close to the Parliament area.",
+  "tips": [
+   "Check which days the park is open before you travel",
+   "Bring binoculars and keep noise down near the hides",
+   "Use insect repellent, as mosquitoes are common in the wetland"
+  ],
+  "access": "Largely level, with paths and boardwalks through the wetland.",
+  "region": "Colombo and surrounds"
+ },
+ "peradeniya-botanical-gardens": {
+  "intro": "Sri Lanka's grandest botanical garden, beside the Mahaweli River near Kandy, renowned for orchids, palm avenues and giant trees.",
+  "desc": [
+   "The Royal Botanic Gardens at Peradeniya lie about 5.5 km west of Kandy, held in a loop of the Mahaweli River. Covering 147 acres, they contain more than 4,000 species of plants, including orchids, spices, medicinal plants and palms, and house the National Herbarium. They are the largest and most visited of the country's botanical gardens, and are best known for their orchid collection.",
+   "A visit means a long, gentle wander along broad avenues and lawns. Look for the stately avenues of palms, the orchid house, a giant Javan fig spreading across the great lawn, and the colony of fruit bats hanging in the tall trees. Rain is frequent here, so carry an umbrella. Weekends bring many local families and couples, and weekday mornings are quieter."
+  ],
+  "highlights": [
+   "Orchid house",
+   "Royal palm avenue",
+   "Giant Javan fig tree",
+   "Fruit bat colony",
+   "Mahaweli River suspension bridge"
+  ],
+  "todo": [
+   "Stroll the palm avenues",
+   "See the orchid collection",
+   "Rest under the giant Javan fig on the great lawn",
+   "Look up at the fruit bats roosting in the trees",
+   "Browse the spice and medicinal plant sections"
+  ],
+  "activities": [
+   "Photography",
+   "Picnicking",
+   "Birdwatching",
+   "Hiking"
+  ],
+  "best": "January to April for the driest weather, though the gardens are green all year",
+  "duration": "2 to 3 hours",
+  "travel": "The gardens are on the Colombo road just west of Kandy, reached by bus, taxi or tuk-tuk from the city. Peradeniya also has a railway station on the main line.",
+  "tips": [
+   "Carry an umbrella, as showers are common",
+   "Go on a weekday morning for fewer crowds",
+   "Keep food out of sight of the monkeys"
+  ],
+  "access": "Largely level, with broad surfaced paths through most of the gardens.",
+  "region": "Kandy and surrounds"
+ },
+ "hakgala-botanical-garden": {
+  "intro": "A cool-climate botanical garden below Hakgala rock near Nuwara Eliya, loved for its roses, ferns and mountain air.",
+  "desc": [
+   "Hakgala Botanical Garden is one of Sri Lanka's five botanical gardens and the second largest. It lies in the high hill country near Nuwara Eliya, beside the Hakgala Strict Nature Reserve, and its cool, misty climate allows temperate plants to thrive that would not survive at Peradeniya. Roses, tree ferns and old conifers give it the feel of a mountain garden.",
+   "The garden is laid out on terraces up a hillside, with a rose garden, rock garden, fernery and shady forest paths. Monkeys from the neighbouring reserve are often seen in the trees. Flowers are usually at their finest around April, which is also the busiest time. It can be chilly and damp, so bring a warm layer and shoes with grip."
+  ],
+  "highlights": [
+   "Rose garden",
+   "Fernery and tree ferns",
+   "Rock garden",
+   "Views below Hakgala rock",
+   "Montane forest edge"
+  ],
+  "todo": [
+   "Walk the terraced paths through the rose garden",
+   "Explore the fernery and rock garden",
+   "Look for monkeys and hill-country birds",
+   "Combine the visit with nearby Seetha Amman temple"
+  ],
+  "activities": [
+   "Photography",
+   "Birdwatching",
+   "Hiking",
+   "Picnicking"
+  ],
+  "best": "March to May, when the flowers are at their peak",
+  "duration": "2 to 3 hours",
+  "travel": "The garden is on the road from Nuwara Eliya towards Welimada and Badulla, reached by bus, taxi or tuk-tuk from Nuwara Eliya.",
+  "tips": [
+   "Bring a jacket and a rain layer, as the weather changes fast",
+   "Wear shoes with good grip for damp, sloping paths",
+   "Do not feed the monkeys and keep bags closed"
+  ],
+  "access": "Laid out on a hillside, so expect slopes and steps on many paths.",
+  "region": "Hill Country"
+ },
+ "seethawaka-botanical-garden": {
+  "intro": "The country's newest botanical garden, near Avissawella, devoted to the plants of the lowland rainforest and to bamboo.",
+  "desc": [
+   "Seethawaka Wet Zone Botanical Garden lies near Avissawella, on the eastern edge of Colombo District. Opened to the public in 2014, it is the most recently built botanical garden in Sri Lanka. Its main purpose is research and the conservation of threatened endemic plants from the Sinharaja rainforest region, alongside work on bamboo cultivation and export floriculture.",
+   "For visitors it is a spacious, green and usually uncrowded place to walk, with lawns, ponds, bamboo groves and patches of wet lowland forest on rolling ground. Because the plantings are still young, it feels more open than Peradeniya. The climate is hot and humid with regular rain, so come prepared, and bring your own water as the grounds are extensive."
+  ],
+  "highlights": [
+   "Bamboo collection",
+   "Wet lowland rainforest plants",
+   "Ponds and open lawns",
+   "Endemic plant conservation plots"
+  ],
+  "todo": [
+   "Walk the trails through the bamboo groves",
+   "Learn about endemic plants of the Sinharaja region",
+   "Picnic on the lawns",
+   "Watch for birds and butterflies around the ponds"
+  ],
+  "activities": [
+   "Hiking",
+   "Birdwatching",
+   "Photography",
+   "Picnicking"
+  ],
+  "best": "January to March, the driest months in the wet zone",
+  "duration": "2 to 3 hours",
+  "travel": "The garden is a short drive from Avissawella, which is reached from Colombo by the main road east through the Kelani Valley. A tuk-tuk from Avissawella town covers the last stretch.",
+  "tips": [
+   "Carry an umbrella or raincoat, as showers come with little warning",
+   "Bring drinking water and a hat for the open sections",
+   "Watch for leeches on damp, shaded paths after rain"
+  ],
+  "access": null,
+  "region": "Colombo and surrounds"
+ }
+}

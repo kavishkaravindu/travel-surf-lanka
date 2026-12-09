@@ -1,0 +1,370 @@
+{
+  "jaffna-fort": {
+    "intro": "A star-shaped Portuguese and Dutch fort on the edge of Jaffna lagoon, with rampart walks that tell four centuries of the north's history.",
+    "desc": [
+      "Jaffna Fort was begun by the Portuguese in 1618 and captured in 1658 by the Dutch, who enlarged it into the star-shaped stronghold seen today. The British held it from 1795 until 1948. Unlike Galle Fort, it contained only government and military buildings rather than a living town, and it was besieged and badly damaged during the civil war.",
+      "Visitors enter through the old gateway and walk the grassy ramparts, looking across the moat to the lagoon on one side and the town on the other. Much of the interior is ruined, including the Dutch church, and restoration is still under way. There is very little shade, so late afternoon is the most comfortable time and brings good light over the water."
+    ],
+    "highlights": ["Dutch-era ramparts and bastions", "Moat and main gateway", "Views over Jaffna lagoon", "Ruins of the Dutch church"],
+    "todo": ["Walk the full circuit of the ramparts", "Watch the sun set over the lagoon", "Look for coral stone in the old walls", "Combine the visit with the nearby Jaffna Public Library"],
+    "activities": ["Heritage walk", "Photography", "Sunset viewing"],
+    "best": "February to September, when the north is driest",
+    "duration": "1 to 2 hours",
+    "travel": "The fort stands on the southern edge of Jaffna town, a short tuk-tuk ride or walk from the centre. Jaffna is reached from Colombo by train on the Northern Line or by road along the A9.",
+    "tips": ["Carry water and a hat, as the ramparts are fully exposed to the sun", "Wear sturdy shoes because the walls and paths are uneven", "Keep back from unfenced rampart edges"],
+    "access": null,
+    "region": "North"
+  },
+  "nallur-kandaswamy-temple": {
+    "intro": "Jaffna's most important Hindu temple, dedicated to Murugan, where daily pujas and a great summer festival draw worshippers to historic Nallur.",
+    "desc": [
+      "Nallur Kandaswamy Kovil is the leading Hindu temple of the Jaffna peninsula, dedicated to Murugan, who is worshipped in the sanctum in the form of the vel, his sacred spear. It stands in Nallur, once the capital of the Jaffna kingdom, and is known for its tall golden gopuram, red and white striped outer walls and exceptionally well kept ritual life.",
+      "Visitors are welcome to enter during pujas, when bells, drums and nadaswaram music fill the pillared halls and priests carry lamps to each shrine. Men must remove shirts before going in, everyone leaves shoes outside, and photography is not permitted inside. The annual festival, usually in July and August, brings huge crowds and chariot processions to the surrounding streets."
+    ],
+    "highlights": ["Golden entrance gopuram", "Murugan sanctum with the sacred vel", "Pillared halls and temple tank", "Annual Nallur festival processions", "Historic Nallur quarter"],
+    "todo": ["Attend an afternoon puja", "Walk around the striped outer walls", "Explore the old royal sites of Nallur nearby", "Try a Jaffna ice cream at the parlours near the temple"],
+    "activities": ["Temple visit", "Heritage walk", "Photography"],
+    "best": "February to September; July and August for the annual festival",
+    "duration": "1 to 2 hours",
+    "travel": "The temple is in Nallur, a short tuk-tuk or bus ride north-east of central Jaffna along Point Pedro Road.",
+    "tips": ["Men must go bare-chested inside and everyone should cover their legs", "Leave shoes and cameras outside the temple", "Expect very large crowds during the festival season"],
+    "access": null,
+    "region": "North"
+  },
+  "kelaniya-temple": {
+    "intro": "One of Sri Lanka's most revered Buddhist temples, beside the Kelani River near Colombo, admired for its vivid twentieth-century murals.",
+    "desc": [
+      "Kelaniya Raja Maha Vihara stands 11 km north-east of Colombo on the bank of the Kelani River. Buddhists believe the Buddha himself visited this spot, which makes it one of the island's most sacred places. A popular saying links the temple's fortunes to those of the country, and its image house holds celebrated murals painted by Solias Mendis in the twentieth century.",
+      "Inside, the walls are covered with paintings of the Buddha's life and episodes from Sri Lankan history, and a large reclining Buddha fills one chamber. Outside, worshippers circle the white stupa and bo tree with flowers and oil lamps. It is a working temple and is busiest on poya days and during the Duruthu Perahera in January."
+    ],
+    "highlights": ["Murals by Solias Mendis", "Reclining Buddha image", "White stupa and sacred bo tree", "Stone carvings on the image house", "Duruthu Perahera in January"],
+    "todo": ["Study the mural cycles in the image house", "Join worshippers offering flowers at the stupa", "Walk around the bo tree terrace", "Visit on a poya evening to see the lamps lit"],
+    "activities": ["Temple visit", "Heritage walk", "Photography"],
+    "best": "Year round; January for the Duruthu Perahera",
+    "duration": "1 to 2 hours",
+    "travel": "Kelaniya is a short drive from central Colombo by taxi, tuk-tuk or bus, just off the Colombo to Kandy road.",
+    "tips": ["Cover shoulders and knees, and white clothing is appreciated", "Remove shoes and hats before entering the temple grounds", "Never pose with your back to a Buddha image"],
+    "access": null,
+    "region": "Colombo and surrounds"
+  },
+  "ruwanwelisaya": {
+    "intro": "The great white stupa of Anuradhapura, built by King Dutugemunu and still the living heart of the sacred city for pilgrims.",
+    "desc": [
+      "Ruwanwelisaya, also called the Maha Thupa, was built by King Dutugemunu around 140 BC and is counted among both the eight and the sixteen most venerated Buddhist sites in Sri Lanka. Restored in the early twentieth century after long neglect, it now rises 103 metres, a gleaming white dome ringed by a wall of sculpted elephants.",
+      "Unlike the brick ruins elsewhere in Anuradhapura, this is a place of active worship. Pilgrims dressed in white walk barefoot around the stone terrace carrying lotus flowers, and on poya days long cloth banners are carried in procession to wrap the dome. Come early or towards dusk, when the paving is cooler and the stupa is floodlit after dark."
+    ],
+    "highlights": ["Restored white dome of the Maha Thupa", "Elephant wall around the terrace", "Shrines and Buddha images at the base", "Evening floodlighting and pilgrim processions"],
+    "todo": ["Walk clockwise around the stupa terrace", "Watch pilgrims make flower offerings", "Follow the path on to the Sri Maha Bodhi", "Return at dusk to see the dome lit"],
+    "activities": ["Temple visit", "Heritage walk", "Photography", "Cycling"],
+    "best": "May to September, the dry season in the north-central plains",
+    "duration": "1 to 2 hours",
+    "travel": "The stupa is in the sacred city of Anuradhapura, a short ride by tuk-tuk or bicycle from the new town. Anuradhapura has rail and bus links with Colombo.",
+    "tips": ["Shoes and hats come off at the terrace, so bring socks for hot stone", "Wear modest clothing, preferably white or light colours", "Visit on a poya day for atmosphere, or avoid it if you prefer quiet"],
+    "access": null,
+    "region": "Cultural Triangle"
+  },
+  "jetavanaramaya": {
+    "intro": "A colossal brick stupa in Anuradhapura that was the third tallest structure in the ancient world when King Mahasena built it.",
+    "desc": [
+      "Jetavanaramaya was begun by King Mahasena, who reigned from 273 to 301, and completed by his son. At its original 122 metres it was the world's tallest stupa and stood behind only two Egyptian pyramids in height. It also marks a turning point in the island's religious history, built during a period of rivalry between Theravada and Mahayana Buddhist orders.",
+      "Where Ruwanwelisaya is white and polished, Jetavanaramaya has been left as bare red brick, and its sheer bulk is best appreciated by walking right around the base. The stupa stands a little lower today than when first built. Around it lie the ruins of the Jetavana monastery, with pillars, bathing ponds and an image house, and far fewer visitors than the main shrines."
+    ],
+    "highlights": ["Vast red-brick dome", "Carved frontispieces at the base", "Ruins of the Jetavana monastery", "Jetavana archaeological museum"],
+    "todo": ["Circle the base to take in its scale", "Explore the monastery ruins in the parkland", "Photograph the brickwork in early morning light", "Visit the nearby site museum"],
+    "activities": ["Heritage walk", "Temple visit", "Photography", "Cycling"],
+    "best": "May to September, the dry season in the north-central plains",
+    "duration": "About 1 hour",
+    "travel": "Jetavanaramaya lies in the eastern part of Anuradhapura's ancient city, easily reached by bicycle or tuk-tuk from the new town or from Ruwanwelisaya.",
+    "tips": ["Remove shoes and hats on the stupa platform", "Go early, as the open site becomes very hot by midday", "Watch for monkeys around the ruins and keep food packed away"],
+    "access": null,
+    "region": "Cultural Triangle"
+  },
+  "isurumuniya": {
+    "intro": "A small rock temple beside Tissa Wewa in Anuradhapura, known for the Isurumuniya Lovers and other finely carved stone reliefs.",
+    "desc": [
+      "Isurumuniya is a Buddhist temple built into and around a rock outcrop near Tissa Wewa in Anuradhapura. It is modest in size beside the city's giant stupas, but it holds some of the best loved carvings in Sri Lanka: the Isurumuniya Lovers, the Royal Family and the playful elephants carved above the pond at the foot of the rock.",
+      "A visit takes in the pond and its elephant reliefs, the shrine cut into the rock and a small museum where the Lovers and Royal Family panels are displayed. Steps lead to the top of the outcrop for a view over the paddy fields and treetops. It pairs well with a late afternoon walk along the Tissa Wewa bund."
+    ],
+    "highlights": ["Isurumuniya Lovers carving", "Elephant Pond reliefs", "Royal Family carving", "Rock shrine and summit viewpoint"],
+    "todo": ["See the carvings in the small museum", "Spot the elephants above the pond", "Climb the rock for the view", "Walk the Tissa Wewa bund at sunset"],
+    "activities": ["Temple visit", "Heritage walk", "Photography", "Sunset viewing"],
+    "best": "May to September, the dry season in the north-central plains",
+    "duration": "About 1 hour",
+    "travel": "The temple is on the southern side of Anuradhapura's ancient city, near Tissa Wewa, a short tuk-tuk or bicycle ride from the new town.",
+    "tips": ["Dress modestly and remove shoes at the entrance", "The rock steps are steep and can be hot underfoot", "Bats roost in the rock crevices, so expect some smell near the shrine"],
+    "access": null,
+    "region": "Cultural Triangle"
+  },
+  "gal-vihara": {
+    "intro": "Four Buddha figures carved from a single granite face at Polonnaruwa, widely regarded as the finest work of ancient Sinhalese sculptors.",
+    "desc": [
+      "Gal Vihara, originally called the Uttararama, was created in the twelfth century under King Parakramabahu I. Four images are cut into one long granite rock: a large seated Buddha, a smaller seated figure inside an artificial cave, a standing figure and a great reclining Buddha. Scholars still debate whether the standing figure shows the Buddha or his disciple Ananda.",
+      "The carvings sit at the northern end of the ancient city, and you view them from an open sandy court facing the rock. Look for the natural bands in the stone that run across the faces, and the delicate dent in the reclining figure's pillow. Protective roofs now shade the images, so morning or late afternoon gives the softest light."
+    ],
+    "highlights": ["Reclining Buddha", "Standing figure with crossed arms", "Large seated Buddha in meditation", "Seated Buddha in the rock-cut cave"],
+    "todo": ["Study each of the four figures in turn", "Look closely at the reclining Buddha's pillow and feet", "Cycle on to the Lotus Pond and Tivanka image house", "Join pilgrims offering flowers before the images"],
+    "activities": ["Temple visit", "Heritage walk", "Photography", "Cycling"],
+    "best": "May to September, when Polonnaruwa is driest",
+    "duration": "30 minutes to 1 hour, as part of a full day at Polonnaruwa",
+    "travel": "Gal Vihara is inside the Polonnaruwa archaeological site, towards its northern end. Most visitors reach it by bicycle, tuk-tuk or car from Polonnaruwa town as part of a circuit of the ruins.",
+    "tips": ["Cover shoulders and knees and remove shoes before approaching the images", "Do not turn your back to the statues for photographs", "Bring water, as the ancient city is hot and spread out"],
+    "access": null,
+    "region": "Cultural Triangle"
+  },
+  "lankatilaka-temple": {
+    "intro": "A fourteenth-century temple crowning a bare rock near Kandy, with Buddhist and Hindu shrines under one roof and wide hill views.",
+    "desc": [
+      "Lankatilaka Vihara stands on a rock outcrop in Udunuwara, about 4 km from Pilimatalawa junction on the Daulagala road. It is considered the finest building of the Gampola era, the fourteenth-century kingdom that preceded Kandy. Its tall white image house holds a seated Buddha and painted walls, while shrines to Hindu deities are built into the same structure.",
+      "The approach is half the pleasure: a flight of steps cut into the rock leads up to the temple, with paddy fields and wooded hills spreading out below. A caretaker usually opens the image house for visitors. Most people combine it with nearby Gadaladeniya and Embekke Devale, which together make a relaxed half-day loop from Kandy."
+    ],
+    "highlights": ["White image house on Panhalgala rock", "Seated Buddha and Kandyan-era paintings", "Hindu deity shrines within the temple", "Rock-cut stairway and hill views", "Rock inscriptions beside the temple"],
+    "todo": ["Climb the rock-cut steps to the temple", "See the painted image house interior", "Walk around the building to find the deity shrines", "Continue to Gadaladeniya and Embekke"],
+    "activities": ["Temple visit", "Heritage walk", "Photography"],
+    "best": "January to April",
+    "duration": "About 1 hour",
+    "travel": "The temple is reached by road from Pilimatalawa, on the Colombo to Kandy road west of Kandy. A tuk-tuk or car hired from Kandy is the simplest way to link it with the neighbouring temples.",
+    "tips": ["Dress modestly and remove shoes before stepping onto the temple rock", "The bare rock gets hot and is slippery when wet", "Carry small change for a donation if the caretaker opens the shrine"],
+    "access": "Reaching the temple involves climbing steps cut into a sloping rock, with uneven surfaces underfoot.",
+    "region": "Kandy and surrounds"
+  },
+  "gadaladeniya-temple": {
+    "intro": "A fourteenth-century stone temple on a rock outcrop at Pilimatalawa, built in a South Indian style rarely seen in Buddhist Sri Lanka.",
+    "desc": [
+      "Gadaladeniya Vihara sits on a flat rock just off the Colombo to Kandy road at Pilimatalawa, roughly 12.5 km west of Kandy. Dating from the Gampola period in the fourteenth century, its main shrine is built almost entirely of carved stone in a style borrowed from South Indian temple architecture, which sets it apart from the timber and plaster temples of the Kandy area.",
+      "Visitors walk across the open rock to the stone shrine, where carved pillars, dancers and musicians frame the doorway and a seated Buddha sits inside. Beside it stands a small stupa sheltered by a roof with four smaller stupas around it. The temple is quiet and quick to see, and lies 3 km from Lankatilaka Vihara."
+    ],
+    "highlights": ["Stone-built main shrine", "Carved pillars and friezes", "Roofed stupa with four smaller stupas", "Rock inscriptions", "Rock-top setting"],
+    "todo": ["Examine the stone carvings at the entrance", "See the seated Buddha in the main shrine", "Walk around the roofed stupa", "Browse the brassware workshops in the nearby village"],
+    "activities": ["Temple visit", "Heritage walk", "Photography"],
+    "best": "January to April",
+    "duration": "30 minutes to 1 hour",
+    "travel": "Turn off the Colombo to Kandy road (A1) at Gadaladeniya junction in Pilimatalawa; the temple is a short way up Gadaladeniya Road. Buses from Kandy pass the junction, and tuk-tuks cover the rest.",
+    "tips": ["Wear clothing that covers shoulders and knees", "You go barefoot on the rock, which heats up by midday", "Pair it with Lankatilaka and Embekke for a half-day trip"],
+    "access": null,
+    "region": "Kandy and surrounds"
+  },
+  "aukana-buddha": {
+    "intro": "A towering standing Buddha carved from a single granite face near Kala Wewa, among the best preserved ancient statues in Sri Lanka.",
+    "desc": [
+      "The Aukana Buddha is a standing figure of the Buddha cut from a granite rock face close to the Kala Wewa reservoir in Anuradhapura District. The statue is carved almost in the round and remains joined to the rock only by a strip at its back. It is traditionally linked to King Dhatusena, builder of Kala Wewa, although its exact date is debated.",
+      "The site is small and peaceful, set in a working monastery away from the main Cultural Triangle circuit. Visitors come to stand at the statue's feet and take in the fine detail of the robe, whose folds are carved with great delicacy. Many people time a visit for early morning, when the rising sun lights the face."
+    ],
+    "highlights": ["Rock-cut standing Buddha", "Finely carved robe folds", "Lotus pedestal", "Kala Wewa reservoir nearby"],
+    "todo": ["View the statue from its base and from further back", "Look at the carving of the robe and raised hand", "Stop at the Kala Wewa bund", "Visit at sunrise for the best light"],
+    "activities": ["Temple visit", "Heritage walk", "Photography"],
+    "best": "May to September, the dry season in the north-central plains",
+    "duration": "About 1 hour",
+    "travel": "Aukana is reached by side roads from Kekirawa, on the road between Dambulla and Anuradhapura. Most visitors come by car or tuk-tuk as a detour between those two towns.",
+    "tips": ["Dress modestly and remove shoes and hats near the statue", "Arrive early for cooler weather and softer light", "Do not pose with your back to the statue"],
+    "access": null,
+    "region": "Cultural Triangle"
+  },
+  "dondra-head-lighthouse": {
+    "intro": "Sri Lanka's tallest lighthouse stands at Dondra Head, the island's southernmost point, with nothing but open ocean to the south.",
+    "desc": [
+      "Dondra Head Lighthouse rises from a palm-fringed headland near the village of Dondra, about six kilometres south-east of Matara. It is the tallest lighthouse in Sri Lanka and marks the southernmost tip of the island. The white tower dates from the British colonial period and is still a working light, operated by the Sri Lanka Ports Authority.",
+      "Most visitors come to stroll the grassy grounds, watch waves break on the rocks below and stand at the bottom of the country. Access to the tower itself varies, so do not count on climbing it. The headland is breezy and photogenic towards sunset, and it combines easily with the Devinuwara temple in Dondra town."
+    ],
+    "highlights": ["White octagonal lighthouse tower", "Southernmost point of Sri Lanka", "Rocky shoreline and coconut palms", "Devinuwara temple nearby"],
+    "todo": ["Walk around the base of the lighthouse", "Watch the surf from the rocky point", "Photograph the tower through the palms", "Visit the Devinuwara shrine in Dondra"],
+    "activities": ["Photography", "Sunset viewing", "Heritage walk", "Picnicking"],
+    "best": "December to April",
+    "duration": "About 1 hour",
+    "travel": "From Matara, take the coast road east to Dondra and turn down the lane to the headland. Tuk-tuks from Matara make the trip easily, and buses along the coast road stop in Dondra.",
+    "tips": ["Do not rely on being able to climb the tower", "Stay well back from the rocks, as waves and currents here are strong", "Bring a hat, since there is little shade on the point"],
+    "access": null,
+    "region": "South Coast"
+  },
+  "nuwara-eliya": {
+    "intro": "Sri Lanka's highest and coolest town, ringed by tea estates and still marked by the bungalows, gardens and golf course of its colonial past.",
+    "desc": [
+      "Nuwara Eliya sits at 1,868 metres in the Central Province and has the coolest climate in Sri Lanka. It is regarded as the most important area for tea production on the island and lies beneath Pidurutalagala, the country's tallest mountain. Old hotels, a red-brick post office, Victoria Park and a golf course give the town an atmosphere quite unlike anywhere on the coast.",
+      "Days here are spent visiting tea factories, walking through estates and around Lake Gregory, or using the town as a base for hikes such as Single Tree Hill and early starts for Horton Plains. Evenings are properly cold, so bring a jumper and a rain jacket. April is the local holiday season, when the town is lively and rooms fill up."
+    ],
+    "highlights": ["Tea estates and factories", "Lake Gregory", "Victoria Park", "Colonial-era post office and hotels", "Views of Pidurutalagala"],
+    "todo": ["Tour a working tea factory", "Walk up Single Tree Hill through the tea", "Stroll in Victoria Park", "Take a day trip to Horton Plains", "Browse the market for highland vegetables and strawberries"],
+    "activities": ["Tea tasting", "Hiking", "Train journey", "Boating", "Photography", "Birdwatching"],
+    "best": "February to April",
+    "duration": "2 to 3 nights",
+    "travel": "The nearest railway station is Nanu Oya on the Main Line, a short drive from town by taxi, tuk-tuk or bus. By road, Nuwara Eliya is reached from Kandy on the A5 or from Colombo via Hatton on the A7.",
+    "tips": ["Pack warm layers, as nights can be close to freezing in the cooler months", "Mist and rain arrive quickly, so carry a waterproof on walks", "Book accommodation well ahead for April"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "hatton": {
+    "intro": "A busy hill town known as Sri Lanka's tea capital, surrounded by estates and used as the main gateway to Adam's Peak.",
+    "desc": [
+      "Hatton lies at 1,271 metres in Nuwara Eliya District and grew up in British colonial times to serve coffee and later tea plantations. It is the hub for the tea districts of Maskeliya, Talawakelle, Bogawantalawa and Dickoya, and takes its name from a village in Aberdeenshire. Several neighbouring estates carry Scottish names for the same reason.",
+      "The town itself is a crowded, workaday place of shops and bus stands, and the appeal lies in the valleys around it: tea slopes, estate bungalows and the Castlereagh and Maussakelle reservoirs. Many travellers arrive by train and continue by road to Dalhousie for the night climb of Adam's Peak. Expect cool, often misty weather."
+    ],
+    "highlights": ["Tea estates of Dickoya and Bogawantalawa", "Castlereagh Reservoir", "Main Line railway station", "Road to Adam's Peak", "Christ Church Warleigh at Dickoya"],
+    "todo": ["Arrive on the hill country train", "Drive the estate roads towards Maskeliya", "Visit a tea factory in the surrounding valleys", "Set out for Adam's Peak from here"],
+    "activities": ["Tea tasting", "Train journey", "Hiking", "Photography"],
+    "best": "December to April",
+    "duration": "1 to 2 nights",
+    "travel": "Hatton is on the Main Line railway between Kandy and Badulla, and on the A7 road from Colombo. Buses and taxis run from the station to Maskeliya and Dalhousie for Adam's Peak.",
+    "tips": ["Reserve train seats in advance, as this line is popular", "Bring warm clothing and a waterproof", "Stay out in the tea valleys rather than in town if you want quiet"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "bandarawela": {
+    "intro": "A mild-weathered Uva hill town on the Main Line railway, useful as a quieter base for tea country between Haputale and Ella.",
+    "desc": [
+      "Bandarawela is the second largest town in Badulla District, 28 km from Badulla itself. Its altitude gives it gentle weather throughout the year, which has long made it a favourite retreat for Sri Lankan holidaymakers. The town keeps traces of its colonial history and sits among tea estates and market gardens on the drier, eastern side of the hills.",
+      "Travellers generally use Bandarawela as a practical, less touristy base rather than a sight in itself. The market and bazaar streets are lively, the train ride in either direction is scenic, and Ella, Haputale and the Dowa rock temple are all within easy reach. Accommodation tends to be calmer here than in neighbouring Ella."
+    ],
+    "highlights": ["Colonial-era town centre", "Uva tea estates", "Dowa rock temple nearby", "Hill country railway station", "Local produce market"],
+    "todo": ["Ride the train to Ella or Haputale", "Visit the Dowa rock temple", "Walk through the town market", "Take a day trip to tea estates around Haputale"],
+    "activities": ["Tea tasting", "Train journey", "Hiking", "Temple visit", "Photography"],
+    "best": "January to April, and June to September",
+    "duration": "1 to 2 nights",
+    "travel": "Bandarawela has a station on the Main Line between Haputale and Ella, with trains from Colombo and Kandy. It is also well connected by road and bus to Badulla, Ella and Haputale.",
+    "tips": ["Bring a light jumper for the evenings", "Use local buses or the train for cheap hops to nearby towns", "Expect heavier rain towards the end of the year"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "talawakele": {
+    "intro": "The main town of the Dimbula tea district, set on the A7 and the hill railway close to St. Clair's and Devon waterfalls.",
+    "desc": [
+      "Talawakele, at 1,198 metres, is the centre of Dimbula, the largest tea growing area in Sri Lanka. It stands on the A7 between Hatton and Nuwara Eliya and has one of the principal stations on the Main Line. The Tea Research Institute of Sri Lanka is based nearby, which underlines how closely the town is tied to the industry.",
+      "For visitors, Talawakele is mostly a stopping point amid fine estate scenery. The road towards Hatton passes viewpoints for St. Clair's Falls and Devon Falls, both seen across deep tea valleys, and there are tea centres along the way for a cup with a view. The town centre is small and functional, with shops, a market and the station."
+    ],
+    "highlights": ["Dimbula tea estates", "St. Clair's Falls viewpoint", "Devon Falls viewpoint", "Talawakele railway station", "Upper Kotmale reservoir"],
+    "todo": ["Stop at the roadside waterfall viewpoints", "Drink Dimbula tea at an estate tea centre", "Watch the train wind through the valley", "Drive the A7 between Hatton and Nuwara Eliya"],
+    "activities": ["Tea tasting", "Train journey", "Photography"],
+    "best": "January to April",
+    "duration": "Half a day",
+    "travel": "Talawakele is on the A7 road between Hatton and Nuwara Eliya, and its station is served by Main Line trains between Kandy and Badulla.",
+    "tips": ["Waterfalls are fuller after rain but the valley is often misty then", "Pull over only at marked viewpoints on the winding road", "Carry a warm layer and a waterproof"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "pedro-tea-estate": {
+    "intro": "A working tea estate and factory just outside Nuwara Eliya, offering short guided tours and a cup of high-grown tea among the bushes.",
+    "desc": [
+      "Pedro Tea Estate lies on the Kandapola road a short way from Nuwara Eliya town, on slopes below Pidurutalagala. It is one of the easiest places in the area to see how high-grown Ceylon tea is made, with an old factory that still uses traditional machinery and guides who explain each stage from withering to grading.",
+      "A visit usually means a brief guided walk through the factory followed by tea at the estate's tea house, which looks straight out over the plantation. Processing does not run all day, so the machines may be idle when you arrive, and photography inside may be restricted. Paths through the tea lead on towards Lover's Leap waterfall for those who want a walk."
+    ],
+    "highlights": ["Guided factory tour", "Tea house overlooking the estate", "Tea fields below Pidurutalagala", "Walk towards Lover's Leap Falls"],
+    "todo": ["Join a guided tour of the factory", "Taste the estate's tea on the terrace", "Walk among the tea bushes", "Buy tea from the estate shop"],
+    "activities": ["Tea tasting", "Hiking", "Photography"],
+    "best": "February to April",
+    "duration": "1 to 2 hours",
+    "travel": "The estate is a short tuk-tuk or taxi ride from Nuwara Eliya town along the Kandapola road. Local buses towards Kandapola also pass the entrance.",
+    "tips": ["Ask at the entrance whether the factory is processing that day", "Check the rules before taking photographs inside", "Bring a jacket, as the estate is exposed and often misty"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "damro-labookellie": {
+    "intro": "A large roadside tea centre and factory on the Kandy to Nuwara Eliya road, popular for quick tours and tea with a valley view.",
+    "desc": [
+      "Damro Labookellie Tea Centre belongs to the Labookellie estate, one of the best known plantations on the A5 between Kandy and Nuwara Eliya. Long familiar to travellers under its former Mackwoods name, it spreads across steep slopes on the climb towards Nuwara Eliya and is set up to receive passing visitors without any booking.",
+      "Most people stop for under an hour. Guides lead short tours of the factory and explain how leaf becomes black tea, and afterwards there is a tea room and shop with seating that looks across the estate. It is a convenient break on a long, winding drive, and can be busy with coaches around the middle of the day."
+    ],
+    "highlights": ["Short guided factory tour", "Tea room with estate views", "Labookellie tea slopes", "Tea shop"],
+    "todo": ["Take the factory tour", "Have tea and cake in the tea room", "Photograph pluckers at work on the slopes", "Pick up tea to take home"],
+    "activities": ["Tea tasting", "Photography"],
+    "best": "January to April",
+    "duration": "About 1 hour",
+    "travel": "The centre is directly beside the A5 on the way from Kandy to Nuwara Eliya, north of Nuwara Eliya town. It is easiest to visit with a car and driver, though buses on the route pass the gate.",
+    "tips": ["Arrive early or late in the day to avoid tour groups", "Ask before photographing tea pluckers", "Carry a warm layer, as it is noticeably cooler here than in Kandy"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "bluefield-tea-gardens": {
+    "intro": "A tea factory and gardens at Ramboda on the Kandy to Nuwara Eliya road, where visitors tour the works and walk among the bushes.",
+    "desc": [
+      "Bluefield Tea Gardens is a working estate and factory at Ramboda, part of the way up the A5 from Kandy to Nuwara Eliya. It sits in a stretch of steep, green country known for the Ramboda waterfalls, and offers a slightly lower-altitude look at tea growing than the estates on the outskirts of Nuwara Eliya.",
+      "Visitors are shown around the factory by a guide, can walk a little way into the tea gardens and finish with a tasting. There is a shop and a restaurant on site, which makes it a handy lunch or tea stop on the drive. Allow extra time if you want to see the nearby falls as well."
+    ],
+    "highlights": ["Guided factory visit", "Walks in the tea gardens", "Tea tasting and shop", "Ramboda valley scenery"],
+    "todo": ["Tour the tea factory", "Walk among the tea bushes", "Taste and compare different grades of tea", "Stop at Ramboda Falls nearby"],
+    "activities": ["Tea tasting", "Photography"],
+    "best": "January to April",
+    "duration": "About 1 hour",
+    "travel": "The gardens are beside the A5 at Ramboda, between Kandy and Nuwara Eliya. Most visitors stop with a car and driver; buses between the two towns also pass through Ramboda.",
+    "tips": ["Wear shoes with grip if you plan to walk in the tea, as slopes are steep", "Ask before photographing estate workers", "The road has many bends, so allow for a slow drive"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "gregory-lake": {
+    "intro": "The lake at the centre of Nuwara Eliya's leisure life, with boat rides, lakeside paths and cool hill air under tea-covered slopes.",
+    "desc": [
+      "Lake Gregory is a reservoir on the southern side of Nuwara Eliya town, created in the 1870s during the governorship of Sir William Gregory. It is the main outdoor gathering place of the hill station, with a landscaped park along its shore and views across the water to hills planted with tea and topped with forest.",
+      "The atmosphere is that of a cheerful local promenade. Families hire swan-shaped pedal boats, others take motorboat or jet ski rides, and ponies are led along the bank. There are food stalls, lawns for picnics and a path for walking or cycling. Weekends and the April season are crowded, while weekday mornings are calm and often misty."
+    ],
+    "highlights": ["Lakeside park and promenade", "Swan pedal boats and motorboat rides", "Jet ski rides", "Views of the surrounding tea hills"],
+    "todo": ["Take a boat out on the water", "Walk or cycle the lakeside path", "Picnic on the lawns", "Try a jet ski ride", "Watch the mist lift early in the morning"],
+    "activities": ["Boating", "Cycling", "Picnicking", "Photography"],
+    "best": "February to April",
+    "duration": "1 to 2 hours",
+    "travel": "The lake is a short walk or tuk-tuk ride from the centre of Nuwara Eliya, along the road towards Badulla.",
+    "tips": ["Bring a jacket, as wind off the water is cold", "Agree the length and cost of any boat or pony ride before starting", "Come on a weekday morning to avoid crowds"],
+    "access": "The lakeside park is largely level, with paved paths along the shore.",
+    "region": "Hill Country"
+  },
+  "castlereagh-reservoir": {
+    "intro": "A long, still reservoir in the tea valleys near Hatton, edged by estate bungalows and suited to kayaking, walking and quiet stays.",
+    "desc": [
+      "Castlereagh Reservoir was formed by a gravity dam across the Kehelgamu Oya, a major tributary of the Kelani River, close to Hatton. Named after the British statesman Lord Castlereagh, it fills a winding valley whose slopes are covered in tea almost to the waterline. The setting is far quieter than Nuwara Eliya's Lake Gregory, with planters' bungalows rather than a town on its banks.",
+      "Most visitors see the lake from the road between Hatton and Maskeliya, or stay in one of the estate bungalows and guesthouses above it. Activities are gentle: kayaking on calm water, cycling and walking the estate tracks, and visiting tea factories. The little stone church at Warleigh overlooks the water, and seaplanes sometimes land here."
+    ],
+    "highlights": ["Castlereagh dam", "Tea slopes running down to the water", "Christ Church Warleigh", "Historic planters' bungalows", "Estate walking and cycling tracks"],
+    "todo": ["Kayak on the reservoir", "Walk or cycle through the surrounding estates", "Visit the old church at Warleigh", "Photograph the lake in early morning mist"],
+    "activities": ["Kayaking", "Hiking", "Cycling", "Tea tasting", "Photography", "Fishing"],
+    "best": "December to April",
+    "duration": "Half a day, or 1 to 2 nights in the valley",
+    "travel": "The reservoir lies beside the road from Hatton towards Maskeliya and Adam's Peak. Hatton, on the Main Line railway, is the nearest station, with taxis and buses onward.",
+    "tips": ["Arrange water activities through your accommodation rather than expecting hire on the shore", "Water levels drop noticeably in dry spells", "Leeches are common on estate paths after rain"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "st-clairs-tea-estate": {
+    "intro": "A castle-style tea centre on the St. Clair estate at Talawakele, where you drink Dimbula tea facing St. Clair's Falls.",
+    "desc": [
+      "The Mlesna Tea Castle stands on the St. Clair estate beside the A7 at Talawakele, built in the style of a stone castle and run by the Mlesna tea company. What sets it apart from other tea stops is its position directly across the valley from St. Clair's Falls, one of the widest waterfalls in Sri Lanka.",
+      "Inside are a tea shop, a restaurant and displays on the history of Ceylon tea, with terraces and windows facing the falls. It is primarily a place to taste and buy tea and enjoy the view rather than to tour a factory. The waterfall's flow has been reduced by the Upper Kotmale hydropower scheme, so it is most impressive after rain."
+    ],
+    "highlights": ["View of St. Clair's Falls", "Castle-style tea centre", "Tea tasting and shop", "Dimbula estate scenery"],
+    "todo": ["Drink tea on the terrace facing the falls", "Browse the range of teas in the shop", "Photograph the waterfall across the valley", "Continue to the Devon Falls viewpoint"],
+    "activities": ["Tea tasting", "Photography"],
+    "best": "January to April for clear views",
+    "duration": "About 1 hour",
+    "travel": "The Tea Castle is on the A7 between Hatton and Talawakele, an easy stop on the drive to or from Nuwara Eliya. Talawakele is the nearest railway station.",
+    "tips": ["Mist can hide the falls, so mornings are often the safer bet", "Expect a thinner waterfall in dry weather", "Combine it with Devon Falls, which is close by on the same road"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "ambewela": {
+    "intro": "High, cool dairy country south-east of Nuwara Eliya, nicknamed Little New Zealand for its green pastures and grazing herds.",
+    "desc": [
+      "Ambewela is a village and hill station about 17 km south-east of Nuwara Eliya, and a service centre for the New Galway tea district. It is best known for Ambewela Farm, a large highland dairy operation whose rolling grassland and black and white cattle look so unlike the rest of Sri Lanka that the area is called Little New Zealand.",
+      "Visitors come to see the cattle sheds and milking, walk the farm roads past open pasture and wind turbines, and buy fresh milk, yoghurt and cheese from the farm outlet. It is a popular family outing for Sri Lankans, so weekends are busy. The air is cold and often misty, and the stop fits naturally with a trip to Horton Plains."
+    ],
+    "highlights": ["Ambewela Farm dairy herds", "Rolling highland pastures", "Farm shop with fresh dairy produce", "Wind turbines on the ridge", "Ambewela railway station"],
+    "todo": ["Watch the cows being milked", "Taste fresh milk and cheese at the farm outlet", "Walk the farm roads through the pastures", "Combine the visit with Horton Plains"],
+    "activities": ["Photography", "Picnicking", "Train journey"],
+    "best": "January to April",
+    "duration": "1 to 2 hours",
+    "travel": "Ambewela is reached by road from Nuwara Eliya on the route towards Pattipola and Horton Plains. It also has a small station on the Main Line between Nanu Oya and Pattipola.",
+    "tips": ["Dress warmly, as wind and mist make it feel colder than Nuwara Eliya", "Follow farm rules and keep to visitor areas around the animals", "Visit on a weekday for fewer crowds"],
+    "access": null,
+    "region": "Hill Country"
+  },
+  "pattipola": {
+    "intro": "A highland village with Sri Lanka's highest railway station, sitting on one of the road approaches to Horton Plains National Park.",
+    "desc": [
+      "Pattipola railway station is the highest in Sri Lanka, at 1,897.5 metres above sea level, and the 66th station on the Main Line, 226.8 km from Colombo. The village around it is small and rural, set among vegetable plots, patches of tea and cloud forest, and it marks one of the road entrances to Horton Plains.",
+      "Rail enthusiasts stop for the station sign recording the altitude and for the slow, scenic ride on either side, where the line climbs to its summit. Hikers pass through early in the morning on the way up to Horton Plains and World's End. Facilities are very limited, the weather is cold and changeable, and mist can close in within minutes."
+    ],
+    "highlights": ["Sri Lanka's highest railway station", "Summit section of the Main Line", "Road entrance to Horton Plains", "Highland vegetable farms and cloud forest"],
+    "todo": ["Photograph the altitude sign at the station", "Ride the train between Nanu Oya and Ohiya", "Head up to Horton Plains for the World's End walk", "Stop at nearby Ambewela on the way back"],
+    "activities": ["Train journey", "Hiking", "Trekking", "Photography", "Birdwatching"],
+    "best": "January to March, when mornings on the plains are clearest",
+    "duration": "A short stop, or half a day with Horton Plains",
+    "travel": "Main Line trains, including the Podi Menike and Udarata Menike expresses, stop at Pattipola. By road it is reached from Nuwara Eliya via Ambewela, and the road continues up to Horton Plains.",
+    "tips": ["Bring warm and waterproof clothing whatever the forecast", "Arrange onward transport in advance, as few vehicles wait at the station", "Start for Horton Plains very early, before cloud covers the viewpoints"],
+    "access": null,
+    "region": "Hill Country"
+  }
+}

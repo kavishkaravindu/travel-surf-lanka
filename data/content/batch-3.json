@@ -1,0 +1,370 @@
+{
+  "kalkudah": {
+    "intro": "Kalkudah Beach is the long, quiet sweep of sand beside busier Pasikudah, suited to travellers who want east coast sea without the resort strip.",
+    "desc": [
+      "Kalkudah Beach lies on the east coast north-west of Batticaloa, separated from the better-known Pasikudah bay by a headland. Where Pasikudah is lined with hotels and has famously shallow water, Kalkudah is a wide, open stretch of sand backed by palms with far fewer buildings. The area was badly hit by the 2004 tsunami and the civil conflict, and tourism has returned here only gradually.",
+      "A visit is mostly about space and calm: long walks on near-empty sand, fishing boats drawn up on the shore and a swim when the sea is settled. The water is more exposed than at Pasikudah, so conditions vary from day to day. Facilities on the beach itself are few, and most visitors stay or eat around Pasikudah and come across for the quiet."
+    ],
+    "highlights": ["Long, uncrowded sandy bay", "Palm-fringed shoreline", "Local fishing boats", "Neighbouring Pasikudah bay"],
+    "todo": ["Walk the length of the bay at sunrise", "Swim when the sea is calm", "Watch fishermen bring in their catch", "Combine it with a dip at Pasikudah"],
+    "activities": ["Swimming", "Photography", "Picnicking"],
+    "best": "May to September",
+    "duration": "Half a day",
+    "travel": "Kalkudah is reached by road from Batticaloa or from Polonnaruwa via Valaichchenai, the nearest town. Trains on the Batticaloa line also serve the Valaichchenai area.",
+    "tips": ["Bring water, snacks and shade, as there is little on the beach itself", "The sea is more open here than at Pasikudah, so check conditions before swimming", "Dress modestly away from the beach in this conservative area"],
+    "access": null,
+    "region": "East Coast"
+  },
+  "kalpitiya": {
+    "intro": "A sandy peninsula between the Puttalam Lagoon and the open sea, Kalpitiya is Sri Lanka's kitesurfing centre and a base for dolphin watching.",
+    "desc": [
+      "Kalpitiya is a coastal town on a narrow peninsula in Puttalam District, with the Indian Ocean on one side and a broad lagoon on the other. That geography sets it apart from other Sri Lankan beach areas: steady winds and flat lagoon water have made it the island's main kitesurfing base, while the sea offshore is known for large pods of spinner dolphins and the coral of Bar Reef.",
+      "Days here are shaped by wind and sea rather than sights. Kiters head to the lagoon and sandbars, boats leave early in the morning to look for dolphins and sometimes whales, and in calm months trips run out to snorkel on Bar Reef. The beaches are long, dry and undeveloped, and accommodation is spread out, so arrange activities and transport through where you stay."
+    ],
+    "highlights": ["Kalpitiya Lagoon kitesurfing spots", "Spinner dolphins offshore", "Bar Reef", "Kalpitiya Dutch Fort", "Long sandy beaches of the peninsula"],
+    "todo": ["Take a kitesurfing lesson on the lagoon", "Join an early morning dolphin watching boat", "Snorkel at Bar Reef in the calm season", "Paddle a kayak through the lagoon mangroves", "Watch the sun set over the sea from the beach"],
+    "activities": ["Kitesurfing", "Dolphin watching", "Whale watching", "Snorkelling", "Kayaking", "Boating"],
+    "best": "November to April for dolphins and snorkelling; May to October for the strongest kitesurfing winds",
+    "duration": "2 to 3 nights",
+    "travel": "Kalpitiya is reached by road, turning off the Colombo to Puttalam highway at Palavi just south of Puttalam and driving up the peninsula. Buses run from Puttalam, though a car or tuk-tuk is useful for reaching the scattered beach stays.",
+    "tips": ["Choose boat operators who keep their distance from dolphins and do not chase the pods", "Check which wind season suits your kitesurfing level before booking", "Sun and wind are strong on the open peninsula, so bring sun protection and plenty of water"],
+    "access": null,
+    "region": "North West"
+  },
+  "bentota": {
+    "intro": "Bentota pairs a wide golden beach with the calm Bentota River, making it the south-west coast's best-known spot for water sports.",
+    "desc": [
+      "Bentota is a coastal town in Galle District, around 65 kilometres south of Colombo, on the southern bank of the Bentota River mouth. Its particular draw is having two kinds of water side by side: a long, broad ocean beach and a sheltered river and lagoon behind it. That combination has made it one of the island's longest-established resort areas and its main centre for motorised and towed water sports.",
+      "Most visitors divide their time between the sand and the river. Operators along the riverbank offer jet skiing, banana boat rides, waterskiing and windsurfing, while slower boat trips head upstream through mangroves to look for birds and water monitors. The sea is good for swimming in season but can be rough in the monsoon months. The gardens of Lunuganga and Brief, created by the Bawa brothers, are a short drive inland."
+    ],
+    "highlights": ["Bentota Beach", "Bentota River and lagoon", "Mangrove river safaris", "Lunuganga, Geoffrey Bawa's country estate", "Brief Garden"],
+    "todo": ["Try jet skiing or a banana boat ride on the river", "Take a boat safari through the mangroves", "Swim and walk on the main beach", "Visit Lunuganga or Brief Garden", "Watch the sunset from the sand spit by the river mouth"],
+    "activities": ["Swimming", "Boating", "Birdwatching", "Sunset viewing", "Fishing"],
+    "best": "November to April",
+    "duration": "1 to 2 nights",
+    "travel": "Bentota is on the main Colombo to Galle coast road and on the coastal railway line, with stations at Bentota and neighbouring Aluthgama. It is also a short drive from the Southern Expressway.",
+    "tips": ["Agree what is included before starting any water sports session and check that life jackets are provided", "From about May to October the sea can be rough, so follow local advice and warning flags", "Go on the river early in the morning for the best chance of seeing birds"],
+    "access": null,
+    "region": "West Coast"
+  },
+  "dickwella-beach": {
+    "intro": "Sheltered by headlands and reefs, Dickwella Beach is a long, gently curving bay east of Matara with some of the south coast's safer swimming.",
+    "desc": [
+      "Dickwella Beach fronts the small market town of Dikwella, 22 kilometres east of Matara. The bay is long and sandy, and it is protected by headlands, reefs and sandbars, which makes the water calmer than on many neighbouring stretches of the south coast. Unlike the surf-focused coves nearby, it remains a working town beach, with fishing boats at one end and plenty of room to spread out.",
+      "Visitors come to swim, walk the length of the bay and enjoy a slower pace than in Mirissa or Unawatuna. The town behind the beach has a lively market and everyday shops. A short ride inland is Wewurukannala Vihara, home to Sri Lanka's largest seated Buddha statue, and the surf cove of Hiriketiya is just around the eastern headland, so the three combine easily in one day."
+    ],
+    "highlights": ["Reef-sheltered swimming bay", "Wewurukannala Vihara and its seated Buddha", "Dikwella town market", "Hiriketiya cove next door"],
+    "todo": ["Swim in the calmer parts of the bay", "Walk the beach from end to end", "Visit Wewurukannala Vihara", "Browse the town market", "Stroll over to Hiriketiya for the surf scene"],
+    "activities": ["Swimming", "Temple visit", "Photography", "Sunset viewing"],
+    "best": "December to April",
+    "duration": "Half a day to a full day",
+    "travel": "Dickwella is on the main south coast road between Matara and Tangalle, with frequent buses passing through the town. The beach is a short walk from the main road.",
+    "tips": ["Even in a sheltered bay, ask locally where it is safest to swim on the day", "Cover shoulders and knees if you visit the temple", "Keep clear of the fishing boats and nets at the working end of the beach"],
+    "access": null,
+    "region": "South Coast"
+  },
+  "kudawella-beach": {
+    "intro": "Kudawella is a working fishing bay between Dickwella and Tangalle, visited mainly for the Hummanaya blowhole on the rocky headland beside it.",
+    "desc": [
+      "Kudawella Beach curves around a fishing village and harbour on the south coast, in Hambantota District. What brings travellers here is Hummanaya, the only known blowhole in Sri Lanka and often described as the second largest in the world. Its name comes from the deep \"hoo\" sound that can be heard some distance away when sea water is forced up through a cleft in the rock.",
+      "The blowhole is reached on foot from the village, along a lane of fish and snack stalls and then up a path with steps to a viewing platform. How high the spray shoots depends on the swell, so some visits bring towering jets and others little more than mist and noise. The bay itself is a place to watch boats and fishermen rather than a resort beach."
+    ],
+    "highlights": ["Hummanaya blowhole", "Blowhole viewing platform", "Kudawella fishing harbour", "Colourful fishing boats in the bay"],
+    "todo": ["Walk up to the blowhole viewing platform", "Listen for the sound before each jet of spray", "Watch the fishing boats come in at the harbour", "Try fried fish from the stalls on the lane"],
+    "activities": ["Photography", "Hiking", "Picnicking"],
+    "best": "May to September, when south-west monsoon swell makes the blowhole most active",
+    "duration": "1 to 2 hours",
+    "travel": "Kudawella is signposted off the main coast road between Dickwella and Tangalle. Buses on that road stop at the turn-off, from where a tuk-tuk or a walk leads to the village and blowhole.",
+    "tips": ["Stay behind the railings, as the rocks around the blowhole are wet and slippery", "Be patient, since the biggest jets come only with certain waves", "Wear shoes with grip for the path and steps"],
+    "access": "Reaching the blowhole involves a walk from the village and a climb on a path with steps to the viewing platform.",
+    "region": "South Coast"
+  },
+  "rekawa-beach": {
+    "intro": "East of Tangalle, Rekawa Beach is one of Sri Lanka's most important sea turtle nesting sites, with a community-run night watch.",
+    "desc": [
+      "Rekawa Beach is a long, undeveloped stretch of sand east of Tangalle, backed by scrub and a lagoon. It is known above all as a nesting beach for sea turtles, and several species come ashore here, the green turtle most often. Rather than a hatchery with tanks, Rekawa has a community turtle watch in which local people, many of them former egg collectors, guard nests where they are laid.",
+      "Visits take place after dark. You gather at the turtle watch centre, wait while guides patrol the sand, and are then led quietly to a turtle if one comes up to nest. Sightings are never guaranteed and the wait can be long. By day the beach is wild and almost empty, good for walking, though the sea here is rough and not suited to casual swimming."
+    ],
+    "highlights": ["Nesting sea turtles", "Rekawa Turtle Watch centre", "Long, undeveloped beach", "Rekawa lagoon"],
+    "todo": ["Join the guided night turtle watch", "Walk the empty beach in the late afternoon", "Learn about turtle conservation from the local guides", "Look for birds around the lagoon"],
+    "activities": ["Turtle watching", "Wildlife watching", "Birdwatching", "Photography"],
+    "best": "Turtles nest through the year, with the first half of the year generally busier",
+    "duration": "An evening",
+    "travel": "Rekawa is reached by tuk-tuk or car from Tangalle, turning off the road towards Hambantota and following a minor road to the coast. There is no convenient public transport at night, so arrange a return ride.",
+    "tips": ["Use no flash photography or white torches, and follow the guides' instructions at all times", "Wear dark clothing and be prepared to wait quietly on the sand", "Do not swim here, as currents are strong"],
+    "access": null,
+    "region": "South Coast"
+  },
+  "polhena-beach": {
+    "intro": "Polhena Beach in Matara has a shallow reef-protected lagoon where families bathe and snorkellers regularly meet sea turtles close to shore.",
+    "desc": [
+      "Polhena Beach sits on the western side of Matara town on the south coast. A line of reef runs parallel to the shore and breaks the waves, leaving a shallow, calm pool between rocks and sand. That natural barrier makes it one of the gentler bathing spots along this coast, and it is a favourite with local families as much as with foreign visitors.",
+      "The beach is small and sociable rather than secluded, and it gets busy at weekends and on public holidays. Bring or hire a mask and you can float over coral and reef fish, and green turtles often feed in the shallows. Local snorkelling guides offer to take visitors out to the better parts of the reef. Go early in the morning for clearer water and fewer people."
+    ],
+    "highlights": ["Reef-sheltered natural pool", "Green turtles in the shallows", "Coral and reef fish close to shore", "Local family beach atmosphere"],
+    "todo": ["Snorkel inside the reef", "Look for turtles feeding near the rocks", "Bathe in the shallow lagoon", "Visit Matara's fort and town afterwards"],
+    "activities": ["Swimming", "Snorkelling", "Turtle watching", "Picnicking"],
+    "best": "December to April",
+    "duration": "Half a day",
+    "travel": "Polhena is a short tuk-tuk ride from the centre of Matara, which has a main bus station and a railway station on the coastal line.",
+    "tips": ["Do not touch, feed or chase the turtles, and avoid standing on coral", "Stay inside the reef, as the sea beyond it can be rough", "Wear reef shoes if you have them, since the bottom is rocky in places"],
+    "access": null,
+    "region": "South Coast"
+  },
+  "dalawella-beach": {
+    "intro": "A reef turns the shallows of Dalawella Beach into a calm natural pool, overlooked by one of the south coast's most photographed rope swings.",
+    "desc": [
+      "Dalawella Beach lies east of Unawatuna on the road towards Thalpe, in Galle District. A band of reef and rock close to shore shelters part of the bay, creating a calm, clear lagoon that feels quite different from the open surf nearby. It is best known for a rope swing hung from a leaning palm at one of the beachfront guesthouses, which swings out over the sand and water.",
+      "The beach is narrow and relaxed, lined with small guesthouses and cafes rather than large hotels. People come to float in the lagoon, take a turn on the swing and stay for sunset, when the light is at its best for photographs. Sea turtles are sometimes seen grazing near the rocks. The swing belongs to a private property, so expect to ask before using it."
+    ],
+    "highlights": ["Palm tree rope swing", "Reef-sheltered lagoon", "Rocky outcrops in the shallows", "Sunset views along the bay"],
+    "todo": ["Swim in the calm lagoon behind the reef", "Take a turn on the rope swing", "Look for turtles near the rocks", "Stay on the sand for sunset"],
+    "activities": ["Swimming", "Snorkelling", "Photography", "Sunset viewing"],
+    "best": "December to April",
+    "duration": "Half a day",
+    "travel": "Dalawella is on the main Galle to Matara coast road just east of Unawatuna, a short tuk-tuk or bus ride from either Unawatuna or Galle.",
+    "tips": ["Come early or late in the day to avoid a queue for the swing", "Outside the sheltered section the sea can have strong currents", "Watch your footing on the reef and rocks, which are sharp and slippery"],
+    "access": null,
+    "region": "South Coast"
+  },
+  "jungle-beach": {
+    "intro": "Tucked below the forested Rumassala headland beside Unawatuna, Jungle Beach is a small sheltered cove reached by a footpath through the trees.",
+    "desc": [
+      "Jungle Beach is a small cove on the Rumassala headland, between Unawatuna and Galle harbour. Its setting gives it the name: thick forest runs down the hillside almost to the sand, and the bay faces away from the open ocean, so the water is usually calm. It offers a very different mood from the long, busy main beach at Unawatuna on the other side of the hill.",
+      "Getting there is part of the visit, with a walk or tuk-tuk ride over Rumassala and then a path down through the trees. The cove is small and can fill up by late morning. The water is good for a swim and some snorkelling near the rocks, and there is usually a simple cafe on the beach. Many people combine it with the Japanese Peace Pagoda on the hilltop."
+    ],
+    "highlights": ["Sheltered forest-backed cove", "Rumassala headland", "Japanese Peace Pagoda nearby", "Views across the bay towards Galle"],
+    "todo": ["Swim in the calm water of the cove", "Snorkel around the rocks", "Walk up to the Japanese Peace Pagoda", "Watch for monkeys and birds on the forest path"],
+    "activities": ["Swimming", "Snorkelling", "Hiking", "Birdwatching"],
+    "best": "December to April",
+    "duration": "2 to 3 hours",
+    "travel": "Jungle Beach is reached from Unawatuna by tuk-tuk or on foot over the Rumassala hill, followed by a short walk down a path from the road. Unawatuna is a short drive from Galle.",
+    "tips": ["Arrive early, as the cove is small and gets crowded", "Wear sandals or shoes with grip for the path down", "Take your rubbish back up with you"],
+    "access": "The beach can only be reached on foot down a sloping forest path with steps, so it is not suitable for wheelchairs.",
+    "region": "South Coast"
+  },
+  "secret-beach-mirissa": {
+    "intro": "Behind the harbour headland at Mirissa, Secret Beach is a pair of small rocky coves that stay quieter than the main bay.",
+    "desc": [
+      "Secret Beach Mirissa is a small cove on the far side of the headland that rises behind Mirissa's fishing harbour. It is no longer a secret, but the steep, narrow lane over the hill keeps it calmer than Mirissa's main beach. Rocks divide the shore into little pockets of sand, and a natural rock pool forms a sheltered bathing spot on calm days.",
+      "Expect a compact beach with a simple bar, a few loungers and not much else. The sheltered pool suits a lazy soak, while the open side can have waves and a strong pull. It is a pleasant place to spend a couple of hours away from the crowds, especially in the morning. The walk from Mirissa is hot and hilly, so many visitors take a tuk-tuk at least one way."
+    ],
+    "highlights": ["Small rock-framed coves", "Natural rock pool", "Quiet setting behind the harbour headland", "Simple beach bar"],
+    "todo": ["Soak in the sheltered rock pool", "Snorkel close to the rocks when the sea is calm", "Walk over the headland from Mirissa harbour", "Relax with a drink in the shade"],
+    "activities": ["Swimming", "Snorkelling", "Photography", "Sunset viewing"],
+    "best": "December to April",
+    "duration": "2 to 3 hours",
+    "travel": "From Mirissa, follow the road past the harbour and take the steep lane over the headland, on foot or by tuk-tuk. Mirissa itself is on the main south coast road and has a railway station on the coastal line.",
+    "tips": ["The lane is steep and narrow, so walk or use a tuk-tuk for the last section", "Swim on the sheltered side, as the open water can have strong currents", "Go in the morning for more space on the sand"],
+    "access": null,
+    "region": "South Coast"
+  },
+  "peanut-farm-beach": {
+    "intro": "South of Arugam Bay, Peanut Farm Beach has right-hand point breaks and a wide, empty shore at the end of a sandy track.",
+    "desc": [
+      "Peanut Farm Beach is a surf beach south of Arugam Bay on the east coast, in Ampara District. It takes its name from the farmland behind it and is one of several point breaks strung along this coast. Compared with the main point at Arugam Bay it is less crowded and far less built up, with two right-hand waves that between them suit both improving and more experienced surfers.",
+      "The beach is reached along a sandy track through scrub, and when you arrive there is little more than a simple shack or two, boulders at the point and a long sweep of sand. Surfers usually come by tuk-tuk for a morning or afternoon session. Non-surfers will find a peaceful place to walk and watch the waves, though shade and facilities are limited."
+    ],
+    "highlights": ["Right-hand point breaks", "Wide, undeveloped beach", "Granite boulders at the point", "Quiet alternative to Arugam Bay's main point"],
+    "todo": ["Surf the point at the level that suits you", "Take a lesson with an Arugam Bay surf school", "Walk the empty beach beyond the point", "Watch the surfers from the rocks"],
+    "activities": ["Surfing", "Swimming", "Photography", "Picnicking"],
+    "best": "May to September",
+    "duration": "Half a day",
+    "travel": "Peanut Farm is reached by tuk-tuk from Arugam Bay, heading south on the Panama road and then along a sandy track to the beach. Drivers will usually wait or return at an agreed time.",
+    "tips": ["Bring water, food and sun protection, as there is very little on the beach", "Go early for lighter winds and fewer surfers", "Elephants roam this area, so avoid travelling the track after dark"],
+    "access": null,
+    "region": "East Coast"
+  },
+  "marble-beach": {
+    "intro": "Marble Beach is a calm, clear bay on the south side of Trincomalee harbour, kept clean within an area run by the air force.",
+    "desc": [
+      "Marble Beach lies across the bay from Trincomalee town, on the southern side of its great natural harbour. The name comes from the smooth, glassy look of the water on a still day. It sits within an area managed by the Sri Lanka Air Force, which also runs a small resort here, and that oversight has kept the beach tidy and free of the clutter found on busier shores.",
+      "The bay is sheltered by wooded headlands, so the sea is usually flat and inviting for a swim, and ships can often be seen at anchor in the distance. There is a public section of beach as well as the resort's own area. It is popular with Sri Lankan families at weekends, and quieter on weekdays. Facilities are basic, so come prepared for a few hours."
+    ],
+    "highlights": ["Calm, clear bay", "Wooded headlands on either side", "Views of ships in Trincomalee harbour waters", "Clean, well-kept sand"],
+    "todo": ["Swim in the sheltered bay", "Snorkel near the rocks at the edges", "Picnic under the trees", "Combine the trip with sights in Trincomalee town"],
+    "activities": ["Swimming", "Snorkelling", "Picnicking", "Photography"],
+    "best": "April to September",
+    "duration": "Half a day",
+    "travel": "Marble Beach is reached by road from Trincomalee, heading south around the harbour towards Kinniya. A car or tuk-tuk is the practical way to get there.",
+    "tips": ["Carry identification, as you enter through an air force-managed area", "Visit on a weekday for a quieter beach", "Bring your own water and snacks in case little is available"],
+    "access": null,
+    "region": "East Coast"
+  },
+  "casuarina-beach": {
+    "intro": "On Karainagar island near Jaffna, Casuarina Beach is a white sand shore with shallow, calm water, shaded by the trees it is named after.",
+    "desc": [
+      "Casuarina Beach is in Karainagar, about 20 kilometres from Jaffna, and is widely considered the best beach on the Jaffna Peninsula. The white sand runs for about 1.5 kilometres and is backed by the feathery casuarina trees that give it its name. Its character is northern through and through: flat, dry landscapes, a shallow sea and a crowd made up mostly of local families.",
+      "The water stays shallow a long way out, which makes for gentle paddling and wading rather than serious swimming. The drive out from Jaffna crosses a causeway to Karainagar island, passing lagoons, palmyra palms and fishing villages. Weekends and holidays are lively, with snack stalls and groups picnicking in the shade. This is a conservative area, so modest swimwear and covering up off the sand are appreciated."
+    ],
+    "highlights": ["White sand beach", "Casuarina tree groves", "Shallow, calm sea", "Causeway drive to Karainagar island"],
+    "todo": ["Wade and bathe in the shallow water", "Picnic in the shade of the casuarinas", "Enjoy the causeway drive from Jaffna", "Stay for the sunset over the sea"],
+    "activities": ["Swimming", "Picnicking", "Sunset viewing", "Photography"],
+    "best": "February to September",
+    "duration": "Half a day",
+    "travel": "Casuarina Beach is reached by road from Jaffna, crossing the causeway to Karainagar island. Buses run from Jaffna to Karainagar, and tuk-tuks or hired scooters are common alternatives.",
+    "tips": ["Dress modestly, as this is a conservative area and a local family beach", "Visit on a weekday if you prefer it quiet", "Bring water and sun protection, as the north is hot and dry"],
+    "access": null,
+    "region": "North"
+  },
+  "koggala-beach": {
+    "intro": "Koggala Beach is a long, open stretch of south coast sand best known for the stilt fishermen who perch on poles in its shallows.",
+    "desc": [
+      "Koggala Beach runs along the coast at Koggala, a small town in Galle District set between the sea and the large Koggala Lake. It is one of the longer beaches in this part of the south, with far fewer people on it than Unawatuna or Mirissa. Its best-known sight is the line of wooden stilts in the shallows, where fishermen practise the traditional pole fishing associated with this coast.",
+      "Much of the beach is wide and quiet, good for long walks and for watching the light change at dawn and dusk. Today many stilt fishermen pose for visitors and expect a payment for photographs. The sea is open here and can have strong currents, so take care when swimming. Koggala Lake, with its boat trips to small islands, is just across the road."
+    ],
+    "highlights": ["Stilt fishermen", "Long, uncrowded beach", "Koggala Lake", "Martin Wickramasinghe Folk Museum"],
+    "todo": ["Watch the stilt fishermen at sunrise or sunset", "Walk the long open beach", "Take a boat trip on Koggala Lake", "Visit the Martin Wickramasinghe Folk Museum"],
+    "activities": ["Photography", "Boating", "Birdwatching", "Sunset viewing", "Swimming"],
+    "best": "December to April",
+    "duration": "Half a day",
+    "travel": "Koggala is on the main coast road between Galle and Matara and has a railway station on the coastal line. Buses along the coast road stop close to the beach.",
+    "tips": ["Agree any payment with stilt fishermen before taking photographs", "Check sea conditions before swimming, as currents can be strong", "Early morning and late afternoon give the best light and cooler walking"],
+    "access": null,
+    "region": "South Coast"
+  },
+  "anuradhapura": {
+    "intro": "Sri Lanka's first great capital, Anuradhapura Ancient City is a living sacred site of giant stupas, monastery ruins and the Jaya Sri Maha Bodhi.",
+    "desc": [
+      "Anuradhapura Ancient City lies in the north central plain, on the banks of the Malwathu Oya. It was the island's longest-serving ancient capital and the centre of Theravada Buddhism for many centuries, and it is now a World Heritage Site. What sets it apart from other ruined cities is scale and continuity: its brick stupas are among the largest ever built, and pilgrims still worship here daily.",
+      "At the heart of the sacred city is the Jaya Sri Maha Bodhi, a sacred fig tree venerated by a steady flow of white-clad devotees. From there the monuments spread over a wide area of parkland, reservoirs and ruins, including the Ruwanwelisaya, Jetavanaramaya and Abhayagiri stupas. Distances are too great to cover on foot, so most visitors hire a bicycle, tuk-tuk or car and allow a full day."
+    ],
+    "highlights": ["Jaya Sri Maha Bodhi", "Ruwanwelisaya", "Jetavanaramaya", "Abhayagiri monastery", "Kuttam Pokuna twin ponds"],
+    "todo": ["Join pilgrims at the Jaya Sri Maha Bodhi", "Walk around the great white dome of Ruwanwelisaya", "Cycle between the stupas and monastery ruins", "See the Samadhi Buddha statue", "Visit Isurumuniya rock temple"],
+    "activities": ["Temple visit", "Heritage walk", "Cycling", "Photography", "Birdwatching"],
+    "best": "February to September; the Poson full moon in June draws very large pilgrim crowds",
+    "duration": "A full day",
+    "travel": "Anuradhapura is 205 kilometres north of Colombo and is served by trains on the Northern Line as well as buses from Colombo, Kandy and Dambulla. The ancient city is a short tuk-tuk ride from the modern town and stations.",
+    "tips": ["Wear clothing that covers shoulders and knees, ideally white or light colours, and remove shoes and hats at shrines", "Carry socks, as stone and sand underfoot become very hot by midday", "Start early and take plenty of water"],
+    "access": "The sacred city is largely flat but spread over a wide area, so getting between monuments needs a vehicle or bicycle. Shoes must be removed at the shrines, where surfaces are stone or sand.",
+    "region": "Cultural Triangle"
+  },
+  "polonnaruwa": {
+    "intro": "Polonnaruwa Ancient City is a compact medieval royal capital, where palaces, shrines and the rock-carved Gal Vihara Buddhas sit beside a vast reservoir.",
+    "desc": [
+      "Polonnaruwa Ancient City is the royal capital of the Kingdom of Polonnaruwa, the second oldest of Sri Lanka's kingdoms, in the North Central Province. It followed Anuradhapura as the island's capital and is a World Heritage Site. Because it is younger and more compact than Anuradhapura, its buildings are better preserved and easier to read, from the circular Vatadage in the Sacred Quadrangle to the royal palace walls.",
+      "The ruins are laid out along a north to south line beside the great Parakrama Samudra reservoir, and exploring by bicycle is the classic way to see them. Highlights come in quick succession: the Quadrangle's cluster of shrines, tall brick stupas, and finally the Gal Vihara, four Buddha figures carved from a single granite face. Toque macaques are everywhere among the stones. Visit the museum first for context."
+    ],
+    "highlights": ["Vatadage in the Sacred Quadrangle", "Gal Vihara rock-cut Buddhas", "Royal Palace of King Parakramabahu", "Rankoth Vehera", "Parakrama Samudra reservoir"],
+    "todo": ["Cycle the ancient city from south to north", "Explore the shrines of the Sacred Quadrangle", "Stand before the Gal Vihara Buddhas", "Visit the archaeological museum first", "Watch the sunset over Parakrama Samudra"],
+    "activities": ["Heritage walk", "Cycling", "Temple visit", "Photography", "Wildlife watching"],
+    "best": "May to September",
+    "duration": "Half a day to a full day",
+    "travel": "Polonnaruwa is reached by road from Habarana, Dambulla and Sigiriya, with regular buses. Trains on the Batticaloa line stop at Polonnaruwa station in nearby Kaduruwela.",
+    "tips": ["Cover shoulders and knees, and remove shoes and hats at shrines", "Never pose with your back to a Buddha statue for photographs", "Start early to avoid the midday heat, and keep food away from the monkeys"],
+    "access": "The site is largely level but extensive, and most monuments are reached on unpaved paths, with stone steps at many of the shrines.",
+    "region": "Cultural Triangle"
+  },
+  "dambulla-cave-temple": {
+    "intro": "Five painted caves high on a granite outcrop make Dambulla Cave Temple the largest and best-preserved cave temple complex in Sri Lanka.",
+    "desc": [
+      "Dambulla Cave Temple, also known as the Golden Temple of Dambulla, is a World Heritage Site in the centre of the island. Beneath an overhanging rock that rises 160 metres above the plains, five caves hold 153 Buddha statues along with figures of kings and gods. The murals cover around 2,100 square metres of rock, following every curve of the ceilings, which no built temple in the country can match.",
+      "The visit begins with a climb up the rock on steps and sloping stone, with views over the plains and, on clear days, across to Sigiriya. At the top, shoes come off and you move through the caves in turn, from a long reclining Buddha to the grand second cave with its rows of statues and painted ceiling. The caves are dim and quiet, so allow your eyes time to adjust."
+    ],
+    "highlights": ["Maharaja Lena, the great second cave", "Reclining Buddha in the first cave", "Painted cave ceilings", "Views towards Sigiriya", "Golden Buddha at the foot of the rock"],
+    "todo": ["Climb the rock to the cave terrace", "Study the murals of the Buddha's life", "Walk through all five caves in order", "Look out over the plains from the top"],
+    "activities": ["Temple visit", "Heritage walk", "Photography", "Hiking"],
+    "best": "Year-round; early morning or late afternoon is cooler for the climb",
+    "duration": "1 to 2 hours",
+    "travel": "The temple is on the edge of Dambulla town, a major road junction 72 kilometres north of Kandy with frequent buses from Kandy, Colombo, Sigiriya and Anuradhapura. A tuk-tuk from the town centre takes you to the foot of the rock.",
+    "tips": ["Cover shoulders and knees, and be ready to leave your shoes at the entrance to the cave terrace", "Do not use flash on the murals or turn your back to statues for photographs", "Keep food and loose items out of sight of the monkeys on the climb"],
+    "access": "Reaching the caves requires a sustained uphill walk on steps and sloping rock, and there is no step-free route.",
+    "region": "Cultural Triangle"
+  },
+  "temple-of-the-tooth": {
+    "intro": "In the old royal palace complex beside Kandy Lake, the Temple of the Tooth Relic houses Sri Lanka's most venerated Buddhist relic.",
+    "desc": [
+      "The Temple of the Tooth Relic, or Sri Dalada Maligawa, stands in the royal palace complex of the former Kingdom of Kandy. It enshrines the relic of the tooth of the Buddha, which was long tied to the right to rule the island and was held by Sinhalese kings. This link between faith and kingship, together with the Kandyan architecture, is the reason Kandy is a World Heritage Site.",
+      "Rituals are performed three times a day, at dawn, noon and in the evening, and visiting during one brings drumming, offerings of flowers and a crowd of worshippers filing past the shrine room. The relic itself stays inside its golden casket, so visitors see the casket rather than the tooth. Around the main shrine are the audience hall, museums and the lakeside promenade."
+    ],
+    "highlights": ["Golden-roofed inner shrine of the relic", "Daily puja with drummers", "Royal audience hall", "Octagonal Paththirippuwa pavilion", "Kandy Lake"],
+    "todo": ["Attend a puja ceremony", "Offer lotus flowers at the shrine", "Explore the palace complex and museums", "Walk around Kandy Lake afterwards"],
+    "activities": ["Temple visit", "Heritage walk", "Photography"],
+    "best": "Year-round; the Esala Perahera festival is held in July or August",
+    "duration": "1 to 2 hours",
+    "travel": "The temple is in the centre of Kandy beside the lake, within walking distance of much of the town. Kandy is linked to Colombo and the hill country by rail and by frequent buses.",
+    "tips": ["Wear clothing that covers shoulders and knees; shoes are left at a counter outside", "Arrive ahead of a puja, as the shrine area becomes very crowded", "Expect a security check at the entrance"],
+    "access": null,
+    "region": "Kandy and surrounds"
+  },
+  "galle-fort": {
+    "intro": "Galle Fort is a walled colonial town on a south coast headland, where Dutch-era streets, ramparts and a lighthouse are still lived in today.",
+    "desc": [
+      "Galle Fort stands in the Bay of Galle on the south-west coast. First built by the Portuguese in 1588 and extensively fortified by the Dutch from 1649, it is a World Heritage Site recognised for blending European architecture with South Asian traditions. Unlike most forts, it is a working neighbourhood with a multi-ethnic, multi-religious community, where churches, mosques, temples, homes and schools share the same grid of streets.",
+      "The fort is best explored on foot. Narrow lanes are lined with colonial houses, many now cafes, galleries and small hotels, and the walk along the ramparts passes bastions, the lighthouse and the clock tower. Late afternoon is the favourite time, when locals and visitors gather on the walls for sunset. The fort's thick walls withstood the 2004 tsunami, and it has since been carefully restored."
+    ],
+    "highlights": ["Rampart walk and bastions", "Galle Lighthouse", "Dutch Reformed Church", "Old Dutch Hospital", "Flag Rock"],
+    "todo": ["Walk the ramparts at sunset", "Wander the lanes of colonial houses", "Visit the Dutch Reformed Church and Maritime Museum", "Photograph the lighthouse and mosque at the southern end", "Stop at a cafe in a restored colonial building"],
+    "activities": ["Heritage walk", "Photography", "Sunset viewing", "Swimming"],
+    "best": "December to April",
+    "duration": "Half a day to a full day",
+    "travel": "The fort is a short walk from Galle's railway and bus stations, with trains on the coastal line and buses from Colombo and along the south coast. Galle is also reached from Colombo by the Southern Expressway.",
+    "tips": ["Explore early or late in the day, as there is little shade on the ramparts", "Take care on the walls, where edges are unfenced in places", "Dress modestly when entering the churches, mosque and temple"],
+    "access": "Streets inside the fort are fairly level and paved, but the rampart walk has uneven surfaces, steps and unfenced edges.",
+    "region": "South Coast"
+  },
+  "mihintale": {
+    "intro": "Mihintale is the hilltop near Anuradhapura revered as the place where Buddhism was introduced to Sri Lanka, reached by a long stone stairway.",
+    "desc": [
+      "Mihintale is a mountain peak near Anuradhapura, believed to be where the monk Mahinda met King Devanampiyatissa, the meeting that brought Buddhism to the island. That story makes it one of Sri Lanka's most important pilgrimage sites. Rather than one temple, it is a whole hillside of stupas, monastic ruins, rock shelters and ponds, linked by broad granite stairways shaded by frangipani trees.",
+      "The climb is gradual, with terraces to pause on. Near the top are the Ambasthala Dagoba, which marks the traditional meeting place, the large white Maha Seya and Aradhana Gala, a bare rock summit climbed with the help of iron railings. The views over the dry-zone plain are wide and best towards evening. In June, at Poson full moon, huge numbers of pilgrims come here."
+    ],
+    "highlights": ["Grand granite stairway", "Ambasthala Dagoba", "Aradhana Gala, the Invitation Rock", "Maha Seya", "Kantaka Cetiya"],
+    "todo": ["Climb the frangipani-shaded stairway", "Scramble up Aradhana Gala for the view", "Visit the cave known as Mahinda's bed", "See the ruins of the ancient hospital at the base", "Watch the sunset over the plains"],
+    "activities": ["Temple visit", "Hiking", "Heritage walk", "Photography", "Sunset viewing"],
+    "best": "February to September; early morning or late afternoon to avoid the heat",
+    "duration": "2 to 3 hours",
+    "travel": "Mihintale is a short drive east of Anuradhapura on the road towards Trincomalee, easily reached by bus, tuk-tuk or car from the city.",
+    "tips": ["Cover shoulders and knees, and remove shoes on the upper sacred terraces", "Bring socks, as the bare rock gets very hot underfoot", "Take care on Aradhana Gala, where the rock is steep and can be windy"],
+    "access": "Visiting involves a long climb on stone steps, with a steeper rock scramble to the highest viewpoint.",
+    "region": "Cultural Triangle"
+  },
+  "ritigala": {
+    "intro": "On the forested slopes of Ritigala mountain, the stone paths and platforms of an ancient hermit monastery lie quietly among the trees.",
+    "desc": [
+      "Ritigala Forest Monastery occupies the lower slopes of Ritigala, a mountain rising from the dry plains 43 kilometres from Anuradhapura. Its ruins and rock inscriptions date back to the 1st century BCE. It was a retreat for forest monks who lived austerely, so there are none of the large stupas and image houses seen elsewhere, only finely cut stone paths, paired platforms and bathing ponds.",
+      "A visit is a walk uphill through shady forest along a paved stone pathway, passing a large ancient reservoir, roundabouts in the path and the raised double platforms where monks meditated. The atmosphere is still, with birdsong and very few other visitors. The mountain above is a strictly protected nature reserve, so walking is limited to the archaeological area. Facilities are minimal, so bring what you need."
+    ],
+    "highlights": ["Ancient stone-paved forest pathway", "Double-platform meditation structures", "Banda Pokuna reservoir", "Dry-zone forest of Ritigala mountain"],
+    "todo": ["Walk the stone pathway up through the ruins", "Look for the carved stonework on the platforms", "Listen for birds and watch for butterflies in the forest", "Pause at the ancient reservoir near the entrance"],
+    "activities": ["Heritage walk", "Hiking", "Birdwatching", "Photography"],
+    "best": "May to September",
+    "duration": "2 to 3 hours",
+    "travel": "Ritigala is reached by a turn-off from the Habarana to Anuradhapura road, followed by a rough minor road to the site entrance. There is no public transport to the ruins, so come by car or tuk-tuk from Habarana, Sigiriya or Anuradhapura.",
+    "tips": ["Wear sturdy shoes for uneven stone paths and steps", "Bring water and insect repellent, as there are no shops at the site", "Stay on the marked path, as the surrounding forest is a protected reserve"],
+    "access": "The ruins are spread up a hillside and reached only on foot along uneven stone paths and steps.",
+    "region": "Cultural Triangle"
+  },
+  "yapahuwa": {
+    "intro": "Yapahuwa Rock Fortress is a short-lived medieval capital whose ornate stone staircase, guarded by carved lions, climbs a sheer granite rock.",
+    "desc": [
+      "Yapahuwa Rock Fortress lies midway between Kurunegala and Anuradhapura, built around a granite rock that rises almost a hundred metres above the lowlands. In 1272 King Bhuvenakabahu moved the capital here, bringing the Sacred Tooth Relic with him, but the citadel was largely abandoned after his death in 1284. It sees far fewer visitors than Sigiriya, and its richly carved ceremonial staircase is unlike anything else on the island.",
+      "The staircase is the centrepiece: very steep flights flanked by stone lions and carvings of dancers and musicians, leading to the platform where the relic's temple once stood. A rougher path continues to the summit for views over forest and paddy fields. At the base are the remains of ramparts and a moat, a small museum and a cave temple. The site is often almost empty."
+    ],
+    "highlights": ["Ornamental stone staircase", "Yapahuwa lion sculptures", "Remains of the Temple of the Tooth", "Summit views", "Cave temple and museum at the base"],
+    "todo": ["Climb the steep ceremonial staircase", "Examine the lion statues and carved friezes", "Continue to the summit for the view", "Visit the small museum and cave temple"],
+    "activities": ["Heritage walk", "Hiking", "Photography", "Temple visit"],
+    "best": "February to September; mornings are cooler for the climb",
+    "duration": "2 to 3 hours",
+    "travel": "Yapahuwa is a short drive from Maho, which has a junction station on the Northern railway line. By road it is reached from the Kurunegala to Anuradhapura route, with a tuk-tuk from Maho covering the last stretch.",
+    "tips": ["Take the staircase slowly, as the steps are very steep and narrow", "Wear shoes with good grip for the path to the summit", "Carry water and climb early, as the rock is exposed to the sun"],
+    "access": "The main staircase is extremely steep and the route to the summit is a rough path, so the upper levels are not suitable for anyone with limited mobility.",
+    "region": "North West"
+  },
+  "mulkirigala": {
+    "intro": "Mulkirigala Rock Temple climbs a tall rock inland from Tangalle, with painted cave shrines on several terraces and wide views from the top.",
+    "desc": [
+      "Mulkirigala Rock Temple, or Mulkirigala Raja Maha Vihara, is an ancient Buddhist temple built on a natural rock 205 metres high, inland from the coast between Dikwella and Tangalle. It is a protected archaeological site. The temple rises in stages, with cave shrines cut into the rock on several terraces, and is the south coast's nearest equivalent to the great cave temples of the Cultural Triangle.",
+      "Stone steps lead from terrace to terrace, each with caves holding reclining Buddha statues and walls covered in vivid murals. The final climb reaches a small dagoba on the summit, with views across coconut groves and forest to the surrounding rocks. It is a quiet, working temple, visited by far fewer people than Dambulla, and makes an easy half-day trip from the beaches."
+    ],
+    "highlights": ["Terraced cave shrines", "Reclining Buddha statues", "Kandyan-style murals", "Summit dagoba and views"],
+    "todo": ["Climb the steps through each terrace", "Study the murals inside the cave shrines", "Reach the summit dagoba for the view", "Combine the visit with a day in Tangalle"],
+    "activities": ["Temple visit", "Hiking", "Heritage walk", "Photography"],
+    "best": "December to April; go early in the day for a cooler climb",
+    "duration": "1 to 2 hours",
+    "travel": "The temple is about 2 kilometres from Mulkirigala junction and can be reached by road from either Dikwella or Tangalle. Most visitors come by tuk-tuk or car from the coast.",
+    "tips": ["Cover shoulders and knees, and remove shoes where required", "Bring water, as the climb is steep and humid", "Take care on the upper steps, which are steep and can be slippery after rain"],
+    "access": "The temple is reached by a long climb on steep stone steps, with no step-free route to the caves or summit.",
+    "region": "South Coast"
+  }
+}

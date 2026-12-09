@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Surf Lanka</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@200;300;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* layout: one fixed WebGL stage; type and glass panels float over it, text never competes with the scene */
+  --abyss:#f8f2e4; --ocean:#2f7f7a; --lagoon:#2c7a73; --coral:#1f6f6b; --heart:#e2776b; --sand:#94703a; --foam:#f3ead8;
+  --ink:#24302c; --mute:#6b6c5f; --line:rgba(70,56,28,.14);
+  --display:'Outfit','Avenir Next','Segoe UI',sans-serif; --body:'Figtree','Segoe UI',system-ui,sans-serif;
+  --gd:480px; color-scheme:light;
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--abyss);-webkit-text-size-adjust:100%}
+body{font:400 16px/1.55 var(--body);color:var(--ink);background:var(--abyss);overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--display);font-weight:800;line-height:1.05;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.2vw,2.6rem)} h3{font-size:1.15rem;font-weight:600}
+a{color:inherit} button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--lagoon);outline-offset:3px;border-radius:6px}
+img{max-width:100%;display:block}
+.eyebrow{font:600 .72rem/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--lagoon);margin-bottom:.6rem}
+.muted{color:var(--mute)} .fine{font-size:.82rem} .warn{color:#a86a12}
+.row{display:flex;gap:.7rem;align-items:center} .row.fw{flex-wrap:wrap} .row.center{justify-content:center;flex-wrap:wrap}
+
+#bg{position:fixed;inset:0;z-index:0;background:radial-gradient(circle at 50% 46%,#fcf8ee 0%,#fbf6ea 34%,#f5eddc 66%,#eee3cd 100%)}
+#heroWord{position:fixed;left:50%;top:50%;z-index:1;display:grid;grid-template-columns:1fr auto 1fr;width:max-content;align-items:center;font:800 calc(var(--gd)*.34)/1 var(--display);color:#23403d;letter-spacing:.02em;white-space:nowrap;transform:translate(-50%,-50%);text-shadow:0 10px 40px rgba(31,60,56,.12);pointer-events:none;will-change:transform,opacity}
+#heroWord i{display:block;width:calc(var(--gd)*.84)} #heroWord span:first-child{justify-self:end}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:2;display:block;touch-action:pan-y}
+#gl.grab{cursor:grabbing}
+body[data-page=map] #gl,body[data-page=dest] #gl{cursor:grab}
+body[data-page=map] #gl{touch-action:none}
+#veil{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:0;background:linear-gradient(180deg,#fbf6ea,#f1e8d5)}
+#veil.coral{background:radial-gradient(circle at 50% 50%,#fbf6ea,#f0e6d2 70%)}
+main{position:relative;z-index:4;pointer-events:none}
+
+
+.glass{background:linear-gradient(135deg,rgba(255,252,245,.64),rgba(255,248,236,.42));border:1px solid rgba(255,255,255,.62);border-radius:22px;-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 24px 60px rgba(70,56,28,.12),inset 0 1px 0 rgba(255,250,240,.75)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.8rem 1.35rem;border-radius:999px;font:600 .95rem/1 var(--body);text-decoration:none;white-space:nowrap;transition:transform .2s,box-shadow .2s,background .2s;pointer-events:auto}
+.btn:hover{transform:translateY(-2px)}
+.btn.coral{background:var(--coral);color:#fff;box-shadow:0 10px 26px rgba(31,111,107,.26)}
+.btn.light{background:rgba(255,252,245,.62);color:var(--ink);border:1px solid var(--line);box-shadow:0 8px 22px rgba(70,56,28,.08)}
+.btn.ghost{border:1px solid rgba(70,56,28,.28);background:rgba(255,250,240,.6);color:var(--ink)}
+.btn.sm{padding:.55rem 1rem;font-size:.85rem}
+
+.nav{position:fixed;inset:0 0 auto 0;z-index:8;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:14px clamp(16px,4vw,44px);background:linear-gradient(180deg,rgba(255,250,240,.96),rgba(255,250,240,.78) 55%,rgba(255,250,240,0))}
+.logo{display:flex;align-items:center;gap:.55rem;font:800 .95rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.nav nav{display:flex;gap:1.6rem} .nav nav a{font-size:.9rem;text-decoration:none;color:var(--ink);opacity:.85} .nav nav a:hover{opacity:1;color:var(--ink)}
+.nav-r{display:flex;align-items:center;gap:.6rem}
+#favBtn{display:flex;align-items:center;gap:.3rem;padding:.45rem .7rem;border-radius:999px;border:1px solid var(--line);font-size:.85rem}
+#favBtn svg{fill:none;stroke:var(--ink);stroke-width:1.8} #favBtn.has svg{fill:var(--heart);stroke:var(--heart)}
+#menuBtn{display:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);flex-direction:column;gap:5px;align-items:center;justify-content:center}
+#menuBtn i{width:16px;height:2px;background:var(--ink)}
+
+.hero-track{height:560vh}
+.hero-stage{position:sticky;top:0;height:100vh;overflow:hidden}
+.hp{position:absolute;inset:0}
+.hp-b,.hp-d{opacity:0;visibility:hidden}
+.kicker{position:absolute;left:calc(50% - var(--gd)*1.02);top:calc(50% - var(--gd)*.29);font:300 calc(var(--gd)*.045)/1 var(--display);letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.hp-a-foot{position:absolute;left:0;right:0;bottom:5vh;display:flex;flex-direction:column;align-items:center;gap:.9rem;text-align:center;padding:0 16px}
+.tag{font:300 clamp(1rem,1.6vw,1.3rem)/1.2 var(--display);letter-spacing:.22em;text-transform:uppercase}
+.scrollhint{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.scrollhint::after{content:"";display:block;width:1px;height:26px;margin:.5rem auto 0;background:linear-gradient(var(--ink),transparent);animation:drop 1.8s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}60%{transform:scaleY(1);transform-origin:top}100%{opacity:0}}
+.country{position:absolute;left:30%;top:50%;transform:translateY(-50%);max-width:34rem;padding:1.3rem 1.6rem;border-radius:24px;background:rgba(255,252,245,.5);border:1px solid rgba(255,250,240,.6);-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 24px 60px rgba(70,56,28,.1)}
+.country h2{font-size:calc(var(--gd)*.135);text-transform:uppercase;letter-spacing:.03em;color:var(--ink)}
+.country p:last-child{margin-top:.6rem;font-size:1.05rem;max-width:22rem}
+.country .eyebrow{color:var(--lagoon)}
+#rail{position:absolute;right:clamp(16px,4vw,56px);top:50%;transform:translateY(-50%);list-style:none;padding:0;display:flex;flex-direction:column;gap:.15rem;border-right:1px solid rgba(70,56,28,.25)}
+#rail button{display:flex;align-items:center;justify-content:flex-end;gap:.6rem;width:100%;padding:.32rem 0;font:500 .7rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);pointer-events:auto}
+#rail i{width:9px;height:9px;border-radius:50%;background:rgba(70,56,28,.35);margin-right:-5px;transition:transform .25s,background .25s}
+#rail button.on{color:var(--ink)} #rail button.on i{background:var(--coral);transform:scale(1.7);box-shadow:0 0 0 4px rgba(31,111,107,.18)}
+#railCard{position:absolute;right:calc(clamp(16px,4vw,56px) + 170px);top:50%;transform:translateY(-50%);width:270px;overflow:hidden;pointer-events:auto}
+#railCard img{width:100%;aspect-ratio:3/2;object-fit:cover}
+#railCard div{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;align-items:flex-start}
+#railCard p{font-size:.88rem;color:var(--mute)} #railCard .eyebrow{margin:0}
+.hp-d{display:flex;align-items:center;justify-content:center;padding:80px 16px 24px;background:radial-gradient(ellipse at 50% 52%,rgba(255,250,240,.92) 0%,rgba(255,250,240,.8) 42%,rgba(255,250,240,0) 74%)}
+.hero-copy{max-width:54rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1rem;text-shadow:0 0 22px rgba(255,250,240,.95)}
+.thin{font:200 clamp(1.4rem,3.4vw,2.8rem)/1 var(--display);letter-spacing:.34em;text-transform:uppercase;margin-right:-.34em}
+h1{font-size:clamp(2.1rem,5.6vw,4.6rem);text-transform:uppercase;color:var(--ink)}
+.sub{max-width:38rem;font-size:clamp(1rem,1.4vw,1.15rem)}
+.search{display:flex;align-items:center;gap:.5rem;width:min(100%,36rem);background:rgba(255,252,245,.62);border-radius:999px;padding:.35rem .35rem .35rem 1.2rem;border:1px solid rgba(255,250,240,.65);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 18px 44px rgba(70,56,28,.14);pointer-events:auto;text-shadow:none}
+.search label{font:600 .68rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#5c7a62;white-space:nowrap}
+.search input{flex:1;min-width:0;border:0;outline:0;background:none;font:400 1rem var(--body);color:var(--ink);padding:.6rem .2rem}
+.search.dark{background:rgba(255,252,245,.62);border:1px solid var(--line);box-shadow:none;padding:.5rem 1.2rem;margin:1.2rem 0}
+.search.dark label{color:var(--mute)} .search.dark input{color:var(--ink)}
+.search:focus-within{outline:2px solid var(--lagoon);outline-offset:3px}
+
+.chapter{height:190vh}
+.stick{position:sticky;top:0;height:100vh;display:flex;align-items:center;padding:90px clamp(16px,6vw,90px) 30px}
+.chapter[data-side=right] .stick{justify-content:flex-end}
+.panel{width:min(100%,27rem);padding:1.7rem 1.7rem 1.4rem;pointer-events:auto}
+.panel p{margin-top:.8rem}
+.pcards{display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:1.1rem;padding-bottom:.4rem}
+.pcard{flex:0 0 150px;scroll-snap-align:start;text-decoration:none;border-radius:14px;overflow:hidden;background:rgba(255,252,245,.55);border:1px solid rgba(255,250,240,.6);transition:transform .25s}
+.pcard:hover{transform:translateY(-4px)}
+.pcard img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.pcard span{display:block;padding:.5rem .65rem .65rem} .pcard b{display:block;font:600 .9rem/1.2 var(--display)} .pcard small{display:block;margin-top:.2rem;font-size:.72rem;line-height:1.3;color:var(--mute)}
+
+#map{height:100vh;height:100svh}
+.map-stage{position:relative;height:100%;padding:86px clamp(16px,4vw,56px) 24px;display:flex;align-items:center}
+.map-panel{width:min(100%,24rem);max-height:100%;overflow:auto;padding:1.5rem;pointer-events:auto;display:flex;flex-direction:column;gap:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{display:inline-flex;align-items:center;gap:.4rem;padding:.42rem .85rem;border-radius:999px;border:1px solid rgba(255,250,240,.6);background:rgba(255,252,245,.5);font-size:.82rem;pointer-events:auto;transition:background .2s}
+.chip i{width:8px;height:8px;border-radius:50%}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+#mapList{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.15rem .8rem}
+#mapList button{display:flex;align-items:center;gap:.5rem;width:100%;text-align:left;padding:.3rem .4rem;border-radius:8px;font-size:.88rem}
+#mapList button:hover,#mapList button.on{background:rgba(70,56,28,.08)} #mapList i{flex:0 0 8px;height:8px;border-radius:50%}
+#mapInfoX{display:flex;gap:.8rem;align-items:flex-start;border-top:1px solid var(--line);padding-top:.9rem}
+#mapInfo img{flex:0 0 96px;width:96px;aspect-ratio:1;object-fit:cover;border-radius:12px}
+#mapInfo p{font-size:.86rem;color:var(--mute)} #mapInfo .row{margin-top:.6rem} #mapInfo .eyebrow{margin-bottom:.3rem;font-size:.62rem}
+#map2d{display:none}
+.zoom{position:absolute;right:clamp(16px,4vw,56px);bottom:28px;display:flex;flex-direction:column;gap:.4rem;pointer-events:auto}
+.zoom button{width:42px;height:42px;border-radius:50%;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);background:rgba(255,252,245,.6);border:1px solid var(--line);font-size:1.2rem}
+#markers{position:fixed;inset:0;z-index:5;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .35s}
+body[data-page=map] #markers{opacity:1;visibility:visible}
+body.entering #markers,body.entering .map-panel,body.entering .zoom{opacity:0;pointer-events:none;transition:opacity .35s}
+.mk{position:absolute;left:0;top:0;pointer-events:none;z-index:1}
+body[data-page=map] .mk{pointer-events:auto} .mk[hidden]{display:none}
+.mk.on,.mk:hover,.mk:focus-visible{z-index:4}
+.mk i{display:block;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;border:2px solid var(--c);background:rgba(255,250,240,.8);transition:transform .25s,background .25s,box-shadow .25s}
+.mk.on i,.mk:hover i,.mk:focus-visible i{transform:scale(1.35);background:var(--c);box-shadow:0 0 0 8px rgba(70,56,28,.12)}
+.tip{position:absolute;left:22px;top:-46px;width:290px;display:grid;grid-template-columns:92px 1fr;gap:.7rem;padding:.55rem;border-radius:16px;text-align:left;background:rgba(255,251,243,.78);border:1px solid var(--line);box-shadow:0 18px 44px rgba(70,56,28,.2);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);opacity:0;visibility:hidden;transform:translateX(-10px) scale(.94);transform-origin:left center;transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1),visibility .25s;pointer-events:none}
+.mk.on .tip,.mk:hover .tip,.mk:focus-visible .tip{opacity:1;visibility:visible;transform:none}
+.mk.flip .tip{left:auto;right:22px;transform-origin:right center} .mk.up .tip{top:auto;bottom:-20px}
+.tip img{width:92px;height:92px;object-fit:cover;border-radius:11px}
+.tip>span{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+.tip em{font:600 .6rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;font-style:normal}
+.tip b{font:600 1rem/1.15 var(--display);color:var(--ink)} .tip small{font-size:.76rem;line-height:1.3;color:var(--mute)} .tip u{margin-top:auto;font:600 .7rem/1 var(--body);color:var(--lagoon);text-decoration:none}
+
+.solid,.foot-bar{pointer-events:auto;background:rgba(248,242,228,.8);-webkit-backdrop-filter:blur(26px) saturate(1.4);backdrop-filter:blur(26px) saturate(1.4)} .foot-bar{background:rgba(241,233,216,.88);border-top:1px solid var(--line)}
+.page{pointer-events:auto;min-height:100vh;padding-top:40px;background:rgba(250,244,232,.42)}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(56px,9vw,110px) clamp(16px,4vw,44px)}
+.wrap.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.4rem;align-items:start}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem;margin-top:1.2rem}
+.card{position:relative;border-radius:20px;transition:transform .25s ease-out;transform-style:preserve-3d;will-change:transform}
+.card-in{display:block;height:100%;text-decoration:none;border-radius:20px;overflow:hidden;background:rgba(255,252,245,.56);border:1px solid rgba(255,250,240,.62);-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 18px 40px rgba(70,56,28,.1),inset 0 1px 0 rgba(255,250,240,.75)}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card-b{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.35rem}
+.card-b .eyebrow{margin:0} .card-b p{font-size:.9rem;color:var(--mute)} .meta{font-size:.78rem!important;color:var(--mute)}
+.go{margin-top:.5rem;font:600 .85rem/1 var(--body);color:var(--lagoon)} .go::after{content:" →"}
+.heart{width:38px;height:38px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:rgba(255,252,245,.66);border:1px solid var(--line);pointer-events:auto;flex:0 0 auto}
+.heart svg{fill:none;stroke:var(--ink);stroke-width:1.8} .heart.on svg{fill:var(--heart);stroke:var(--heart)}
+.card .heart{position:absolute;top:.7rem;right:.7rem;transform:translateZ(30px)}
+.empty{grid-column:1/-1;padding:2rem 0;color:var(--mute)}
+label[for=days]{font-size:.9rem;color:var(--mute)}
+#days{width:5rem;padding:.55rem .7rem;border-radius:12px;border:1px solid var(--line);background:rgba(255,252,245,.62);color:var(--ink);font:600 1rem var(--body)}
+#planner .row{margin:1.2rem 0}
+.planbox{padding:1.5rem} .planbox h3{margin-bottom:.8rem}
+.plan{list-style:none;padding:0;display:flex;flex-direction:column}
+.plan li{display:grid;grid-template-columns:7.5rem 1fr;gap:.9rem;padding:.8rem 0;border-top:1px solid var(--line)}
+.plan li:first-child{border-top:0}
+.pday{font:600 .78rem/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--sand);font-variant-numeric:tabular-nums}
+.plan h4{font-size:1.02rem;font-weight:600} .plan p{font-size:.86rem;color:var(--mute)}
+.foot{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;padding-top:40px;padding-bottom:40px} .foot .fine{max-width:30rem}
+
+/* no WebGL: painted scenes stand in for the 3D stage */
+.no3d #gl,.no3d .zoom{display:none}
+.no3d #heroWord i{border-radius:50%;height:calc(var(--gd)*.72);background:radial-gradient(circle at 35% 30%,#b6f0a0,#3fa85c 45%,#1b6b3a 75%,#0d4024);box-shadow:0 0 60px rgba(150,240,170,.6)}
+.no3d .chapter{background:var(--ph) center/cover}
+.no3d #map{background:linear-gradient(180deg,#fbf6ea,#eadfc8)} .no3d #map2d{display:block;position:absolute;right:8vw;top:12vh;height:76vh;width:auto}
+.no3d .hp-d{background:linear-gradient(rgba(255,250,240,.6),rgba(255,250,240,.6)),url(img/sigiriya.jpg) center/cover}
+
+
+@media (max-width:1150px){#rail{display:none} #railCard{right:clamp(16px,4vw,56px)}}
+@media (max-width:820px){
+  .nav nav{display:none;position:absolute;top:64px;right:16px;flex-direction:column;gap:1rem;padding:1.2rem 1.6rem;border-radius:18px;-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);background:rgba(250,244,232,.86);border:1px solid var(--line);box-shadow:0 18px 44px rgba(70,56,28,.14)}
+  body.menu .nav nav{display:flex} #menuBtn{display:flex} .logo span{font-size:.78rem} #wa{display:none}
+  .kicker{left:16px;right:16px;text-align:center;top:calc(50% - var(--gd)*.75);font-size:.8rem}
+  .country{left:16px;right:16px;top:14%;transform:none;text-align:center;max-width:none} .country p:last-child{display:none} h1{font-size:clamp(1.7rem,8vw,2.6rem)} .country h2{font-size:clamp(2.2rem,12vw,3.6rem)} .country p:last-child{margin-inline:auto}
+  #railCard{left:16px;right:16px;top:auto;bottom:22px;transform:none;width:auto;display:grid;grid-template-columns:118px 1fr} #railCard img{height:100%;aspect-ratio:auto}
+  .search label{display:none}
+  .stick{align-items:flex-end;padding-bottom:22px} .chapter[data-side=right] .stick{justify-content:flex-start} .panel{width:100%;padding:1.2rem}
+  .map-stage{align-items:flex-end;padding-bottom:16px} .map-panel{width:100%;max-height:52vh;padding:1.1rem} .zoom{bottom:auto;top:84px}
+  .mk span{font-size:.66rem}
+  .wrap.two{grid-template-columns:1fr} .plan li{grid-template-columns:1fr;gap:.2rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* pages */
+.pg{display:none}
+body[data-page=home] .pg-home,body[data-page=journey] .pg-journey,body[data-page=map] .pg-map,body[data-page=destinations] .pg-destinations,body[data-page=planner] .pg-planner,body[data-page=dest] .pg-dest{display:block}
+body:not([data-page=home]) #heroWord{display:none}
+body[data-page=map] .foot-bar{display:none}
+#shade{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:0;background:linear-gradient(180deg,rgba(255,250,240,.8),rgba(255,250,240,.97))}
+.nav nav a{position:relative;padding:.3rem 0} .nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:var(--coral);transform:scaleX(0);transition:transform .3s}
+.nav nav a.on{opacity:1;color:var(--ink)} .nav nav a.on::after,.nav nav a:hover::after{transform:scaleX(1)}
+.ph{font-size:clamp(2rem,4.6vw,3.6rem);text-transform:none}
+.pg-destinations .wrap,.pg-planner .wrap{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:.2;transform:translateY(30px)}to{opacity:1;transform:none}}
+.card{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+.plan li{animation:rise .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*60ms)}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:1.6rem}
+.way{position:relative;display:block;border-radius:22px;overflow:hidden;aspect-ratio:4/5;text-decoration:none;border:1px solid var(--line);box-shadow:0 18px 40px rgba(70,56,28,.12);transition:transform .25s ease-out}
+.way img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.way:hover img{transform:scale(1.08)}
+.way span{position:absolute;inset:auto 0 0 0;padding:3rem 1.2rem 1.2rem;background:linear-gradient(rgba(255,250,240,0),rgba(255,250,240,.95) 46%)}
+.way b{display:block;font:800 1.5rem/1.1 var(--display);color:var(--ink)} .way small{display:block;margin-top:.35rem;font-size:.88rem;color:var(--mute)}
+/* destination sub page */
+.d-hero{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding:96px clamp(16px,5vw,70px) 42px;background:linear-gradient(180deg,rgba(255,250,240,.3),rgba(255,250,240,0) 28%,rgba(255,250,240,0) 60%,rgba(255,250,240,.86))}
+.d-head{max-width:46rem;display:flex;flex-direction:column;align-items:flex-start;gap:.9rem;padding:clamp(1.2rem,3vw,2rem);border-radius:26px;background:linear-gradient(135deg,rgba(255,252,245,.62),rgba(255,248,236,.44));border:1px solid rgba(255,250,240,.62);-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 24px 60px rgba(70,56,28,.14)}
+.d-head>*{pointer-events:auto;animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+.d-head>:nth-child(2){animation-delay:.5s}.d-head>:nth-child(3){animation-delay:.6s}.d-head>:nth-child(4){animation-delay:.7s}.d-head>:nth-child(5){animation-delay:.8s}.d-head>:nth-child(6){animation-delay:.9s}.d-head>:nth-child(7){animation-delay:1.1s}
+.d-head h1{font-size:clamp(2.6rem,7.5vw,6rem);line-height:.95}
+.d-head .eyebrow{margin:0}
+.lead{font:300 clamp(1.1rem,1.9vw,1.5rem)/1.3 var(--display);color:var(--ink)}
+.d-facts{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.7rem;text-shadow:none}
+.d-facts li{padding:.7rem 1rem;border-radius:16px;background:rgba(255,252,245,.62);border:1px solid var(--line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.d-facts b{display:block;font:800 1.15rem/1.1 var(--display);color:var(--ink)} .d-facts span{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.d-head .scrollhint{text-shadow:none}
+.d-body{max-width:1100px;margin:0 auto;padding:30px clamp(16px,4vw,44px) 70px;background:rgba(250,244,232,.6);-webkit-backdrop-filter:blur(26px) saturate(1.3);backdrop-filter:blur(26px) saturate(1.3);border:1px solid rgba(255,250,240,.5);border-bottom:0;border-radius:32px 32px 0 0;display:flex;flex-direction:column;gap:1.6rem;pointer-events:auto}
+.d-body>section.glass,.pn.glass{padding:clamp(1.2rem,3vw,2.2rem)}
+.d-body h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.7rem}
+.d-two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2rem;align-items:start}
+.d-two dl{display:grid;gap:.8rem} .d-two dl div{padding-bottom:.8rem;border-bottom:1px solid var(--line)} .d-two dt{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sand)} .d-two dd{margin-top:.2rem}
+.pad{padding-left:.3rem}
+.tl{list-style:none;padding:0;margin-top:1.4rem;display:grid;gap:0;border-left:2px solid rgba(44,122,115,.3)}
+.tl li{position:relative;padding:0 0 1.2rem 1.4rem;display:grid;grid-template-columns:11rem 1fr;gap:1rem;opacity:.15;transform:translateX(-14px);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(.25s + var(--i)*.14s)}
+.tl li::before{content:"";position:absolute;left:-7px;top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--lagoon);box-shadow:0 0 0 4px rgba(44,122,115,.15)}
+.rv.in .tl li{opacity:1;transform:none}
+.tl b{font:600 .95rem/1.4 var(--display);color:var(--sand)} .tl span{color:var(--ink)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.why article{padding:1.4rem;transition:transform .25s ease-out}
+.why article>span{display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:50%;background:var(--coral);color:#fff;font:800 .95rem/1 var(--display);margin-bottom:.8rem}
+.why p{margin-top:.4rem;color:var(--mute);font-size:.94rem}
+.ticks{list-style:none;padding:0;display:grid;gap:.5rem} .ticks li{position:relative;padding-left:1.5rem} .ticks li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;border:2px solid var(--lagoon)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.gal figure{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px rgba(70,56,28,.12);transition:transform .25s ease-out}
+.gal-c{margin-top:.9rem;font-size:.74rem;line-height:1.6;color:var(--mute)} .gal-c a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.gal img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .7s} .gal figure:hover img{transform:scale(1.07)}
+.near{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.92rem} .pn a{text-decoration:none;color:var(--lagoon);font-weight:600}
+.rv{opacity:.12;transform:translateY(44px) scale(.98);transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:820px){.d-two{grid-template-columns:1fr}.tl li{grid-template-columns:1fr;gap:.2rem}.d-hero{padding-bottom:26px}.tip{width:230px;grid-template-columns:70px 1fr}.tip img{width:70px;height:70px}}
+
+.nav{transition:background .3s}
+body.scrolled .nav{background:rgba(250,244,232,.6);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+
+[hidden]{display:none!important}
+@media (max-width:820px){
+  .map-stage{align-items:flex-end;padding-bottom:12px}
+  .map-panel{max-height:none;padding:.9rem 1rem;gap:.55rem} .map-panel h2{font-size:1.15rem} .map-panel .fine,#mapList{display:none}
+  .mk .tip,.mk.flip .tip{left:var(--tx,0);right:auto;top:20px;transform-origin:center top} .mk.up .tip{top:auto;bottom:20px}
+}
+
+/* calm additions: page idea, slow day, good to know */
+.intro{max-width:40rem;margin-top:.7rem}
+.idea{text-align:center;padding:clamp(1.4rem,4vw,3rem) 1rem clamp(.6rem,2vw,1.4rem)}
+.idea-t{font:300 clamp(1.5rem,3.4vw,2.5rem)/1.25 var(--display);max-width:44rem;margin:0 auto;color:var(--ink);text-wrap:balance}
+.day3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.day3 article{padding:1.4rem;transition:transform .25s ease-out}
+.day3 b{display:block;font:600 .74rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--sand);margin-bottom:.5rem}
+.day3 p{font-size:.96rem}
+.know{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.4rem}
+.know dt{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sand)} .know dd{margin-top:.3rem}
+</style>
+</head>
+<body>
+<div id="bg" aria-hidden="true"></div>
+<div id="heroWord" aria-hidden="true"><span>W</span><i></i><span>RLD</span></div>
+<canvas id="gl" aria-label="Interactive 3D view of Sri Lanka"></canvas>
+<div id="shade" aria-hidden="true"></div>
+<div id="markers"></div>
+<div id="veil" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo" href="#home"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M3 21c5-11 14-15 24-10-7-1-12 2-14 8 3-3 8-4 12-2-6 0-10 4-13 8-3-1-6-2-9-4z" fill="currentColor"/></svg><span>Travel Surf Lanka</span></a>
+  <nav id="navLinks" aria-label="Pages">
+    <a href="#journey">Journey</a><a href="#map">3D map</a><a href="#destinations">Destinations</a><a href="#planner">Trip planner</a>
+  </nav>
+  <div class="nav-r">
+    <button id="favBtn" data-scroll="saved" aria-label="Saved destinations"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.500-4.600-9.600-9.300C.900 8.300 2.800 4.500 6.500 4.500c2 0 3.500 1 5.500 3 2-2 3.500-3 5.500-3 3.700 0 5.600 3.800 4.100 7.200C19.500 16.400 12 21 12 21z"/></svg><b id="favCount">0</b></button>
+    <a id="wa" class="btn coral sm" target="_blank" rel="noopener">WhatsApp</a>
+    <button id="menuBtn" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HOME -->
+  <div class="pg pg-home">
+  <section id="top" class="hero-track">
+    <div class="hero-stage">
+      <div class="hp hp-a">
+        <p class="kicker">Explore the</p>
+        <div class="hp-a-foot"><p class="tag">Explore The Magical Island.</p><button class="btn coral" data-scroll="island">Explore Sri Lanka</button><p class="scrollhint">Scroll to fly to the island</p></div>
+      </div>
+      <div class="hp hp-b">
+        <div class="country"><p class="eyebrow">Indian Ocean · 7.87°N 80.77°E</p><h2>Sri Lanka</h2><p>Thirteen places to surf, swim, drift and watch the wild.</p></div>
+        <ol id="rail"></ol>
+        <div id="railCard" class="glass"></div>
+      </div>
+      <div class="hp hp-d">
+        <div class="hero-copy">
+          <p class="thin">Sri Lanka</p>
+          <h1>Discover the Island. Experience the Extraordinary.</h1>
+          <p class="sub">Quiet beaches, patient wildlife and slow days by the water. Thirteen places, each explained simply.</p>
+          <form id="heroSearch" class="search" role="search"><label for="hq">Where to?</label><input id="hq" type="search" placeholder="Try surf, whales, elephants, Mirissa" autocomplete="off"><button class="btn coral" type="submit">Search</button></form>
+          <div class="row center"><a class="btn light" href="#journey">Explore Sri Lanka</a><a class="btn ghost" href="#planner">Plan Your Journey</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="solid"><div class="wrap">
+    <p class="eyebrow">Four ways in</p><h2>Choose how you want to explore</h2>
+    <p class="muted intro">A calm guide to thirteen places on one island. Take your time: follow the journey scene by scene, turn the island in 3D, search every place, or build a gentle day-by-day route.</p>
+    <div class="ways">
+      <a class="way" data-tilt href="#journey"><img src="img/unawatuna-t.jpg" alt="" loading="lazy"><span><b>Journey</b><small>Travel through coast, surf, forest, safari and river, scene by scene.</small></span></a>
+      <a class="way" data-tilt href="#map"><img src="img/island.jpg" alt="" loading="lazy"><span><b>3D map</b><small>Hover a place for a preview, click to fly in.</small></span></a>
+      <a class="way" data-tilt href="#destinations"><img src="img/mirissa-t.jpg" alt="" loading="lazy"><span><b>Destinations</b><small>All 13 places, with search and filters.</small></span></a>
+      <a class="way" data-tilt href="#planner"><img src="img/yala-t.jpg" alt="" loading="lazy"><span><b>Trip planner</b><small>Pick your stops and get a day-by-day route.</small></span></a>
+    </div></div></section>
+  </div>
+
+  <!-- JOURNEY -->
+  <div class="pg pg-journey">
+  <section class="chapter" data-scene="unawatuna" data-side="left"><div class="stick"><div class="panel glass">
+    <p class="eyebrow">Scene 01 · The coast</p><h2>Where the island meets the Indian Ocean</h2>
+    <p>More than 1,300 kilometres of shoreline ring Sri Lanka. Palm-backed bays, fishing harbours and quiet coves sit within a few hours of each other.</p>
+    <div class="pcards" data-chips="negombo,tangalle,unawatuna"></div></div></div></section>
+  <section class="chapter" data-scene="weligama" data-side="right"><div class="stick"><div class="panel glass">
+    <p class="eyebrow">Scene 02 · Surf beaches</p><h2>Warm water and waves for every level</h2>
+    <p>From November to April the south coast lines up clean swell. Learn on the soft rollers of Weligama, then move on to the point at Hiriketiya and the reefs of Hikkaduwa.</p>
+    <div class="pcards" data-chips="weligama,hiriketiya,mirissa,hikkaduwa"></div></div></div></section>
+  <section class="chapter" data-scene="wilpattu" data-side="left"><div class="stick"><div class="panel glass">
+    <p class="eyebrow">Scene 03 · Forest and lakes</p><h2>Step inland and the green closes in</h2>
+    <p>Dry-zone forest and still lakes begin a few hours from the sand. The island's protected forests shelter the wildlife you meet in the parks.</p>
+    <div class="pcards" data-chips="wilpattu,yala"></div></div></div></section>
+  <section class="chapter" data-scene="minneriya" data-side="right"><div class="stick"><div class="panel glass">
+    <p class="eyebrow">Scene 04 · Wildlife and safari</p><h2>Elephants gather where the water stays</h2>
+    <p>Five national parks, each with its own character: leopards among the rocks of Yala, the lakes of Wilpattu, and great elephant herds on the tank beds of Minneriya, Kaudulla and Udawalawe.</p>
+    <div class="pcards" data-chips="yala,wilpattu,minneriya,kaudulla,udawalawe"></div></div></div></section>
+  <section class="chapter" data-scene="madu-river" data-side="left"><div class="stick"><div class="panel glass">
+    <p class="eyebrow">Scene 05 · Mangrove river</p><h2>Drift through the tunnels of the Madu River</h2>
+    <p>At Balapitiya the river spreads into a wetland of mangroves and small islands. A boat safari passes an island temple and cinnamon growers.</p>
+    <div class="pcards" data-chips="madu-river"></div>
+    <div class="row fw" style="margin-top:1rem"><a class="btn coral sm" href="#map">Next: see it all on the 3D map</a><a class="btn ghost sm" href="#planner">Plan a trip</a></div></div></div></section>
+  </div>
+
+  <!-- 3D MAP -->
+  <div class="pg pg-map">
+  <section id="map"><div class="map-stage">
+    <div class="map-panel glass">
+      <p class="eyebrow">3D map</p><h2>All 13 places on one island</h2>
+      <p class="muted fine">Hover a marker for a preview. Click it to fly in. Drag to rotate, scroll to zoom.</p>
+      <div class="chips" id="mapFilters" role="group" aria-label="Filter the map"></div>
+      <ul id="mapList"></ul>
+    </div>
+    <canvas id="map2d" aria-hidden="true"></canvas>
+    <div class="zoom" role="group" aria-label="Map controls"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="reset" aria-label="Reset view">⟲</button></div>
+  </div></section>
+  </div>
+
+  <!-- DESTINATIONS -->
+  <div class="pg pg-destinations">
+  <section id="destinations" class="page"><div class="wrap">
+      <p class="eyebrow">Destination explorer</p><h1 class="ph">Find your part of the island</h1>
+      <p class="muted intro">Thirteen places, each with its own story, a slow day to follow and what to know before you go. Search for a place, an animal or an activity.</p>
+      <form id="exSearch" class="search dark" role="search"><label for="q">Search destinations</label><input id="q" type="search" placeholder="Search by place, activity, history or animal" autocomplete="off"></form>
+      <div class="chips" id="exFilters" role="group" aria-label="Filter destinations"></div>
+      <p class="muted" id="exCount" aria-live="polite"></p>
+      <div id="grid"></div>
+  </div></section>
+  </div>
+
+  <!-- TRIP PLANNER -->
+  <div class="pg pg-planner">
+  <section id="planner" class="page"><div class="wrap two">
+      <div>
+        <p class="eyebrow">Personal trip planner</p><h1 class="ph">Plan your journey</h1>
+        <p class="muted">Pick your stops and trip length. We order them into a loop from Bandaranaike International Airport.</p>
+        <div class="row fw"><label for="days">Trip length in days</label><input id="days" type="number" min="2" max="30" value="10" inputmode="numeric"><button class="btn ghost sm" id="useFavs" type="button">Add my saved places</button></div>
+        <div class="chips" id="tripPick" role="group" aria-label="Choose stops"></div>
+      </div>
+      <div class="glass planbox"><h3>Your route</h3><div id="plan"></div>
+        <div class="row fw" id="planActions" hidden><a class="btn coral" id="planWa" target="_blank" rel="noopener">Send plan on WhatsApp</a><button class="btn ghost" id="planCopy" type="button">Copy plan</button></div></div>
+  </div></section>
+  </div>
+
+  <!-- DESTINATION SUB PAGE -->
+  <div class="pg pg-dest"><article id="dest"></article></div>
+
+  <footer class="foot-bar"><div class="wrap foot"><div><p class="logo"><span>Travel Surf Lanka</span></p><p class="muted">Explore The Magical Island.</p></div>
+    <p class="muted fine">Photos from Pexels and Unsplash; some show the wider region, not the exact spot. Satellite imagery: NASA Blue Marble. Seasons and park access change; confirm details with us before you travel.</p></div></footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(() => {
+'use strict';
+const DATA = {"land":[[-59.6,-80,-59.9,-80.5,-60.2,-81,-62.3,-80.9,-64.5,-80.9,-65.7,-80.6,-65.7,-80.5,-66.3,-80.3,-64,-80.3,-61.9,-80.4,-61.1,-80,-60.6,-79.6,-59.6,-80],[-159.2,-79.5,-161.1,-79.6,-162.4,-79.3,-163,-78.9,-163.1,-78.9,-163.7,-78.6,-163.1,-78.2,-161.2,-78.4,-160.2,-78.7,-159.5,-79,-159.2,-79.5],[-45.2,-78,-43.9,-78.5,-43.5,-79.1,-43.4,-79.5,-43.3,-80,-44.9,-80.3,-46.5,-80.6,-48.4,-80.8,-50.5,-81,-52.9,-81,-54.2,-80.6,-54,-80.2,-51.9,-79.9,-51,-79.6,-50.4,-79.2,-49.9,-78.8,-49.3,-78.5,-48.7,-78,-48.2,-78,-46.7,-77.8,-45.2,-78],[-121.2,-73.5,-119.9,-73.7,-118.7,-73.5,-119.3,-73.8,-120.2,-74.1,-121.6,-74,-122.6,-73.7,-122.4,-73.3,-121.2,-73.5],[-125.6,-73.5,-124,-73.9,-124.6,-73.8,-125.9,-73.7,-127.3,-73.5,-126.6,-73.2,-125.6,-73.5],[-99,-71.9,-97.9,-72.1,-96.8,-72,-96.2,-72.5,-97,-72.4,-98.2,-72.5,-99.4,-72.4,-100.8,-72.5,-101.8,-72.3,-102.3,-71.9,-101.7,-71.7,-100.4,-71.9,-99,-71.9],[-68.5,-71,-68.3,-71.4,-68.5,-71.8,-68.8,-72.2,-70,-72.3,-71.1,-72.5,-72.4,-72.5,-71.9,-72.1,-73.1,-72.2,-74.2,-72.4,-75,-72.1,-75,-71.7,-73.9,-71.3,-73.2,-71.2,-72.1,-71.2,-71.8,-70.7,-71.7,-70.3,-71.7,-69.5,-71.2,-69,-70.3,-68.9,-69.7,-69.3,-69.5,-69.6,-69.1,-70.1,-68.7,-70.5,-68.5,-71],[-180,-84.7,-179.9,-84.7,-179.1,-84.1,-177.3,-84.5,-177.1,-84.4,-176.9,-84.3,-176.5,-84.2,-176.2,-84.1,-176.1,-84.1,-175.9,-84.1,-175.8,-84.1,-174.4,-84.5,-173.1,-84.1,-172.9,-84.1,-170,-83.9,-169,-84.1,-168.5,-84.2,-167,-84.6,-164.2,-84.8,-161.9,-85.1,-158.1,-85.4,-155.2,-85.1,-150.9,-85.3,-148.5,-85.6,-145.9,-85.3,-143.1,-85,-142.9,-84.6,-146.8,-84.5,-150.1,-84.3,-150.9,-83.9,-153.6,-83.7,-153.4,-83.2,-153,-82.8,-152.7,-82.5,-152.9,-82,-154.5,-81.8,-155.3,-81.4,-156.8,-81.1,-154.4,-81.2,-152.1,-81,-150.6,-81.3,-148.9,-81,-147.2,-80.7,-146.4,-80.3,-146.8,-79.9,-148.1,-79.7,-149.5,-79.4,-151.6,-79.3,-153.4,-79.2,-155.3,-79.1,-156,-78.7,-157.3,-78.4,-158.1,-78,-158.4,-76.9,-157.9,-77,-157,-77.3,-155.3,-77.2,-153.7,-77.1,-152.9,-77.5,-151.3,-77.4,-150,-77.2,-148.7,-76.9,-147.6,-76.6,-146.1,-76.5,-146.1,-76.1,-146.5,-75.7,-146.2,-75.4,-144.9,-75.2,-144.3,-75.5,-142.8,-75.3,-141.6,-75.1,-140.2,-75.1,-138.9,-75,-137.5,-74.7,-136.4,-74.5,-135.2,-74.3,-134.4,-74.4,-133.7,-74.4,-132.3,-74.3,-130.9,-74.5,-129.6,-74.5,-128.2,-74.3,-126.9,-74.4,-125.4,-74.5,-124,-74.5,-122.6,-74.5,-121.1,-74.5,-119.7,-74.5,-118.7,-74.2,-117.5,-74,-116.2,-74.2,-115,-74.1,-113.9,-73.7,-113.3,-74,-112.9,-74.4,-112.3,-74.7,-111.3,-74.4,-110.1,-74.8,-108.7,-74.9,-107.6,-75.2,-106.1,-75.1,-104.9,-74.9,-103.4,-75,-102,-75.1,-100.6,-75.3,-100.1,-74.9,-100.8,-74.5,-101.3,-74.2,-102.5,-74.1,-103.1,-73.7,-103.3,-73.4,-103.7,-72.6,-102.9,-72.8,-101.6,-72.8,-100.3,-72.8,-99.1,-72.9,-98.1,-73.2,-97.7,-73.6,-96.3,-73.6,-95,-73.5,-93.7,-73.3,-92.4,-73.2,-91.4,-73.4,-90.1,-73.3,-89.2,-72.6,-88.4,-73,-87.3,-73.2,-86,-73.1,-85.2,-73.5,-83.9,-73.5,-82.7,-73.6,-81.5,-73.9,-80.7,-73.5,-80.3,-73.1,-79.3,-73.5,-77.9,-73.4,-76.9,-73.6,-76.2,-74,-74.9,-73.9,-73.9,-73.7,-72.8,-73.4,-71.6,-73.3,-70.2,-73.1,-68.9,-73,-68,-72.8,-67.4,-72.5,-67.1,-72,-67.3,-71.6,-67.6,-71.2,-67.9,-70.9,-68.2,-70.5,-68.5,-70.1,-68.5,-69.7,-68.4,-69.3,-68,-69,-67.6,-68.5,-67.4,-68.2,-67.6,-67.7,-67.7,-67.3,-67.3,-66.9,-66.7,-66.6,-66.1,-66.2,-65.4,-65.9,-64.6,-65.6,-64.2,-65.2,-63.6,-64.9,-63,-64.6,-62,-64.6,-61.4,-64.3,-60.7,-64.1,-59.9,-64,-59.2,-63.7,-58.6,-63.4,-57.8,-63.3,-57.2,-63.5,-57.6,-63.9,-58.6,-64.2,-59,-64.4,-59.8,-64.2,-60.6,-64.3,-61.3,-64.5,-62,-64.8,-62.5,-65.1,-62.6,-65.5,-62.6,-65.9,-62.1,-66.2,-62.8,-66.4,-63.7,-66.5,-64.3,-66.8,-64.9,-67.1,-65.5,-67.6,-65.7,-68,-65.3,-68.4,-64.8,-68.7,-64,-68.9,-63.2,-69.2,-62.8,-69.6,-62.6,-70,-62.3,-70.4,-61.8,-70.7,-61.5,-71.1,-61.4,-72,-61.1,-72.4,-61,-72.8,-60.7,-73.2,-60.8,-73.7,-61.4,-74.1,-62,-74.4,-63.3,-74.6,-63.7,-74.9,-64.4,-75.3,-65.9,-75.6,-67.2,-75.8,-68.4,-76,-69.8,-76.2,-70.6,-76.6,-72.2,-76.7,-74,-76.6,-75.6,-76.7,-77.2,-76.7,-76.9,-77.1,-75.4,-77.3,-74.3,-77.6,-73.7,-77.9,-74.8,-78.2,-76.5,-78.1,-77.9,-78.4,-78,-78.8,-78,-79.2,-76.8,-79.5,-76.6,-79.9,-75.4,-80.3,-73.2,-80.4,-71.4,-80.7,-70,-81,-68.2,-81.3,-65.7,-81.5,-63.3,-81.7,-61.6,-82,-59.7,-82.4,-58.7,-82.8,-58.2,-83.2,-57,-82.9,-55.4,-82.6,-53.6,-82.3,-51.5,-82,-49.8,-81.7,-47.3,-81.7,-44.8,-81.8,-42.8,-82.1,-42.2,-81.7,-40.8,-81.4,-38.2,-81.3,-36.3,-81.1,-34.4,-80.9,-32.3,-80.8,-30.1,-80.6,-28.6,-80.3,-29.3,-80,-29.7,-79.6,-29.7,-79.3,-31.6,-79.3,-33.7,-79.5,-35.6,-79.5,-35.9,-79.1,-35.8,-78.3,-35.3,-78.1,-33.9,-77.9,-32.2,-77.7,-31,-77.4,-29.8,-77.1,-28.9,-76.7,-27.5,-76.5,-26.2,-76.4,-25.5,-76.3,-23.9,-76.2,-22.5,-76.1,-21.2,-75.9,-20,-75.7,-18.9,-75.4,-17.5,-75.1,-16.6,-74.8,-15.7,-74.5,-15.4,-74.1,-16.5,-73.9,-16.1,-73.5,-15.4,-73.1,-14.4,-73,-13.3,-72.7,-12.3,-72.4,-11.5,-72,-11,-71.5,-10.3,-71.3,-9.1,-71.3,-8.6,-71.7,-7.4,-71.7,-7.4,-71.3,-6.9,-70.9,-5.8,-71,-5.5,-71.4,-4.3,-71.5,-3,-71.3,-1.8,-71.2,-0.7,-71.2,-0.2,-71.6,0.9,-71.3,1.9,-71.1,3,-71,4.1,-70.9,5.2,-70.6,6.3,-70.5,7.1,-70.2,7.7,-69.9,8.5,-70.1,9.5,-70,10.3,-70.5,10.8,-70.8,12,-70.6,12.4,-70.2,13.4,-70,14.7,-70,15.1,-70.4,15.9,-70,17,-69.9,18.2,-69.9,19.3,-69.9,20.4,-70,21.5,-70.1,21.9,-70.4,22.6,-70.7,23.7,-70.5,24.8,-70.5,26,-70.5,27.1,-70.5,28.1,-70.3,29.2,-70.2,30,-69.9,31,-69.8,32,-69.7,32.8,-69.4,33.3,-68.8,33.9,-68.5,34.9,-68.7,35.3,-69,36.2,-69.2,37.2,-69.2,37.9,-69.5,38.6,-69.8,39.7,-69.5,40,-69.1,40.9,-68.9,42,-68.6,42.9,-68.5,44.1,-68.3,44.9,-68.1,45.7,-67.8,46.5,-67.6,47.4,-67.7,48.3,-67.4,49,-67.1,49.9,-67.1,50.8,-66.9,50.9,-66.5,51.8,-66.2,52.6,-66.1,53.6,-65.9,54.5,-65.8,55.4,-65.9,56.4,-66,57.2,-66.2,57.3,-66.7,58.1,-67,58.7,-67.3,59.9,-67.4,60.6,-67.7,61.4,-68,62.4,-68,63.2,-67.8,64.1,-67.4,65,-67.6,66,-67.7,66.9,-67.9,67.9,-67.9,68.9,-67.9,69.7,-69,69.7,-69.2,69.6,-69.7,68.6,-69.9,67.8,-70.3,67.9,-70.7,69.1,-70.7,68.9,-71.1,68.4,-71.4,67.9,-71.9,68.7,-72.2,69.9,-72.3,71,-72.1,71.6,-71.7,71.9,-71.3,72.5,-71,73.1,-70.7,73.3,-70.4,73.9,-69.9,74.5,-69.8,75.6,-69.7,76.6,-69.6,77.6,-69.5,78.1,-69.1,78.4,-68.7,79.1,-68.3,80.1,-68.1,80.9,-67.9,81.5,-67.5,82.1,-67.4,82.8,-67.2,83.8,-67.3,84.7,-67.2,85.7,-67.1,86.8,-67.1,87.5,-66.9,88,-66.2,88.4,-66.5,88.8,-67,89.7,-67.1,90.6,-67.2,91.6,-67.1,92.6,-67.2,93.5,-67.2,94.2,-67.1,95,-67.2,95.8,-67.4,96.7,-67.2,97.8,-67.2,98.7,-67.1,99.7,-67.2,100.4,-66.9,100.9,-66.6,101.6,-66.3,102.8,-65.6,103.5,-65.7,104.2,-66,104.9,-66.3,106.2,-66.9,107.2,-67,108.1,-67,109.2,-66.8,110.2,-66.7,111.1,-66.4,111.7,-66.1,112.9,-66.1,113.6,-65.9,114.4,-66.1,114.9,-66.4,115.6,-66.7,116.7,-66.7,117.4,-66.9,118.6,-67.2,119.8,-67.3,120.9,-67.2,121.7,-66.9,122.3,-66.6,123.2,-66.5,124.1,-66.6,125.2,-66.7,126.1,-66.6,127,-66.6,127.9,-66.7,128.8,-66.8,129.7,-66.6,130.8,-66.4,131.8,-66.4,132.9,-66.4,133.9,-66.3,134.8,-66.2,135,-65.7,135.1,-65.3,135.7,-65.6,135.9,-66,136.2,-66.4,136.6,-66.8,137.5,-67,138.6,-66.9,139.9,-66.9,140.8,-66.8,142.1,-66.8,143.1,-66.8,144.4,-66.8,145.5,-66.9,146.2,-67.2,146,-67.6,146.6,-67.9,147.7,-68.1,148.8,-68.4,150.1,-68.6,151.5,-68.7,152.5,-68.9,153.6,-68.9,154.3,-68.6,155.2,-68.8,155.9,-69.1,156.8,-69.4,158,-69.5,159.2,-69.6,159.7,-70,160.8,-70.2,161.6,-70.6,162.7,-70.7,163.8,-70.7,164.9,-70.8,166.1,-70.8,167.3,-70.8,168.4,-71,169.5,-71.2,170.5,-71.4,171.2,-71.7,171.1,-72.1,170.6,-72.4,170.1,-72.9,169.8,-73.2,169.3,-73.7,168,-73.8,167.4,-74.2,166.1,-74.4,165.6,-74.8,165,-75.1,164.2,-75.5,163.8,-75.9,163.6,-76.2,163.5,-76.7,163.5,-77.1,164.1,-77.5,164.3,-77.8,164.7,-78.2,166.6,-78.3,167,-78.8,165.2,-78.9,163.7,-79.1,161.8,-79.2,160.9,-79.7,160.7,-80.2,160.3,-80.6,159.8,-80.9,161.1,-81.3,161.6,-81.7,162.5,-82.1,163.7,-82.4,165.1,-82.7,166.6,-83,168.9,-83.3,169.4,-83.8,172.3,-84,172.5,-84.1,173.2,-84.4,176,-84.2,178.3,-84.5,-180,-84.7],[-67.8,-53.8,-66.5,-54.5,-65.1,-54.7,-65.5,-55.2,-66.5,-55.2,-67,-54.9,-67.3,-55.3,-68.1,-55.6,-69.2,-55.5,-70,-55.2,-71,-55.1,-72.3,-54.5,-73.3,-54,-74.7,-52.8,-73.8,-53,-72.4,-53.7,-71.1,-54.1,-70.6,-53.6,-70.3,-52.9,-69.3,-52.5,-68.6,-52.6,-68.3,-53.1,-67.8,-53.8],[-58.5,-51.1,-57.7,-51.5,-58,-51.9,-59.4,-52.2,-59.8,-51.8,-60.7,-52.3,-61.2,-51.8,-60,-51.3,-59.2,-51.5,-58.5,-51.1],[70.3,-49.7,68.7,-49.8,68.7,-49.2,68.9,-48.8,68.9,-48.6,69.6,-48.9,70.5,-49.1,70.6,-49.3,70.3,-49.7],[145.4,-40.8,146.4,-41.1,146.9,-41,147.7,-40.8,148.3,-40.9,148.4,-42.1,148,-42.4,147.9,-43.2,147.6,-42.9,146.9,-43.6,146.7,-43.6,146,-43.5,145.4,-42.7,145.3,-42,144.7,-41.2,144.7,-40.7,145.4,-40.8],[173,-40.9,173.2,-41.3,174,-40.9,174.2,-41.3,174.2,-41.8,173.9,-42.2,173.2,-43,172.7,-43.4,173.1,-43.9,172.3,-43.9,171.5,-44.2,171.2,-44.9,170.6,-45.9,169.8,-46.4,169.3,-46.6,168.4,-46.6,167.8,-46.3,166.7,-46.2,166.5,-45.9,167,-45.1,168.3,-44.1,168.9,-43.9,169.7,-43.6,170.5,-43,171.1,-42.5,171.6,-41.8,172,-41.5,172.1,-41,172.8,-40.5,173,-40.9],[174.6,-36.2,175.3,-37.2,175.4,-36.5,175.8,-36.8,176,-37.6,176.8,-37.9,177.4,-38,178,-37.6,178.5,-37.7,178.3,-38.6,178,-39.2,177.2,-39.1,176.9,-39.4,177,-39.9,176.9,-40.1,176.5,-40.6,176,-41.3,175.2,-41.7,175.1,-41.4,174.7,-41.3,175.2,-40.5,174.9,-39.9,173.8,-39.5,173.9,-39.1,174.6,-38.8,174.7,-38,174.7,-37.4,174.3,-36.7,174.3,-36.5,173.8,-36.1,173.1,-35.2,172.6,-34.5,173,-34.5,173.6,-35,174.3,-35.3,174.6,-36.2],[167.1,-22.2,166.7,-22.4,166.2,-22.1,165.5,-21.7,164.8,-21.1,164.2,-20.4,164,-20.1,164.5,-20.1,165,-20.5,165.5,-20.8,165.8,-21.1,166.6,-21.7,167.1,-22.2],[178.4,-17.3,178.7,-17.6,178.6,-18.2,177.9,-18.3,177.4,-18.2,177.3,-17.7,177.7,-17.4,178.1,-17.5,178.4,-17.3],[-180,-16.6,179.4,-16.8,178.7,-17,178.6,-16.6,179.1,-16.4,179.4,-16.4,-180,-16.1,-179.8,-16,-179.9,-16.5,-180,-16.6],[167.8,-16.5,167.5,-16.6,167.2,-16.2,167.2,-15.9,167.8,-16.5],[167.1,-14.9,167.3,-15.7,167,-15.6,166.8,-15.7,166.7,-15.4,166.6,-14.6,167.1,-14.9],[50.1,-13.6,50.2,-14.8,50.5,-15.2,50.4,-15.7,50.2,-16,49.9,-15.4,49.7,-15.7,49.9,-16.5,49.8,-16.9,49.5,-17.1,49.4,-18,49,-19.1,48.5,-20.5,47.9,-22.4,47.5,-23.8,47.1,-24.9,46.3,-25.2,45.4,-25.6,44.8,-25.3,44,-25,43.8,-24.5,43.7,-23.6,43.3,-22.8,43.3,-22.1,43.4,-21.3,43.9,-21.2,43.9,-20.8,44.4,-20.1,44.5,-19.4,44.2,-19,44,-18.3,44,-17.4,44.3,-16.9,44.4,-16.2,44.9,-16.2,45.5,-16,45.9,-15.8,46.3,-15.8,46.9,-15.2,47.7,-14.6,48,-14.1,47.9,-13.7,48.3,-13.8,48.8,-13.1,48.9,-12.5,49.2,-12,49.5,-12.5,49.8,-12.9,50.1,-13.6],[143.6,-13.8,143.9,-14.5,144.6,-14.2,144.9,-14.6,145.4,-15,145.3,-15.4,145.5,-16.3,145.6,-16.8,145.9,-16.9,146.2,-17.8,146.1,-18.3,146.4,-19,147.5,-19.5,148.2,-20,148.8,-20.4,148.7,-20.6,149.3,-21.3,149.7,-22.3,150.1,-22.1,150.5,-22.6,150.7,-22.4,150.9,-23.5,151.6,-24.1,152.1,-24.5,152.9,-25.3,153.1,-26.1,153.2,-26.6,153.1,-27.3,153.6,-28.1,153.5,-29,153.3,-29.5,153.1,-30.4,153.1,-30.9,152.9,-31.6,152.4,-32.6,151.7,-33,151.3,-33.8,151,-34.3,150.7,-35.2,150.3,-35.7,150.1,-36.4,149.9,-37.1,150,-37.4,149.4,-37.8,148.3,-37.8,147.4,-38.2,146.9,-38.6,146.3,-39,145.5,-38.6,144.9,-38.4,145,-37.9,144.5,-38.1,143.6,-38.8,142.7,-38.5,142.2,-38.4,141.6,-38.3,140.6,-38,140,-37.4,139.8,-36.6,139.6,-36.1,139.1,-35.7,138.1,-35.6,138.4,-35.1,138.2,-34.4,137.7,-35.1,136.8,-35.3,137.4,-34.7,137.5,-34.1,137.9,-33.6,137.8,-32.9,137,-33.8,136.4,-34.1,136,-34.9,135.2,-34.5,135.2,-33.9,134.6,-33.2,134.1,-32.8,134.3,-32.6,133,-32,132.3,-32,131.3,-31.5,129.5,-31.6,128.2,-31.9,127.1,-32.3,126.1,-32.2,125.1,-32.7,124.2,-33,124,-33.5,123.7,-33.9,122.8,-33.9,122.2,-34,121.3,-33.8,120.6,-33.9,119.9,-34,119.3,-34.5,119,-34.5,118.5,-34.7,118,-35.1,117.3,-35,116.6,-35,115.6,-34.4,115,-34.2,115,-33.6,115.5,-33.5,115.7,-33.3,115.7,-32.9,115.8,-32.2,115.7,-31.6,115.2,-30.6,115,-30,115,-29.5,114.6,-28.8,114.6,-28.5,114.2,-28.1,114,-27.3,113.5,-26.5,113.3,-26.1,113.8,-26.5,113.4,-25.6,113.9,-25.9,114.2,-26.3,114.2,-25.8,113.7,-25,113.6,-24.7,113.4,-24.4,113.5,-23.8,113.7,-23.6,113.8,-23.1,113.7,-22.5,114.1,-21.8,114.2,-22.5,114.6,-21.8,115.5,-21.5,115.9,-21.1,116.7,-20.7,117.2,-20.6,117.4,-20.7,118.2,-20.4,118.8,-20.3,119,-20,119.3,-20,119.8,-20,120.9,-19.7,121.4,-19.2,121.7,-18.7,122.2,-18.2,122.3,-17.8,122.3,-17.3,123,-16.4,123.4,-17.3,123.9,-17.1,123.5,-16.6,123.8,-16.1,124.3,-16.3,124.4,-15.6,124.9,-15.1,125.2,-14.7,125.7,-14.5,125.7,-14.2,126.1,-14.3,126.1,-14.1,126.6,-14,127.1,-13.8,127.8,-14.3,128.4,-14.9,129,-14.9,129.6,-15,129.4,-14.4,129.9,-13.6,130.3,-13.4,130.2,-13.1,130.6,-12.5,131.2,-12.2,131.7,-12.3,132.6,-12.1,132.6,-11.6,131.8,-11.3,132.4,-11.1,133,-11.4,133.6,-11.8,134.4,-12,134.7,-11.9,135.3,-12.2,135.9,-12,136.3,-12,136.5,-11.9,137,-12.4,136.7,-12.9,136.3,-13.3,136,-13.3,136.1,-13.7,135.8,-14.2,135.4,-14.7,135.5,-15,136.3,-15.6,137.1,-15.9,137.6,-16.2,138.3,-16.8,138.6,-16.8,139.1,-17.1,139.3,-17.4,140.2,-17.7,140.9,-17.4,141.1,-16.8,141.3,-16.4,141.4,-15.8,141.7,-15,141.6,-14.6,141.6,-14.3,141.5,-13.7,141.7,-12.9,141.8,-12.7,141.7,-12.4,141.9,-11.9,142.1,-11.3,142.1,-11,142.5,-10.7,142.8,-11.2,142.9,-11.8,143.1,-11.9,143.2,-12.3,143.5,-12.8,143.6,-13.4,143.6,-13.8],[162.1,-10.5,162.4,-10.8,161.7,-10.8,161.3,-10.2,161.9,-10.4,162.1,-10.5],[120.7,-10.2,120.3,-10.3,119,-9.6,119.9,-9.4,120.4,-9.7,120.8,-10,120.7,-10.2],[160.9,-9.9,160.5,-9.9,159.9,-9.8,159.6,-9.6,159.7,-9.2,160.4,-9.4,160.7,-9.6,160.9,-9.9],[161.7,-9.6,161.5,-9.8,160.8,-8.9,160.6,-8.3,160.9,-8.3,161.3,-9.1,161.7,-9.6],[124.4,-10.1,123.6,-10.4,123.5,-10.2,123.6,-9.9,124,-9.3,125,-8.9,125.1,-8.7,125.9,-8.4,126.6,-8.4,127,-8.3,127.3,-8.4,127,-8.7,125.9,-9.1,125.1,-9.4,124.4,-10.1],[117.9,-8.1,118.3,-8.4,118.9,-8.3,119.1,-8.7,118,-8.9,117.3,-9,116.7,-9,117.1,-8.5,117.6,-8.4,117.9,-8.1],[122.9,-8.1,122.8,-8.7,121.3,-8.9,119.9,-8.8,119.9,-8.4,120.7,-8.2,121.3,-8.5,122,-8.5,122.9,-8.1],[159.9,-8.3,159.9,-8.5,159.1,-8.1,158.6,-7.8,158.2,-7.4,158.4,-7.3,158.8,-7.6,159.6,-8,159.9,-8.3],[157.5,-7.3,157.3,-7.4,156.9,-7.2,156.5,-6.8,156.5,-6.6,157.1,-7,157.5,-7.3],[108.6,-6.8,110.5,-6.9,110.8,-6.5,112.6,-6.9,113,-7.6,114.5,-7.8,115.7,-8.4,114.6,-8.8,113.5,-8.3,112.6,-8.4,111.5,-8.3,110.6,-8.1,109.4,-7.7,108.7,-7.6,108.3,-7.8,106.5,-7.4,106.3,-6.9,105.4,-6.9,106.1,-5.9,107.3,-6,108.1,-6.3,108.5,-6.4,108.6,-6.8],[134.7,-6.2,134.2,-6.9,134.1,-6.1,134.3,-5.8,134.5,-5.4,134.7,-5.7,134.7,-6.2],[155.9,-6.8,155.6,-6.9,155.2,-6.5,154.7,-5.9,154.5,-5.1,154.7,-5,154.8,-5.3,155.1,-5.6,155.5,-6.2,156,-6.5,155.9,-6.8],[152,-5.5,151.5,-5.6,151.3,-5.8,150.8,-6.1,150.2,-6.3,149.7,-6.3,148.9,-6,148.3,-5.7,148.4,-5.4,149.3,-5.6,149.8,-5.5,150,-5,150.1,-5,150.2,-5.5,150.8,-5.5,151.1,-5.1,151.6,-4.8,151.5,-4.2,152.1,-4.1,152.3,-4.3,152.3,-4.9,152,-5.5],[127.2,-3.5,126.9,-3.8,126.2,-3.6,126,-3.2,127,-3.1,127.2,-3.5],[130.5,-3.1,130.8,-3.9,130,-3.4,129.2,-3.4,128.6,-3.4,127.9,-3.4,128.1,-2.8,129.4,-2.8,130.5,-3.1],[153.1,-4.5,152.8,-4.8,152.6,-4.2,152.4,-3.8,152,-3.5,151.4,-3,150.7,-2.7,150.9,-2.5,151.5,-2.8,151.8,-3,152.2,-3.2,152.6,-3.7,153,-4,153.1,-4.5],[134.1,-1.2,134.4,-2.8,135.5,-3.4,136.3,-2.3,137.4,-1.7,138.3,-1.7,139.2,-2.1,139.9,-2.4,141,-2.6,142.7,-3.3,144.6,-3.9,145.3,-4.4,145.8,-4.9,146,-5.5,147.6,-6.1,147.9,-6.6,147,-6.7,147.2,-7.4,148.1,-8,148.7,-9.1,149.3,-9.1,149.3,-9.5,150,-9.7,149.7,-9.9,150.8,-10.3,150.7,-10.6,150,-10.7,149.8,-10.4,148.9,-10.3,147.9,-10.1,147.1,-9.5,146.6,-8.9,146,-8.1,144.7,-7.6,143.9,-7.9,143.3,-8.2,143.4,-9,142.6,-9.3,142.1,-9.2,141,-9.1,140.1,-8.3,139.1,-8.1,138.9,-8.4,137.6,-8.4,138,-7.6,138.7,-7.3,138.4,-6.2,137.9,-5.4,136,-4.5,135.2,-4.5,133.7,-3.5,133.4,-4,133,-4.1,132.8,-3.7,132.8,-3.3,132,-2.8,133.1,-2.5,133.8,-2.5,133.7,-2.2,132.2,-2.2,131.8,-1.6,130.9,-1.4,130.5,-0.9,131.9,-0.7,132.4,-0.4,134,-0.8,134.1,-1.2],[125.2,1.4,124.4,0.4,123.7,0.2,122.7,0.4,121.1,0.4,120.2,0.2,120,-0.5,120.9,-1.4,121.5,-1,123.3,-0.6,123.3,-1.1,122.8,-0.9,122.4,-1.5,121.5,-1.9,122.5,-3.2,122.3,-3.5,123.2,-4.7,123.2,-5.3,122.6,-5.6,122.2,-5.3,122.7,-4.5,121.7,-4.9,121.5,-4.6,121.6,-4.2,120.9,-3.6,121,-2.6,120.3,-2.9,120.4,-4.1,120.4,-5.5,119.8,-5.7,119.4,-5.4,119.7,-4.5,119.5,-3.5,119.1,-3.5,118.8,-2.8,119.2,-2.1,119.3,-1.4,119.8,0.2,120,0.6,120.9,1.3,121.7,1,122.9,0.9,124.1,0.9,125.1,1.6,125.2,1.4],[128.7,1.1,128.6,0.3,128.1,0.4,128,-0.3,128.4,-0.8,128.1,-0.9,127.7,-0.3,127.4,1,127.6,1.8,127.9,2.2,128,1.6,128.6,1.5,128.7,1.1],[105.8,-5.9,104.7,-5.9,103.9,-5,102.6,-4.2,102.2,-3.6,101.4,-2.8,100.9,-2.1,100.1,-0.7,99.3,0.2,99,1,98.6,1.8,97.7,2.5,97.2,3.3,96.4,3.9,95.4,5,95.3,5.5,95.9,5.4,97.5,5.2,98.4,4.3,99.1,3.6,99.7,3.2,100.6,2.1,101.7,2.1,102.5,1.4,103.1,0.6,103.8,0.1,103.4,-0.7,104,-1.1,104.4,-1.1,104.5,-1.8,104.9,-2.3,105.6,-2.4,106.1,-3.1,105.9,-4.3,105.8,-5.9],[117.9,1.8,119,0.9,117.8,0.8,117.5,0.1,117.5,-0.8,116.6,-1.5,116.5,-2.5,116.1,-4,116,-3.7,114.9,-4.1,114.5,-3.5,113.8,-3.4,113.3,-3.1,112.1,-3.5,111.7,-3,111,-3,110.2,-2.9,110.1,-1.6,109.6,-1.3,109.1,-0.5,109,0.4,109.1,1.3,109.7,2,110.4,1.7,111.2,1.9,111.4,2.7,111.8,2.9,113,3.1,113.7,3.9,114.2,4.5,114.6,4.9,115.5,5.4,116.2,6.1,116.7,6.9,117.1,6.9,117.6,6.4,117.7,6,118.3,5.7,119.2,5.4,119.1,5,118.4,5,118.6,4.5,117.9,4.1,117.3,3.2,118,2.3,117.9,1.8],[126.4,8.4,126.5,7.8,126.5,7.2,126.2,6.3,125.8,7.3,125.4,6.8,125.7,6,125.4,5.6,124.2,6.2,123.9,6.9,124.2,7.4,123.6,7.8,123.3,7.4,122.8,7.5,122.1,6.9,121.9,7.2,122.3,8,122.9,8.3,123.5,8.7,123.8,8.2,124.6,8.5,124.8,9,125.5,9,125.4,9.8,126.2,9.3,126.3,8.8,126.4,8.4],[81.2,6.2,80.3,6,79.9,6.8,79.7,8.2,80.1,9.8,80.8,9.3,81.3,8.6,81.8,7.5,81.6,6.5,81.2,6.2],[-60.9,10.1,-61.8,10,-62,10.1,-61.7,10.4,-61.7,10.8,-61.1,10.9,-60.9,10.9,-60.9,10.1],[124,10.3,123.6,9.9,123.3,9.3,123,9,122.4,9.7,122.6,10,122.8,10.3,122.9,10.9,123.5,10.9,123.3,10.3,124.1,11.2,124,10.3],[118.5,9.3,117.2,8.4,117.7,9.1,118.4,9.7,119,10.4,119.5,11.4,119.7,10.6,119,10,118.5,9.3],[121.9,11.9,122.5,11.6,123.1,11.6,123.1,11.2,122.6,10.7,122,10.4,122,10.9,122,11.4,121.9,11.9],[125.5,12.2,125.8,11,125,11.3,125,11,125.3,10.4,124.8,10.1,124.8,10.8,124.5,10.9,124.3,11.5,124.9,11.4,124.9,11.8,124.3,12.6,125.2,12.5,125.5,12.2],[121.5,13.1,121.3,12.2,120.8,12.7,120.3,13.5,121.2,13.4,121.5,13.1],[121.3,18.5,121.9,18.2,122.2,18.5,122.3,18.2,122.2,17.8,122.5,17.1,122.3,16.3,121.7,15.9,121.5,15.1,121.7,14.3,122.3,14.2,122.7,14.3,124,13.8,123.9,13.2,124.2,13,124.1,12.5,123.3,13,122.9,13.6,122.7,13.2,122,13.8,121.1,13.6,120.6,13.9,120.7,14.3,121,14.5,120.7,14.8,120.6,14.4,120.1,15,119.9,15.4,119.9,16.4,120.3,16,120.4,17.6,120.7,18.5,121.3,18.5],[-65.6,18.2,-65.8,18,-66.6,18,-67.2,17.9,-67.2,18.4,-67.1,18.5,-66.3,18.5,-65.8,18.4,-65.6,18.2],[-76.9,17.9,-77.2,17.7,-77.8,17.9,-78.3,18.2,-78.2,18.5,-77.8,18.5,-77.6,18.5,-76.9,18.4,-76.4,18.2,-76.2,17.9,-76.9,17.9],[-72.6,19.9,-71.7,19.7,-71.6,19.9,-70.8,19.9,-70.2,19.6,-70,19.6,-69.8,19.3,-69.2,19.3,-69.3,19,-68.8,19,-68.3,18.6,-68.7,18.2,-69.2,18.4,-69.6,18.4,-70,18.4,-70.1,18.2,-70.5,18.2,-70.7,18.4,-71,18.3,-71.4,17.6,-71.7,17.8,-71.7,18,-72.4,18.2,-72.8,18.1,-73.5,18.2,-73.9,18,-74.5,18.3,-74.4,18.7,-73.4,18.5,-72.7,18.4,-72.3,18.7,-72.8,19.1,-72.8,19.5,-73.4,19.6,-73.2,19.9,-72.6,19.9],[110.3,18.7,109.5,18.2,108.7,18.5,108.6,19.4,109.1,19.8,110.2,20.1,110.8,20.1,111,19.7,110.6,19.3,110.3,18.7],[-155.5,19.1,-155.7,18.9,-155.9,19.1,-155.9,19.3,-156.1,19.7,-156,19.8,-155.9,20,-155.9,20.2,-155.9,20.3,-155.8,20.2,-155.4,20.1,-155.2,20,-155.1,19.9,-154.8,19.5,-154.8,19.5,-155.2,19.2,-155.5,19.1],[-156.1,20.6,-156.4,20.6,-156.6,20.8,-156.7,20.9,-156.7,20.9,-156.6,21,-156.3,20.9,-156,20.8,-156.1,20.6],[-156.8,21.2,-156.8,21.1,-157.3,21.1,-157.3,21.2,-156.8,21.2],[-157.7,21.3,-157.7,21.3,-157.8,21.3,-158.1,21.3,-158.3,21.5,-158.3,21.6,-158,21.7,-157.9,21.7,-157.7,21.3],[-159.3,22,-159.5,21.9,-159.8,22.1,-159.7,22.1,-159.6,22.2,-159.4,22.2,-159.3,22],[-79.7,22.8,-79.3,22.4,-78.3,22.5,-78,22.3,-77.1,21.7,-76.5,21.2,-76.2,21.2,-75.6,21,-75.7,20.7,-74.9,20.7,-74.2,20.3,-74.3,20.1,-75,19.9,-75.6,19.9,-76.3,20,-77.8,19.9,-77.1,20.4,-77.5,20.7,-78.1,20.7,-78.5,21,-78.7,21.6,-79.3,21.6,-80.2,21.8,-80.5,22,-81.8,22.2,-82.2,22.4,-81.8,22.6,-82.8,22.7,-83.5,22.2,-83.9,22.2,-84.1,21.9,-84.5,21.8,-85,21.9,-84.4,22.2,-84.2,22.6,-83.8,22.8,-83.3,23,-82.5,23.1,-82.3,23.2,-81.4,23.1,-80.6,23.1,-79.7,22.8],[-77.5,23.8,-77.8,23.7,-78,24.3,-78.4,24.6,-78.2,25.2,-77.9,25.2,-77.5,24.3,-77.5,23.8],[121.2,22.8,120.7,22,120.2,22.8,120.1,23.6,120.7,24.5,121.5,25.3,122,25,121.8,24.4,121.2,22.8],[-77.8,26.6,-78.9,26.4,-79,26.8,-78.5,26.9,-77.8,26.8,-77.8,26.6],[-77,26.6,-77.2,25.9,-77.4,26,-77.3,26.5,-77.8,26.9,-77.8,27,-77,26.6],[134.6,34.1,134.8,33.8,134.2,33.2,133.8,33.5,133.3,33.3,133,32.7,132.4,33,132.4,33.5,132.9,34.1,133.5,33.9,133.9,34.4,134.6,34.1],[34.6,35.7,33.9,35.2,34,35.1,34,35,33,34.6,32.5,34.7,32.3,35.1,32.7,35.1,32.8,35.1,32.9,35.4,33.7,35.4,34.6,35.7],[23.7,35.7,24.2,35.4,25,35.4,25.8,35.4,25.7,35.2,26.3,35.3,26.2,35,24.7,34.9,24.7,35.1,23.5,35.3,23.7,35.7],[15.5,38.2,15.2,37.4,15.3,37.1,15.1,36.6,14.3,37,13.8,37.1,12.4,37.6,12.6,38.1,13.7,38,14.8,38.1,15.5,38.2],[9.2,41.2,9.8,40.5,9.7,39.2,9.2,39.2,8.8,38.9,8.4,39.2,8.4,40.4,8.2,41,8.7,40.9,9.2,41.2],[141,37.1,140.6,36.3,140.8,35.8,140.3,35.1,139,34.7,137.2,34.6,135.8,33.5,135.1,33.8,135.1,34.6,133.3,34.4,132.2,33.9,131,33.9,132,33.1,131.3,31.5,130.7,31,130.2,31.4,130.4,32.3,129.8,32.6,129.4,33.3,130.4,33.6,130.9,34.2,131.9,34.8,132.6,35.4,134.6,35.7,135.7,35.5,136.7,37.3,137.4,36.8,138.9,37.8,139.4,38.2,140.1,39.4,139.9,40.6,140.3,41.2,141.4,41.4,141.9,40,141.9,39.2,141,38.2,141,37.1],[9.6,42.2,9.2,41.4,8.8,41.6,8.5,42.3,8.7,42.6,9.4,43,9.6,42.2],[143.9,44.2,144.6,44,145.3,44.4,145.5,43.3,144.1,43,143.2,42,141.6,42.7,141.1,41.6,140,41.6,139.8,42.6,140.3,43.3,141.4,43.4,141.7,44.8,142,45.6,143.1,44.5,143.9,44.2],[-63.7,46.5,-62.9,46.4,-62,46.4,-62.5,46,-62.9,46,-64.1,46.4,-64.4,46.7,-64,47,-63.7,46.5],[-61.8,49.1,-62.3,49.1,-63.6,49.4,-64.5,49.9,-64.2,50,-62.9,49.7,-61.8,49.3,-61.8,49.1],[-123.5,48.5,-124,48.4,-125.7,48.8,-126,49.2,-126.8,49.5,-127,49.8,-128.1,50,-128.4,50.5,-128.4,50.8,-127.3,50.6,-126.7,50.4,-125.8,50.3,-125.4,49.9,-124.9,49.5,-123.9,49.1,-123.5,48.5],[-56.1,50.7,-56.8,49.8,-56.1,50.1,-55.5,49.9,-55.8,49.6,-54.9,49.3,-54.5,49.6,-53.5,49.2,-53.8,48.5,-53.1,48.7,-53,48.2,-52.6,47.5,-53.1,46.7,-53.5,46.6,-54.2,46.8,-54,47.6,-54.2,47.8,-55.4,46.9,-56,46.9,-55.3,47.4,-56.3,47.6,-57.3,47.6,-59.3,47.6,-59.4,47.9,-58.8,48.3,-59.2,48.5,-58.4,49.1,-57.4,50.7,-56.7,51.3,-55.9,51.6,-55.4,51.6,-55.6,51.3,-56.1,50.7],[-132.7,54,-131.7,54.1,-132.1,53,-131.2,52.2,-131.6,52.2,-132.2,52.6,-132.6,53.1,-133.1,53.4,-133.2,53.9,-133.2,54.2,-132.7,54],[143.6,50.7,144.7,49,143.2,49.3,142.6,47.9,143.5,46.8,143.5,46.1,142.7,46.7,142.1,46,141.9,46.8,142,47.8,141.9,48.9,142.1,49.6,142.2,51,141.6,51.9,141.7,53.3,142.6,53.8,142.2,54.2,142.7,54.4,142.9,53.7,143.3,52.7,143.2,51.8,143.6,50.7],[-6.8,52.3,-8.6,51.7,-10,51.8,-9.2,52.9,-9.7,53.9,-8.3,54.7,-7.6,55.1,-6.7,55.2,-5.7,54.6,-6.2,53.9,-6,53.2,-6.8,52.3],[12.7,55.6,12.1,54.8,11,55.4,10.9,55.8,12.4,56.1,12.7,55.6],[-153,57.1,-154,56.7,-154.5,57,-154.7,57.5,-153.8,57.8,-153.2,58,-152.6,57.9,-152.1,57.6,-153,57.1],[-3,58.6,-4.1,57.6,-3.1,57.7,-2,57.7,-2.2,56.9,-3.1,56,-2.1,55.9,-1.1,54.6,-0.4,54.5,0.2,53.3,0.5,52.9,1.7,52.7,1.6,52.1,1,51.8,1.4,51.3,0.5,50.8,-0.8,50.8,-2.5,50.5,-3,50.7,-3.6,50.2,-4.5,50.3,-5.2,50,-5.8,50.2,-4.3,51.2,-3.4,51.4,-5,51.6,-5.3,52,-4.2,52.3,-4.8,52.8,-4.6,53.5,-3.1,53.4,-2.9,54,-3.6,54.6,-4.8,54.8,-5.1,55.1,-4.7,55.5,-5,55.8,-5.6,55.3,-5.6,56.3,-6.2,56.8,-5.8,57.8,-5,58.6,-4.2,58.6,-3,58.6],[-165.6,59.9,-166.2,59.8,-166.8,59.9,-167.5,60.2,-166.5,60.4,-165.7,60.3,-165.6,59.9],[-79.3,62.2,-79.7,61.6,-80.1,61.7,-80.4,62,-80.3,62.1,-79.9,62.4,-79.5,62.4,-79.3,62.2],[-81.9,62.7,-83.1,62.2,-83.8,62.2,-84,62.5,-83.2,62.9,-81.9,62.9,-81.9,62.7],[-171.7,63.8,-171.1,63.6,-170.5,63.7,-169.7,63.4,-168.7,63.3,-168.8,63.2,-169.5,63,-170.3,63.2,-170.7,63.4,-171.6,63.3,-171.8,63.4,-171.7,63.8],[-85.2,65.7,-85,65.2,-84.5,65.4,-83.9,65.1,-82.8,64.8,-81.6,64.5,-81.6,64,-80.8,64.1,-80.1,63.7,-81,63.4,-82.5,63.7,-83.1,64.1,-84.1,63.6,-85.5,63.1,-85.9,63.6,-87.2,63.5,-86.4,64,-86.2,64.8,-85.9,65.7,-85.2,65.7],[-14.5,66.5,-14.7,65.8,-13.6,65.1,-14.9,64.4,-17.8,63.7,-18.7,63.5,-20,63.6,-22.8,64,-21.8,64.4,-24,64.9,-22.2,65.1,-22.2,65.4,-24.3,65.6,-23.7,66.3,-22.1,66.4,-20.6,65.7,-19.1,66.3,-17.8,66,-16.2,66.5,-14.5,66.5],[-75.9,67.1,-77,67.1,-77.2,67.6,-76.8,68.1,-75.9,68.3,-75.1,68,-75.1,67.6,-75.2,67.4,-75.9,67.1],[-180,69,-177.5,68.2,-174.9,67.2,-175,66.6,-174.3,66.3,-174.6,67.1,-171.9,66.9,-169.9,66,-170.9,65.5,-172.5,65.4,-172.6,64.5,-173,64.3,-173.9,64.3,-174.7,64.6,-176,64.9,-176.2,65.4,-177.2,65.5,-178.4,65.4,-178.9,65.7,-178.7,66.1,-179.9,65.9,-179.4,65.4,-180,65,180,65,178.7,64.5,177.4,64.6,178.3,64.1,178.9,63.3,179.4,63,179.5,62.6,179.2,62.3,177.4,62.5,174.6,61.8,173.7,61.7,172.1,60.9,170.7,60.3,170.3,59.9,168.9,60.6,166.3,59.8,165.8,60.2,164.9,59.7,163.5,59.9,163.2,59.2,162,58.2,162.1,57.8,163.2,57.6,163.1,56.2,162.1,56.1,161.7,55.3,162.1,54.9,160.4,54.3,160,53.2,158.5,53,158.2,51.9,156.8,51,156.4,51.7,156,53.2,155.4,55.4,155.9,56.8,156.8,57.4,156.8,57.8,158.4,58.1,160.1,59.3,161.9,60.3,163.7,61.1,164.5,62.6,163.3,62.5,162.7,61.6,160.1,60.5,159.3,61.8,156.7,61.4,154.2,59.8,155,59.1,152.8,58.9,151.3,58.8,151.3,59.5,149.8,59.7,148.5,59.2,145.5,59.3,142.2,59,139,57.1,135.1,54.7,136.7,54.6,137.2,54,138.2,53.8,138.8,54.3,139.9,54.2,141.3,53.1,141.4,52.2,140.6,51.2,140.5,50,140.1,48.4,138.6,47,138.2,46.3,136.9,45.1,135.5,44,134.9,43.4,133.5,42.8,132.9,42.8,132.3,43.3,130.9,42.6,130.8,42.2,130.4,42.3,130,41.9,129.7,41.6,129.7,40.9,129.2,40.7,129,40.5,128.6,40.2,128,40,127.5,39.8,127.5,39.3,127.4,39.2,127.8,39.1,128.4,38.6,129.2,37.4,129.5,36.8,129.5,35.6,129.1,35.1,128.2,34.9,127.4,34.5,126.5,34.4,126.4,34.9,126.6,35.7,126.1,36.7,126.9,36.9,126.2,37.7,125.7,37.9,125.6,37.8,125.3,37.7,125.2,37.9,125,37.9,124.7,38.1,125,38.5,125.2,38.7,125.1,38.8,125.4,39.4,125.3,39.6,124.7,39.7,124.3,39.9,122.9,39.6,122.1,39.2,121.1,38.9,121.6,39.4,121.4,39.8,122.2,40.4,121.6,40.9,120.8,40.6,119.6,39.9,119,39.3,118,39.2,117.5,38.7,118.1,38.1,118.9,37.9,118.9,37.4,119.7,37.2,120.8,37.9,121.7,37.5,122.4,37.5,122.5,36.9,121.1,36.7,120.6,36.1,119.7,35.6,119.2,34.9,120.2,34.4,120.6,33.4,121.2,32.5,121.9,31.7,121.9,30.9,121.3,30.7,121.5,30.1,122.1,29.8,121.9,29,121.7,28.2,121.1,28.1,120.4,27.1,119.6,25.7,118.7,24.5,117.3,23.6,115.9,22.8,114.8,22.7,114.2,22.2,113.8,22.5,113.2,22.1,111.8,21.6,110.8,21.4,110.4,20.3,109.9,20.3,109.6,21,109.9,21.4,108.5,21.7,108,21.6,106.7,20.7,105.9,19.8,105.7,19.1,106.4,18,107.4,16.7,108.3,16.1,108.9,15.3,109.3,13.4,109.2,11.7,108.4,11,107.2,10.4,106.4,9.5,105.2,8.6,104.8,9.2,105.1,9.9,104.3,10.5,103.5,10.6,103.1,11.2,102.6,12.2,101.7,12.6,100.8,12.6,101,13.4,100.1,13.4,100,12.3,99.5,10.8,99.2,10,99.2,9.2,99.9,9.2,100.3,8.3,100.5,7.4,101,6.9,101.6,6.7,102.1,6.2,102.4,6.1,103,5.5,103.4,4.9,103.4,4.2,103.3,3.7,103.4,3.4,103.5,2.8,103.9,2.5,104.2,1.6,104.2,1.3,103.5,1.2,102.6,2,101.4,2.8,101.3,3.3,100.7,3.9,100.6,4.8,100.2,5.3,100.3,6,100.1,6.5,99.7,6.8,99.5,7.3,99,7.9,98.5,8.4,98.3,7.8,98.1,8.3,98.3,9,98.6,9.9,98.5,10.7,98.8,11.4,98.4,12,98.5,13.1,98.1,13.6,97.8,14.8,97.6,16.1,97.2,16.9,96.5,16.4,95.4,15.7,94.8,15.8,94.2,16,94.5,17.3,94.3,18.2,93.5,19.4,93.7,19.7,93.1,19.9,92.4,20.7,92.1,21.2,92,21.7,91.8,22.2,91.4,22.8,90.5,22.8,90.6,22.4,90.3,21.8,89.8,22,89.7,21.9,89.4,22,89,22.1,88.9,21.7,88.2,21.7,87,21.5,87,20.7,86.5,20.2,85.1,19.5,83.9,18.3,83.2,17.7,82.2,17,82.2,16.6,81.7,16.3,80.8,16,80.3,15.9,80,15.1,80.2,13.8,80.3,13,79.9,12.1,79.9,10.4,79.3,10.3,78.9,9.5,79.2,9.2,78.3,8.9,77.9,8.3,77.5,8,76.6,8.9,76.1,10.3,75.7,11.3,75.4,11.8,74.9,12.7,74.6,14,74.4,14.6,73.5,16,73.1,17.9,72.8,19.2,72.8,20.4,72.6,21.4,71.2,20.8,70.5,20.9,69.2,22.1,69.6,22.5,69.3,22.8,68.2,23.7,67.4,23.9,67.1,24.7,66.4,25.4,64.5,25.2,62.9,25.2,61.5,25.1,59.6,25.4,58.5,25.6,57.4,25.7,57,27,56.5,27.1,55.7,27,54.7,26.5,53.5,26.8,52.5,27.6,51.5,27.9,50.9,28.8,50.1,30.1,49.6,30,48.9,30.3,48.6,29.9,48,30,48.2,29.5,48.1,29.3,48.4,28.6,48.8,27.7,49.3,27.5,49.5,27.1,50.2,26.7,50.2,26.3,50.1,25.9,50.2,25.6,50.5,25.3,50.7,25,50.8,24.8,50.7,25.5,51,26,51.3,26.1,51.6,25.8,51.6,25.2,51.4,24.6,51.6,24.2,51.8,24.3,51.8,24,52.6,24.2,53.4,24.2,54,24.1,54.7,24.8,55.4,25.4,56.1,26.1,56.4,26.4,56.5,26.3,56.4,25.9,56.3,25.7,56.4,24.9,56.8,24.2,57.4,23.9,58.1,23.7,58.7,23.6,59.2,23,59.4,22.7,59.8,22.5,59.8,22.3,59.4,21.7,59.3,21.4,58.9,21.1,58.5,20.4,58,20.5,57.8,20.2,57.7,19.7,57.8,19.1,57.7,18.9,57.2,18.9,56.6,18.6,56.5,18.1,56.3,17.9,55.7,17.9,55.3,17.6,55.3,17.2,54.8,16.9,54.2,17,53.6,16.7,53.1,16.7,52.4,16.4,52.2,15.9,52.2,15.6,51.2,15.2,49.6,14.7,48.7,14,48.2,13.9,47.9,14,47.4,13.6,46.7,13.4,45.9,13.3,45.6,13.3,45.4,13,45.1,13,45,12.7,44.5,12.7,44.2,12.6,43.5,12.6,43.2,13.2,43.3,13.8,43.1,14.1,42.9,14.8,42.6,15.2,42.8,15.3,42.7,15.7,42.8,15.9,42.8,16.3,42.7,16.8,42.3,17.1,42.3,17.5,41.8,17.8,41.2,18.7,40.9,19.5,40.2,20.2,39.8,20.3,39.1,21.3,39,22,39.1,22.6,38.5,23.7,38,24.1,37.5,24.3,37.2,24.9,37.2,25.1,36.9,25.6,36.6,25.8,36.3,26.6,35.6,27.4,35.1,28.1,34.6,28.1,34.8,28.6,34.8,29,35,29.4,34.9,29.5,34.6,29.1,34.4,28.3,34.2,27.8,33.9,27.6,33.6,28,33.1,28.4,32.4,29.9,32.3,29.8,32.7,28.7,33.3,27.7,34.1,26.1,34.5,25.6,34.8,25,35.7,23.9,35.5,23.8,35.5,23.1,36.7,22.2,36.9,22,37.2,21,37,20.8,37.1,19.8,37.5,18.6,37.9,18.4,38.4,18,39,16.8,39.3,15.9,39.8,15.4,41.2,14.5,41.7,13.9,42.3,13.3,42.6,13,43.1,12.7,43.3,12.4,43.3,12,42.7,11.7,43.1,11.5,43.5,11.3,43.7,10.9,44.1,10.4,44.6,10.4,45.6,10.7,46.6,10.8,47.5,11.1,48,11.2,48.4,11.4,48.9,11.4,49.3,11.4,49.7,11.6,50.3,11.7,50.7,12,51.1,12,51.1,11.7,51,11.2,51,10.6,50.8,10.3,50.6,9.2,50.1,8.1,49.5,6.8,48.6,5.3,47.7,4.2,46.6,2.9,45.6,2,44.1,1.1,43.1,0.3,42,-0.9,41.8,-1.4,41.6,-1.7,40.9,-2.1,40.6,-2.5,40.3,-2.6,40.1,-3.3,39.8,-3.7,39.6,-4.3,39.2,-4.7,38.7,-5.9,38.8,-6.5,39.4,-6.8,39.5,-7.1,39.2,-7.7,39.3,-8,39.2,-8.5,39.5,-9.1,40,-10.1,40.3,-10.3,40.5,-10.8,40.4,-11.8,40.6,-12.6,40.6,-14.2,40.8,-14.7,40.5,-15.4,40.1,-16.1,39.5,-16.7,38.5,-17.1,37.4,-17.6,36.3,-18.7,35.9,-18.8,35.2,-19.6,34.8,-19.8,34.7,-20.5,35.2,-21.3,35.4,-21.8,35.4,-22.1,35.6,-22.1,35.5,-23.1,35.4,-23.5,35.6,-23.7,35.5,-24.1,35,-24.5,34.2,-24.8,33,-25.4,32.6,-25.7,32.7,-26.1,32.9,-26.2,32.8,-26.7,32.6,-27.5,32.5,-28.3,32.2,-28.8,31.5,-29.3,31.3,-29.4,30.9,-29.9,30.6,-30.4,30.1,-31.1,28.9,-32.2,28.2,-32.8,27.5,-33.2,26.4,-33.6,25.9,-33.7,25.8,-33.9,25.2,-33.8,24.7,-34,23.6,-33.8,23,-33.9,22.6,-33.9,21.5,-34.3,20.7,-34.4,20.1,-34.8,19.6,-34.8,19.2,-34.5,18.9,-34.4,18.4,-34,18.4,-34.1,18.2,-33.9,18.3,-33.3,17.9,-32.6,18.2,-32.4,18.2,-31.7,17.6,-30.7,17.1,-29.9,17.1,-29.9,16.3,-28.6,15.6,-27.8,15.2,-27.1,15,-26.1,14.7,-25.4,14.4,-23.9,14.4,-22.7,14.3,-22.1,13.9,-21.7,13.4,-20.9,12.8,-19.7,12.6,-19,11.8,-18.1,11.7,-17.3,11.6,-16.7,11.8,-15.8,12.1,-14.9,12.2,-14.4,12.5,-13.5,12.7,-13.1,13.3,-12.5,13.6,-12,13.7,-11.3,13.7,-10.7,13.4,-10.4,13.1,-9.8,12.9,-9.2,12.9,-9,13.2,-8.6,12.9,-7.6,12.7,-6.9,12.2,-6.3,12.3,-6.1,12.2,-5.8,11.9,-5,11.1,-4,10.1,-3,9.4,-2.1,8.8,-1.1,8.8,-0.8,9,-0.5,9.3,0.3,9.5,1,9.3,1.2,9.6,2.3,9.8,3.1,9.4,3.7,8.9,3.9,8.7,4.4,8.5,4.5,8.5,4.8,7.5,4.4,7.1,4.5,6.7,4.2,5.9,4.3,5.4,4.9,5,5.6,4.3,6.3,3.6,6.3,2.7,6.3,1.9,6.1,1.1,5.9,-0.5,5.3,-1.1,5,-2,4.7,-2.9,5,-3.3,5,-4,5.2,-4.6,5.2,-5.8,5,-6.5,4.7,-7.5,4.3,-7.7,4.4,-8,4.4,-9,4.8,-9.9,5.6,-10.8,6.1,-11.4,6.8,-11.7,6.9,-12.4,7.3,-12.9,7.8,-13.1,8.2,-13.2,8.9,-13.7,9.5,-14.1,9.9,-14.3,10,-14.6,10.2,-14.7,10.7,-14.8,10.9,-15.1,11,-15.7,11.5,-16.1,11.5,-16.3,11.8,-16.3,12,-16.6,12.2,-16.7,12.4,-16.8,13.2,-16.7,13.6,-17.1,14.4,-17.6,14.7,-17.2,14.9,-16.7,15.6,-16.5,16.1,-16.6,16.7,-16.3,17.2,-16.1,18.1,-16.3,19.1,-16.4,19.6,-16.3,20.1,-16.5,20.6,-17.1,21,-17,21.4,-17,21.9,-16.6,22.2,-16.3,22.7,-16.3,23,-16,23.7,-15.4,24.4,-15.1,24.5,-14.8,25.1,-14.8,25.6,-14.4,26.3,-13.8,26.6,-13.1,27.6,-12.6,28,-11.7,28.1,-10.9,28.8,-10.4,29.1,-9.6,29.9,-9.8,31.2,-9.4,32,-9.3,32.6,-8.7,33.2,-7.7,33.7,-6.9,34.1,-6.2,35.1,-5.9,35.8,-5.2,35.8,-4.6,35.3,-3.6,35.4,-2.6,35.2,-2.2,35.2,-1.2,35.7,-0.1,35.9,0.5,36.3,1.5,36.6,3.2,36.8,4.8,36.9,5.3,36.7,6.3,37.1,7.3,37.1,7.7,36.9,8.4,36.9,9.5,37.4,10.2,37.2,10.2,36.7,11,37.1,11.1,36.9,10.6,36.4,10.6,35.9,10.9,35.7,10.8,34.8,10.2,34.3,10.3,33.8,10.9,33.8,11.1,33.3,11.5,33.1,12.7,32.8,13.1,32.9,13.9,32.7,15.2,32.3,15.7,31.4,16.6,31.2,18,30.8,19.1,30.3,19.6,30.5,20.1,31,19.8,31.8,20.1,32.2,20.9,32.7,21.5,32.8,22.9,32.6,23.2,32.2,23.6,32.2,23.9,32,24.9,31.9,25.2,31.6,26.5,31.6,27.5,31.3,28.4,31,28.9,30.9,29.7,31.2,30.1,31.5,31,31.6,31.7,31.4,32,30.9,32.2,31.3,33,31,33.8,31,34.3,31.2,34.6,31.5,34.5,31.6,34.8,32.1,35,32.8,35.1,33.1,35.1,33.1,35.5,33.9,36,34.6,36,34.6,35.9,35.4,36.1,35.8,35.8,36.3,36.2,36.7,35.6,36.6,34.7,36.8,34,36.2,32.5,36.1,31.7,36.6,30.6,36.7,30.4,36.3,29.7,36.1,28.7,36.7,27.6,36.7,27,37.7,26.3,38.2,26.8,39,26.2,39.5,27.3,40.4,28.8,40.5,29.2,41.2,31.1,41.1,32.3,41.7,33.5,42,35.2,42,36.9,41.3,38.3,40.9,39.5,41.1,40.4,41,41.6,41.5,41.7,42,41.5,42.6,40.9,43,40.3,43.1,40,43.4,38.7,44.3,37.5,44.7,36.7,45.2,37.4,45.4,38.2,46.2,37.7,46.6,39.1,47,39.1,47.3,38.2,47.1,37.4,47,36.8,46.7,35.8,46.6,35,46.3,35,45.7,35.5,45.4,36.5,45.5,36.3,45.1,35.2,44.9,33.9,44.4,33.3,44.6,33.5,45,32.5,45.3,32.6,45.5,33.6,45.9,33.3,46.1,31.7,46.3,31.7,46.7,30.7,46.6,30.4,46,29.6,45.3,29.6,45,29.1,44.8,28.8,44.9,28.6,43.7,28,43.3,27.7,42.6,28,42,28.1,41.6,29,41.3,28.8,41.1,27.6,41,27.2,40.7,26.4,40.2,26,40.6,26.1,40.8,25.4,40.9,24.9,40.9,23.7,40.7,24.4,40.1,23.9,40,23.3,40,22.8,40.5,22.6,40.3,22.9,39.7,23.4,39.2,23,39,23.5,38.5,24,38.2,24,37.7,23.1,37.9,23.4,37.4,22.8,37.3,23.2,36.4,22.5,36.4,21.7,36.8,21.3,37.6,21.1,38.3,20.7,38.8,20.2,39.3,20.2,39.6,20,39.7,20,39.9,19.4,40.3,19.3,40.7,19.4,41.4,19.5,41.7,19.4,41.9,19.2,42,18.9,42.3,18.4,42.5,17.5,42.8,16.9,43.2,16,43.5,15.2,44.2,15.4,44.3,14.9,44.7,14.9,45.1,14.3,45.2,14,44.8,13.7,45.1,13.7,45.5,13.7,45.5,13.9,45.6,13.1,45.7,12.3,45.4,12.4,44.9,12.3,44.6,12.6,44.1,13.5,43.6,14,42.8,15.1,42,15.9,42,16.2,41.7,15.9,41.5,16.8,41.2,17.5,40.9,18.4,40.4,18.5,40.2,18.3,39.8,17.7,40.3,16.9,40.4,16.5,39.8,17.2,39.4,17.1,38.9,16.6,38.8,16.1,38,15.7,37.9,15.7,38.2,15.9,38.8,16.1,39,15.7,39.5,15.4,40,15,40.2,14.7,40.6,14.1,40.8,13.6,41.2,12.9,41.3,12.1,41.7,11.2,42.4,10.5,42.9,10.2,43.9,9.7,44,8.9,44.4,8.4,44.2,7.8,43.8,7.4,43.7,6.5,43.1,4.6,43.4,3.1,43.1,3,42.5,3,41.9,2.1,41.2,0.8,41,0.7,40.7,0.1,40.1,-0.3,39.3,0.1,38.7,-0.5,38.3,-0.7,37.6,-1.4,37.4,-2.1,36.7,-3.4,36.7,-4.4,36.7,-5,36.3,-5.4,35.9,-5.9,36,-6.2,36.4,-6.5,36.9,-7.5,37.1,-7.9,36.8,-8.4,37,-8.9,36.9,-8.7,37.7,-8.8,38.3,-9.3,38.4,-9.5,38.7,-9.4,39.4,-9,39.8,-9,40.2,-8.8,40.8,-8.8,41.2,-9,41.5,-9,41.9,-9,42.6,-9.4,43,-8,43.7,-6.8,43.6,-5.4,43.6,-4.3,43.4,-3.5,43.5,-1.9,43.4,-1.4,44,-1.2,46,-2.2,47.1,-3,47.6,-4.5,48,-4.6,48.7,-3.3,48.9,-1.6,48.6,-1.9,49.8,-1,49.3,1.3,50.1,1.6,50.9,2.5,51.1,3.3,51.3,3.8,51.6,4.7,53.1,6.1,53.5,6.9,53.5,7.1,53.7,7.9,53.7,8.1,53.5,8.8,54,8.6,54.4,8.5,55,8.1,55.5,8.1,56.5,8.3,56.8,8.5,57.1,9.4,57.2,9.8,57.4,10.6,57.7,10.5,57.2,10.3,56.9,10.4,56.6,10.9,56.5,10.7,56.1,10.4,56.2,9.6,55.5,9.9,55,9.9,54.6,10.9,54.4,10.9,54,12,54.2,12.5,54.5,13.6,54.1,14.1,53.8,14.8,54.1,16.4,54.5,17.6,54.9,18.6,54.7,18.7,54.4,19.7,54.4,19.9,54.9,21.3,55.2,21.1,56,21.1,56.8,21.6,57.4,22.5,57.8,23.3,57,24.1,57,24.3,57.8,24.4,58.4,24.1,58.3,23.4,58.6,23.3,59.2,24.6,59.5,25.9,59.6,26.9,59.4,28,59.5,29.1,60,28.1,60.5,26.3,60.4,24.5,60.1,22.9,59.8,22.3,60.4,21.3,60.7,21.5,61.7,21.1,62.6,21.5,63.2,22.4,63.8,24.7,64.9,25.4,65.1,25.3,65.5,23.9,66,22.2,65.7,21.2,65,21.4,64.4,19.8,63.6,17.8,62.7,17.1,61.3,17.8,60.6,18.8,60.1,17.9,59,16.8,58.7,16.4,57,15.9,56.1,14.7,56.2,14.1,55.4,12.9,55.4,12.6,56.3,11.8,57.4,11,58.9,10.4,59.5,8.4,58.3,7.1,58.1,5.7,58.6,5.3,59.7,5,62,5.9,62.6,8.6,63.5,10.5,64.5,12.4,65.9,14.8,67.8,16.4,68.6,19.2,69.8,21.4,70.3,23,70.2,24.5,71,26.4,71,28.2,71.2,31.3,70.5,30,70.2,31.1,69.6,32.1,69.9,33.8,69.3,36.5,69.1,40.3,67.9,41.1,67.5,41.1,66.8,40,66.3,38.4,66,33.9,66.8,33.2,66.6,34.8,65.9,34.9,64.4,36.2,64.1,37,63.9,37.1,64.3,36.5,64.8,37.2,65.1,39.6,64.5,40.4,64.8,39.8,65.5,42.1,66.5,43,66.4,44,66.1,44.5,66.8,43.7,67.4,44.2,68,43.5,68.6,46.3,68.2,46.8,67.7,45.6,67.6,45.6,67,46.3,66.7,47.9,66.9,48.1,67.5,50.2,68,53.7,68.9,54.5,68.8,53.5,68.2,54.7,68.1,55.4,68.4,57.3,68.5,58.8,68.9,59.9,68.3,61.1,68.9,60,69.5,60.6,69.9,63.5,69.5,64.9,69.2,68.5,68.1,69.2,68.6,68.2,69.1,68.1,69.4,66.9,69.5,67.3,69.9,66.7,70.7,66.7,71,68.5,71.9,69.2,72.8,69.9,73,72.6,72.8,72.8,72.2,71.8,71.4,72.5,71.1,72.8,70.4,72.6,69,73.7,68.4,73.2,67.7,71.3,66.3,72.4,66.2,72.8,66.5,73.9,66.8,74.2,67.3,75.1,67.8,74.5,68.3,74.9,69,73.8,69.1,73.6,69.6,74.4,70.6,73.1,71.4,74.9,72.1,74.7,72.8,75.2,72.9,75.7,72.3,75.3,71.3,76.4,71.2,75.9,71.9,77.6,72.3,79.7,72.3,81.5,71.7,80.6,72.6,80.5,73.6,82.3,73.9,84.7,73.8,86.8,73.9,86,74.5,87.2,75.1,88.3,75.1,90.3,75.6,92.9,75.8,93.2,76,95.9,76.1,96.7,75.9,98.9,76.4,100.8,76.4,101,76.9,102,77.3,104.4,77.7,106.1,77.4,104.7,77.1,107,77,107.2,76.5,108.2,76.7,111.1,76.7,113.3,76.2,114.1,75.8,113.9,75.3,112.8,75,110.2,74.5,109.4,74.2,110.6,74,112.1,73.8,113,74,113.5,73.3,114,73.6,115.6,73.8,118.8,73.6,119,73.1,123.2,73,123.3,73.7,125.4,73.6,127,73.6,128.6,73,129.1,72.4,128.5,72,129.7,71.2,131.3,70.8,132.3,71.8,133.9,71.4,135.6,71.7,137.5,71.3,138.2,71.6,139.9,71.5,139.1,72.4,140.5,72.8,149.5,72.2,150.4,71.6,153,70.8,157,71,159,70.9,159.8,70.5,159.7,69.7,160.9,69.4,162.3,69.6,164.1,69.7,165.9,69.5,167.8,69.6,169.6,68.7,170.8,69,170,69.7,170.5,70.1,173.6,69.8,175.7,69.9,178.6,69.4,-180,69],[49.1,41.3,49.6,40.6,50.1,40.5,50.4,40.3,49.6,40.2,49.4,39.4,49.2,39,48.9,38.8,48.9,38.3,49.2,37.6,50.1,37.4,50.8,36.9,52.3,36.7,53.8,37,53.9,37.2,53.7,37.9,53.9,39,53.1,39.3,53.4,40,52.7,40,52.9,40.9,53.9,40.6,54.7,41,54,41.6,53.7,42.1,52.9,41.9,52.8,41.1,52.5,41.8,52.4,42,52.7,42.4,52.5,42.8,51.3,43.1,50.9,44,50.3,44.3,50.3,44.6,51.3,44.5,51.3,45.2,52.2,45.4,53,45.3,53.2,46.2,53,46.9,52,46.8,51.2,47,50,46.6,49.1,46.4,48.6,45.8,47.7,45.6,46.7,44.6,47.6,43.7,47.5,43,48.6,41.8,49.1,41.3],[-95.6,69.1,-96.3,68.8,-97.6,69.1,-98.4,69,-99.8,69.4,-98.9,69.7,-98.2,70.1,-97.2,69.9,-96.6,69.7,-96.3,69.5,-95.6,69.1],[-180,71.5,180,70.8,178.9,70.8,178.7,71.1,-180,71.5],[-180,71.5,-179.9,71.6,-179,71.6,-177.6,71.3,-177.7,71.1,-178.7,70.9,-180,70.8,-180,71.5],[-90.5,69.5,-90.5,68.5,-89.2,69.3,-88,68.6,-88.3,67.9,-87.3,67.2,-86.3,67.9,-85.6,68.8,-85.5,69.9,-84.1,69.8,-82.6,69.7,-81.3,69.2,-81.2,68.7,-82,68.1,-81.3,67.6,-81.4,67.1,-83.3,66.4,-84.7,66.3,-85.8,66.6,-86.1,66.1,-87,65.2,-87.3,64.8,-88.5,64.1,-89.9,64,-90.7,63.6,-90.8,63,-91.9,62.8,-93.2,62,-94.2,60.9,-94.6,60.1,-94.7,58.9,-93.2,58.8,-92.8,57.8,-92.3,57.1,-90.9,57.3,-89,56.9,-88,56.5,-87.3,56,-86.1,55.7,-85,55.3,-83.4,55.2,-82.3,55.1,-82.4,54.3,-82.1,53.3,-81.4,52.2,-79.9,51.2,-79.1,51.5,-78.6,52.6,-79.1,54.1,-79.8,54.7,-78.2,55.1,-77.1,55.8,-76.5,56.5,-76.6,57.2,-77.3,58.1,-78.5,58.8,-77.3,59.9,-77.8,60.8,-78.1,62.3,-77.4,62.6,-75.7,62.3,-74.7,62.2,-73.8,62.4,-72.9,62.1,-71.7,61.5,-71.4,61.1,-69.6,61.1,-69.6,60.2,-69.3,59,-68.4,58.8,-67.7,58.2,-66.2,58.8,-65.2,59.9,-64.6,60.3,-63.8,59.4,-62.5,58.2,-61.4,57,-61.8,56.3,-60.5,55.8,-59.6,55.2,-58,54.9,-57.3,54.6,-56.9,53.8,-56.2,53.6,-55.8,53.3,-55.7,52.1,-56.4,51.8,-57.1,51.4,-58.8,51.1,-60,50.2,-61.7,50.1,-63.9,50.3,-65.4,50.3,-66.4,50.2,-67.2,49.5,-68.5,49.1,-70,47.7,-71.1,46.8,-70.3,47,-68.7,48.3,-66.6,49.1,-65.1,49.2,-64.2,48.7,-65.1,48.1,-64.8,47,-64.5,46.2,-63.2,45.7,-61.5,45.9,-60.5,47,-60.5,46.3,-59.8,45.9,-61,45.3,-63.3,44.7,-64.2,44.3,-65.4,43.5,-66.1,43.6,-66.2,44.5,-64.4,45.3,-66,45.3,-67.1,45.1,-67,44.8,-68,44.3,-69.1,44,-70.1,43.7,-70.7,43,-70.8,42.9,-70.8,42.3,-70.5,41.8,-70.1,41.8,-70.2,42.1,-69.9,41.9,-70,41.6,-70.6,41.5,-71.1,41.5,-71.9,41.3,-72.3,41.3,-72.9,41.2,-73.7,40.9,-72.2,41.1,-71.9,40.9,-73.3,40.6,-74,40.6,-74,40.8,-74.3,40.5,-74,40.4,-74.2,39.7,-74.9,38.9,-75,39.2,-75.2,39.2,-75.5,39.5,-75.3,39,-75.1,38.8,-75.1,38.4,-75.4,38,-75.9,37.2,-76,37.3,-75.7,37.9,-76.2,38.3,-76.4,39.1,-76.5,38.7,-76.3,38.1,-77,38.2,-76.3,37.9,-76.3,37,-76,36.9,-75.9,36.6,-75.7,35.6,-76.4,34.8,-77.4,34.5,-78.1,33.9,-78.6,33.9,-79.1,33.5,-79.2,33.2,-80.3,32.5,-80.9,32,-81.3,31.4,-81.5,30.7,-81.3,30,-81,29.2,-80.5,28.5,-80.5,28,-80.1,26.9,-80.1,26.2,-80.1,25.8,-80.4,25.2,-80.7,25.1,-81.2,25.2,-81.3,25.6,-81.7,25.9,-82.2,26.7,-82.7,27.5,-82.9,27.9,-82.7,28.6,-82.9,29.1,-83.7,29.9,-84.1,30.1,-85.1,29.6,-85.3,29.7,-85.8,30.2,-86.4,30.4,-87.5,30.3,-88.4,30.4,-89.2,30.3,-89.6,30.2,-89.4,29.9,-89.4,29.5,-89.2,29.3,-89.4,29.2,-89.8,29.3,-90.2,29.1,-90.9,29.1,-91.6,29.7,-92.5,29.6,-93.2,29.8,-93.8,29.7,-94.7,29.5,-95.6,28.7,-96.6,28.3,-97.1,27.8,-97.4,27.4,-97.4,26.7,-97.3,26.2,-97.1,25.9,-97.1,25.9,-97.1,25.9,-97.5,25,-97.7,24.3,-97.8,22.9,-97.9,22.4,-97.7,21.9,-97.4,21.4,-97.2,20.6,-96.5,19.9,-96.3,19.3,-95.9,18.8,-94.8,18.6,-94.4,18.1,-93.5,18.4,-92.8,18.5,-92,18.7,-91.4,18.9,-90.8,19.3,-90.5,19.9,-90.5,20.7,-90.3,21,-89.6,21.3,-88.5,21.5,-87.7,21.5,-87.1,21.5,-86.8,21.3,-86.8,20.8,-87.4,20.3,-87.6,19.6,-87.4,19.5,-87.6,19,-87.8,18.3,-88.1,18.5,-88.3,18.5,-88.3,18.4,-88.1,18.3,-88.1,18.1,-88.3,17.6,-88.2,17.5,-88.3,17.1,-88.2,17,-88.4,16.5,-88.6,16.3,-88.7,16.2,-88.9,15.9,-88.6,15.7,-88.5,15.9,-88.2,15.7,-88.1,15.7,-87.9,15.9,-87.6,15.9,-87.5,15.8,-87.4,15.8,-86.9,15.8,-86.4,15.8,-86.1,15.9,-86,16,-85.7,16,-85.4,15.9,-85.2,15.9,-85,16,-84.5,15.9,-84.4,15.8,-84.1,15.6,-83.8,15.4,-83.4,15.3,-83.1,15,-83.2,14.9,-83.3,14.7,-83.2,14.3,-83.4,14,-83.5,13.6,-83.6,13.1,-83.5,12.9,-83.5,12.4,-83.6,12.3,-83.7,11.9,-83.7,11.6,-83.9,11.4,-83.8,11.1,-83.7,10.9,-83.4,10.4,-83,10,-82.5,9.6,-82.2,9.2,-82.2,9,-81.8,9,-81.7,9,-81.4,8.8,-80.9,8.9,-80.5,9.1,-79.9,9.3,-79.6,9.6,-79,9.6,-79.1,9.5,-78.5,9.4,-78.1,9.2,-77.7,8.9,-77.4,8.7,-76.8,8.6,-76.1,9.3,-75.7,9.4,-75.7,9.8,-75.5,10.6,-74.9,11.1,-74.3,11.1,-74.2,11.3,-73.4,11.2,-72.6,11.7,-72.2,12,-71.8,12.4,-71.4,12.4,-71.1,12.1,-71.3,11.8,-71.4,11.5,-71.9,11.4,-71.6,11,-71.6,10.4,-72.1,9.9,-71.7,9.1,-71.3,9.1,-71,9.9,-71.4,10.2,-71.4,11,-70.2,11.4,-70.3,11.8,-69.9,12.2,-69.6,11.5,-68.9,11.4,-68.2,10.9,-68.2,10.6,-67.3,10.5,-66.2,10.6,-65.7,10.2,-64.9,10.1,-64.3,10.4,-64.3,10.6,-63.1,10.7,-61.9,10.7,-62.7,10.4,-62.4,9.9,-61.6,9.9,-60.8,9.4,-60.7,8.6,-60.2,8.6,-59.8,8.4,-59.1,8,-58.5,7.3,-58.5,6.8,-58.1,6.8,-57.5,6.3,-57.1,6,-55.9,5.8,-55.8,6,-55,6,-54,5.8,-53.6,5.6,-52.9,5.4,-51.8,4.6,-51.7,4.2,-51.3,4.2,-51.1,3.6,-50.5,1.9,-50,1.7,-49.9,1,-50.7,0.2,-50.4,-0.1,-48.6,-0.2,-48.6,-1.2,-47.8,-0.6,-46.6,-0.9,-44.9,-1.6,-44.4,-2.1,-44.6,-2.7,-43.4,-2.4,-41.5,-2.9,-40,-2.9,-38.5,-3.7,-37.2,-4.8,-36.5,-5.1,-35.6,-5.1,-35.2,-5.5,-34.9,-6.7,-34.7,-7.3,-35.1,-9,-35.6,-9.6,-37,-11,-37.7,-12.2,-38.4,-13,-38.7,-13.1,-39,-13.8,-38.9,-15.7,-39.2,-17.2,-39.3,-17.9,-39.6,-18.3,-39.8,-19.6,-40.8,-20.9,-40.9,-21.9,-41.8,-22.4,-42,-23,-43.1,-23,-44.6,-23.4,-45.4,-23.8,-46.5,-24.1,-47.6,-24.9,-48.5,-25.9,-48.6,-26.6,-48.5,-27.2,-48.7,-28.2,-48.9,-28.7,-49.6,-29.2,-50.7,-31,-51.6,-31.8,-52.3,-32.2,-52.7,-33.2,-53.4,-33.8,-53.8,-34.4,-54.9,-35,-55.7,-34.8,-56.2,-34.9,-57.1,-34.4,-57.8,-34.5,-58.4,-33.9,-58.5,-34.4,-57.2,-35.3,-57.4,-36,-56.7,-36.4,-56.8,-36.9,-57.7,-38.2,-59.2,-38.7,-61.2,-38.9,-62.3,-38.8,-62.1,-39.4,-62.3,-40.2,-62.1,-40.7,-62.7,-41,-63.8,-41.2,-64.7,-40.8,-65.1,-41.1,-65,-42.1,-64.3,-42.4,-63.8,-42,-63.5,-42.6,-64.4,-42.9,-65.2,-43.5,-65.3,-44.5,-65.6,-45,-66.5,-45,-67.3,-45.6,-67.6,-46.3,-66.6,-47,-65.6,-47.2,-66,-48.1,-67.2,-48.7,-67.8,-49.9,-68.7,-50.3,-69.1,-50.7,-68.8,-51.8,-68.2,-52.4,-68.6,-52.3,-69.5,-52.3,-69.9,-52.5,-70.8,-52.9,-71,-53.8,-71.4,-53.9,-72.6,-53.5,-73.7,-52.8,-74.9,-52.3,-75.3,-51.6,-75,-51,-75.5,-50.4,-75.6,-48.7,-75.2,-47.7,-74.1,-46.9,-75.6,-46.6,-74.7,-45.8,-74.4,-44.1,-73.2,-44.5,-72.7,-42.4,-73.4,-42.1,-73.7,-43.4,-74.3,-43.2,-74,-41.8,-73.7,-39.9,-73.2,-39.3,-73.5,-38.3,-73.6,-37.2,-73.2,-37.1,-72.6,-35.5,-71.9,-33.9,-71.4,-32.4,-71.7,-30.9,-71.4,-30.1,-71.5,-28.9,-70.9,-27.6,-70.7,-25.7,-70.4,-23.6,-70.1,-21.4,-70.2,-19.8,-70.4,-18.3,-71.4,-17.8,-71.5,-17.4,-73.4,-16.4,-75.2,-15.3,-76,-14.6,-76.4,-13.8,-76.3,-13.5,-77.1,-12.2,-78.1,-10.4,-79,-8.4,-79.4,-7.9,-79.8,-7.2,-80.5,-6.5,-81.3,-6.1,-80.9,-5.7,-81.4,-4.7,-81.1,-4,-80.3,-3.4,-79.8,-2.7,-80,-2.2,-80.4,-2.7,-81,-2.2,-80.8,-2,-80.9,-1.1,-80.6,-0.9,-80.4,-0.3,-80,0.4,-80.1,0.8,-79.5,1,-78.9,1.4,-79,1.7,-78.6,1.8,-78.7,2.3,-78.4,2.6,-77.9,2.7,-77.5,3.3,-77.1,3.8,-77.5,4.1,-77.3,4.7,-77.5,5.6,-77.3,5.8,-77.5,6.7,-77.9,7.2,-78.2,7.5,-78.4,8.1,-78.2,8.3,-78.4,8.4,-78.6,8.7,-79.1,9,-79.6,8.9,-79.8,8.6,-80.2,8.3,-80.4,8.3,-80.5,8.1,-80,7.5,-80.3,7.4,-80.4,7.3,-80.9,7.2,-81.1,7.8,-81.2,7.6,-81.5,7.7,-81.7,8.1,-82.1,8.2,-82.4,8.3,-82.8,8.3,-82.8,8.1,-83,8.2,-83.5,8.4,-83.7,8.7,-83.6,8.8,-83.6,9.1,-83.9,9.3,-84.3,9.5,-84.6,9.6,-84.7,9.9,-85,10.1,-84.9,9.8,-85.1,9.6,-85.3,9.8,-85.7,9.9,-85.8,10.1,-85.8,10.4,-85.7,10.8,-85.9,10.9,-85.7,11.1,-86.1,11.4,-86.5,11.8,-86.7,12.1,-87.2,12.5,-87.7,12.9,-87.6,13.1,-87.4,12.9,-87.3,13,-87.5,13.3,-87.8,13.4,-87.9,13.1,-88.5,13.2,-88.8,13.3,-89.3,13.5,-89.8,13.5,-90.1,13.7,-90.6,13.9,-91.2,13.9,-91.7,14.1,-92.2,14.5,-93.4,15.6,-93.9,15.9,-94.7,16.2,-95.3,16.1,-96.1,15.8,-96.6,15.7,-97.3,15.9,-98,16.1,-98.9,16.6,-99.7,16.7,-100.8,17.2,-101.7,17.6,-101.9,17.9,-102.5,18,-103.5,18.3,-103.9,18.7,-105,19.3,-105.5,19.9,-105.7,20.4,-105.4,20.5,-105.5,20.8,-105.3,21.1,-105.3,21.4,-105.6,21.9,-105.7,22.3,-106,22.8,-106.9,23.8,-107.9,24.5,-108.4,25.2,-109.3,25.6,-109.4,25.8,-109.3,26.4,-109.8,26.7,-110.4,27.2,-110.6,27.9,-111.2,27.9,-111.8,28.5,-112.2,29,-112.3,29.3,-112.8,30,-113.2,30.8,-113.1,31.2,-113.9,31.6,-114.2,31.5,-114.8,31.8,-114.9,31.4,-114.8,30.9,-114.7,30.2,-114.3,29.8,-113.6,29.1,-113.4,28.8,-113.3,28.8,-113.1,28.4,-113,28.4,-112.8,27.8,-112.5,27.5,-112.2,27.2,-111.6,26.7,-111.3,25.7,-111,25.3,-110.7,24.8,-110.7,24.3,-110.2,24.3,-109.8,23.8,-109.4,23.4,-109.4,23.2,-109.9,22.8,-110,22.8,-110.3,23.4,-111,24,-111.7,24.5,-112.2,24.7,-112.2,25.5,-112.3,26,-112.8,26.3,-113.5,26.8,-113.6,26.6,-113.8,26.9,-114.5,27.1,-115.1,27.7,-115,27.8,-114.6,27.7,-114.2,28.1,-114.2,28.6,-114.9,29.3,-115.5,29.6,-115.9,30.2,-116.3,30.8,-116.7,31.6,-117.1,32.5,-117.3,33,-117.9,33.6,-118.4,33.7,-118.5,34,-119.1,34.1,-119.4,34.3,-120.4,34.4,-120.6,34.6,-120.7,35.2,-121.7,36.2,-122.5,37.6,-122.5,37.8,-123,38.1,-123.7,39,-123.9,39.8,-124.4,40.3,-124.2,41.1,-124.2,42,-124.5,42.8,-124.1,43.7,-123.9,45.5,-124.1,46.9,-124.4,47.7,-124.7,48.2,-124.6,48.4,-123.1,48,-122.6,47.1,-122.3,47.4,-122.5,48.2,-122.8,49,-123,49,-124.9,50,-125.6,50.4,-127.4,50.8,-128,51.7,-127.8,52.3,-129.1,52.8,-129.3,53.6,-130.5,54.3,-130.5,54.8,-131.1,55.2,-132,55.5,-132.2,56.4,-133.5,57.2,-134.1,58.1,-135,58.2,-136.6,58.2,-137.8,58.5,-139.9,59.5,-140.8,59.7,-142.6,60.1,-144,60,-145.9,60.5,-147.1,60.9,-148.2,60.7,-148,60,-148.6,59.9,-149.7,59.7,-150.6,59.4,-151.7,59.2,-151.9,59.7,-151.4,60.7,-150.3,61,-150.6,61.3,-151.9,60.7,-152.6,60.1,-154,59.4,-153.3,58.9,-154.2,58.1,-155.3,57.7,-156.3,57.4,-156.6,57,-158.1,56.5,-158.4,56,-159.6,55.6,-160.3,55.6,-161.2,55.4,-162.2,55,-163.1,54.7,-164.8,54.4,-164.9,54.6,-163.8,55,-162.9,55.3,-161.8,55.9,-160.6,56,-160.1,56.4,-158.7,57,-158.5,57.2,-157.7,57.6,-157.6,58.3,-157,58.9,-158.2,58.6,-158.5,58.8,-159.1,58.4,-159.7,58.9,-160,58.6,-160.4,59.1,-161.4,58.7,-162,58.7,-162.1,59.3,-161.9,59.6,-162.5,60,-163.8,59.8,-164.7,60.3,-165.3,60.5,-165.4,61.1,-166.1,61.5,-165.7,62.1,-164.9,62.6,-164.6,63.1,-163.8,63.2,-163.1,63.1,-162.3,63.5,-161.5,63.5,-160.8,63.8,-161,64.2,-161.5,64.4,-160.8,64.8,-161.4,64.8,-162.5,64.6,-162.8,64.3,-163.5,64.6,-165,64.4,-166.4,64.7,-166.8,65.1,-168.1,65.7,-166.7,66.1,-164.5,66.6,-163.7,66.6,-163.8,66.1,-161.7,66.1,-162.5,66.7,-163.7,67.1,-164.4,67.6,-165.4,68,-166.8,68.4,-166.2,68.9,-164.4,68.9,-163.2,69.4,-162.9,69.9,-161.9,70.3,-160.9,70.4,-159,70.9,-158.1,70.8,-156.6,71.4,-155.1,71.1,-154.3,70.7,-153.9,70.9,-152.2,70.8,-152.3,70.6,-150.7,70.4,-149.7,70.5,-147.6,70.2,-145.7,70.1,-144.9,70,-143.6,70.2,-142.1,69.9,-141,69.7,-139.1,69.5,-137.5,69,-136.5,68.9,-135.6,69.3,-134.4,69.6,-132.9,69.5,-131.4,69.9,-129.8,70.2,-129.1,69.8,-128.4,70,-128.1,70.5,-127.4,70.4,-125.8,69.5,-124.4,70.2,-124.3,69.4,-123.1,69.6,-122.7,69.9,-121.5,69.8,-119.9,69.4,-117.6,69,-116.2,68.8,-115.2,68.9,-113.9,68.4,-115.3,67.9,-113.5,67.7,-110.8,67.8,-109.9,68,-108.9,67.4,-107.8,67.9,-108.8,68.3,-108.2,68.7,-107,68.7,-106.1,68.8,-105.3,68.6,-104.3,68,-103.2,68.1,-101.5,67.6,-99.9,67.8,-98.4,67.8,-98.6,68.4,-97.7,68.6,-96.1,68.2,-96.1,67.3,-95.5,68.1,-94.7,68.1,-94.2,69.1,-95.3,69.7,-96.5,70.1,-96.4,71.2,-95.2,71.9,-93.9,71.8,-92.9,71.3,-91.5,70.2,-92.4,69.7,-90.5,69.5],[-114.2,73.1,-114.7,72.7,-112.4,73,-111.1,72.5,-109.9,73,-109,72.6,-108.2,71.7,-107.7,72.1,-108.4,73.1,-107.5,73.2,-106.5,73.1,-105.4,72.7,-104.8,71.7,-104.5,71,-102.8,70.5,-101,70,-101.1,69.6,-102.7,69.5,-102.1,69.1,-102.4,68.8,-104.2,68.9,-106,69.2,-107.1,69.1,-109,68.8,-112,68.6,-113.3,68.5,-113.9,69,-115.2,69.3,-116.1,69.2,-117.3,70,-116.7,70.1,-115.1,70.2,-113.7,70.2,-112.4,70.4,-114.3,70.6,-116.5,70.5,-117.9,70.5,-118.4,70.9,-116.1,71.3,-117.7,71.3,-119.4,71.6,-118.6,72.3,-117.9,72.7,-115.2,73.3,-114.2,73.1],[-104.5,73.4,-105.4,72.8,-106.9,73.5,-106.6,73.6,-105.3,73.6,-104.5,73.4],[-76.3,73.1,-76.3,72.8,-77.3,72.9,-78.4,72.9,-79.5,72.7,-79.8,72.8,-80.9,73.3,-80.8,73.7,-80.4,73.8,-78.1,73.7,-76.3,73.1],[-86.6,73.2,-85.8,72.5,-84.9,73.3,-82.3,73.8,-80.6,72.7,-80.8,72.1,-78.8,72.4,-77.8,72.8,-75.6,72.2,-74.2,71.8,-74.1,71.3,-72.2,71.6,-71.2,70.9,-68.8,70.5,-67.9,70.1,-67,69.2,-68.8,68.7,-66.5,68.1,-64.9,67.8,-63.4,66.9,-61.9,66.9,-62.2,66.2,-63.9,65,-65.1,65.4,-66.7,66.4,-68,66.3,-68.1,65.7,-67.1,65.1,-65.7,64.6,-65.3,64.4,-64.7,63.4,-65,62.7,-66.3,62.9,-68.8,63.7,-67.4,62.9,-66.3,62.3,-66.2,61.9,-68.9,62.3,-71,62.9,-72.2,63.4,-71.9,63.7,-73.4,64.2,-74.8,64.7,-74.8,64.4,-77.7,64.2,-78.6,64.6,-77.9,65.3,-76,65.3,-74,65.5,-74.3,65.8,-73.9,66.3,-72.7,67.3,-72.9,67.7,-73.3,68.1,-74.8,68.6,-76.9,68.9,-76.2,69.1,-77.3,69.8,-78.2,69.8,-79,70.2,-79.5,69.9,-81.3,69.7,-84.9,70,-87.1,70.3,-88.7,70.4,-89.5,70.8,-88.5,71.2,-89.9,71.2,-90.2,72.2,-89.4,73.1,-88.4,73.5,-85.8,73.8,-86.6,73.2],[-100.4,73.8,-99.2,73.6,-97.4,73.8,-97.1,73.5,-98.1,73,-96.5,72.6,-96.7,71.7,-98.4,71.3,-99.3,71.4,-100,71.7,-102.5,72.5,-102.5,72.8,-100.4,72.7,-101.5,73.4,-100.4,73.8],[143.6,73.2,142.1,73.2,140,73.3,139.9,73.4,140.8,73.8,142.1,73.9,143.5,73.5,143.6,73.2],[-93.2,72.8,-94.3,72,-95.4,72.1,-96,72.9,-96,73.4,-95.5,73.9,-94.5,74.1,-92.4,74.1,-90.5,73.9,-92,73,-93.2,72.8],[-120.5,71.4,-123.1,70.9,-123.6,71.3,-125.9,71.9,-125.6,72.2,-124.8,73,-123.9,73.7,-124.9,74.3,-121.5,74.4,-120.1,74.2,-117.6,74.2,-116.6,73.9,-115.5,73.5,-116.8,73.2,-119.2,72.5,-120.5,71.8,-120.5,71.4],[150.7,75.1,149.6,74.7,148,74.8,146.1,75.2,146.4,75.5,148.2,75.3,150.7,75.1],[-93.6,75,-94.2,74.6,-95.6,74.7,-96.8,74.9,-96.3,75.4,-94.9,75.6,-94,75.3,-93.6,75],[145.1,75.6,144.3,74.8,140.6,74.8,139,74.6,137,75.3,137.5,75.9,138.8,76.1,141.5,76.1,145.1,75.6],[-98.5,76.7,-97.7,76.3,-97.7,75.7,-98.2,75,-99.8,74.9,-100.9,75.1,-100.9,75.6,-102.5,75.6,-102.6,76.3,-101.5,76.3,-100,76.6,-98.6,76.6,-98.5,76.7],[-108.2,76.2,-107.8,75.8,-106.9,76,-105.9,76,-105.7,75.5,-106.3,75,-109.7,74.9,-112.2,74.4,-113.7,74.4,-113.9,74.7,-111.8,75.2,-116.3,75,-117.7,75.2,-116.3,76.2,-115.4,76.5,-112.6,76.1,-110.8,75.5,-109.1,75.5,-110.5,76.4,-109.6,76.8,-108.6,76.7,-108.2,76.2],[57.5,70.7,56.9,70.6,53.7,70.8,53.4,71.2,51.6,71.5,51.5,72,52.5,72.2,52.4,72.8,54.4,73.6,53.5,73.8,55.9,74.6,55.6,75.1,57.9,75.6,61.2,76.3,64.5,76.4,66.2,76.8,68.2,76.9,68.9,76.5,68.2,76.2,64.6,75.7,61.6,75.3,58.5,74.3,57,73.3,55.4,72.4,55.6,71.5,57.5,70.7],[-94.7,77.1,-93.6,76.8,-91.6,76.8,-90.7,76.5,-91,76.1,-89.8,75.8,-89.2,75.6,-87.8,75.6,-86.4,75.5,-84.8,75.7,-82.8,75.8,-81.1,75.7,-80.1,75.3,-79.8,74.9,-80.5,74.7,-81.9,74.4,-83.2,74.6,-86.1,74.4,-88.1,74.4,-89.8,74.5,-92.4,74.8,-92.8,75.4,-92.9,75.9,-93.9,76.3,-96,76.4,-97.1,76.8,-96.7,77.2,-94.7,77.1],[-116.2,77.6,-116.3,76.9,-117.1,76.5,-118,76.5,-119.9,76.1,-121.5,75.9,-122.9,76.1,-121.2,76.9,-119.1,77.5,-117.6,77.5,-116.2,77.6],[-93.8,77.5,-94.3,77.5,-96.2,77.6,-96.4,77.8,-94.4,77.8,-93.7,77.6,-93.8,77.5],[-110.2,77.7,-112.1,77.4,-113.5,77.7,-112.7,78.1,-111.3,78.2,-109.9,78,-110.2,77.7],[24.7,77.9,22.5,77.4,20.7,77.7,21.4,77.9,20.8,78.3,22.9,78.5,23.3,78.1,24.7,77.9],[-109.7,78.6,-110.9,78.4,-112.5,78.4,-112.5,78.6,-111.5,78.9,-111,78.8,-109.7,78.6],[-95.8,78.1,-97.3,77.8,-98.1,78.1,-98.6,78.5,-98.6,78.9,-97.3,78.8,-96.8,78.8,-95.6,78.4,-95.8,78.1],[-100.1,78.3,-99.7,77.9,-101.3,78,-102.9,78.3,-105.2,78.4,-104.2,78.7,-105.4,78.9,-105.5,79.3,-103.5,79.2,-100.8,78.8,-100.1,78.3],[105.1,78.3,99.4,77.9,101.3,79.2,102.1,79.3,102.8,79.3,105.4,78.7,105.1,78.3],[18.3,79.7,21.5,79,19,78.6,18.5,77.8,17.6,77.6,17.1,76.8,15.9,76.8,13.8,77.4,14.7,77.7,13.2,78,11.2,78.9,10.4,79.7,13.2,80,13.7,79.7,15.1,79.7,15.5,80,17,80.1,18.3,79.7],[25.4,80.4,27.4,80.1,25.9,79.5,23,79.4,20.1,79.6,19.9,79.8,18.5,79.9,17.4,80.3,20.5,80.6,21.9,80.4,22.9,80.7,25.4,80.4],[51.1,80.5,49.8,80.4,48.9,80.3,48.8,80.2,47.6,80,46.5,80.2,47.1,80.6,44.8,80.6,46.8,80.8,48.3,80.8,48.5,80.5,49.1,80.8,50,80.9,51.5,80.7,51.1,80.5],[99.9,78.9,97.8,78.8,95,79,93.3,79.4,92.5,80.1,91.2,80.3,93.8,81,95.9,81.3,97.9,80.7,100.2,79.8,99.9,78.9],[-87,79.7,-85.8,79.3,-87.2,79,-89,78.3,-90.8,78.2,-92.9,78.3,-94,78.8,-93.9,79.1,-93.1,79.4,-95,79.4,-96.1,79.7,-96.7,80.2,-96,80.6,-95.3,80.9,-94.3,81,-94.7,81.2,-92.4,81.3,-91.1,80.7,-89.4,80.5,-87.8,80.3,-87,79.7],[-68.5,83.1,-65.8,83,-63.7,82.9,-61.9,82.6,-61.9,82.4,-64.3,81.9,-66.8,81.7,-67.7,81.5,-65.5,81.5,-67.8,80.9,-69.5,80.6,-71.2,79.8,-73.2,79.6,-73.9,79.4,-76.9,79.3,-75.5,79.2,-76.2,79,-75.4,78.5,-76.3,78.2,-77.9,77.9,-78.4,77.5,-79.8,77.2,-79.6,77,-77.9,77,-77.9,76.8,-80.6,76.2,-83.2,76.5,-86.1,76.3,-87.6,76.4,-89.5,76.5,-89.6,77,-87.8,77.2,-88.3,77.9,-87.6,78,-85,77.5,-86.3,78.2,-88,78.4,-87.2,78.8,-85.4,79,-85.1,79.3,-86.5,79.7,-86.9,80.3,-84.2,80.2,-83.4,80.1,-81.8,80.5,-84.1,80.6,-87.6,80.5,-89.4,80.9,-90.2,81.3,-91.4,81.6,-91.6,81.9,-90.1,82.1,-88.9,82.1,-87,82.3,-85.5,82.7,-84.3,82.6,-83.2,82.3,-82.4,82.9,-81.1,83,-79.3,83.1,-76.3,83.2,-75.7,83.1,-72.8,83.2,-70.7,83.2,-68.5,83.1],[-27.1,83.5,-20.8,82.7,-22.7,82.3,-26.5,82.3,-31.9,82.2,-31.4,82,-27.9,82.1,-24.8,81.8,-22.9,82.1,-22.1,81.7,-23.2,81.2,-20.6,81.5,-15.8,81.9,-12.8,81.7,-12.2,81.3,-16.3,80.6,-16.8,80.3,-20,80.2,-17.7,80.1,-18.9,79.4,-19.7,78.8,-19.7,77.6,-18.5,77,-20,76.9,-21.7,76.6,-19.8,76.1,-19.6,75.2,-20.7,75.2,-19.4,74.3,-21.6,74.2,-20.4,73.8,-20.8,73.5,-22.2,73.3,-23.6,73.3,-22.3,72.6,-22.3,72.2,-24.3,72.6,-24.8,72.3,-23.4,72.1,-22.1,71.5,-21.8,70.7,-23.5,70.5,-24.3,70.9,-25.5,71.4,-25.2,70.8,-26.4,70.2,-23.7,70.2,-22.3,70.1,-25,69.3,-27.7,68.5,-30.7,68.1,-31.8,68.1,-32.8,67.7,-34.2,66.7,-36.4,66,-37,65.9,-38.4,65.7,-39.8,65.5,-40.7,64.8,-40.7,64.1,-41.2,63.5,-42.8,62.7,-42.4,61.9,-42.9,61.1,-43.4,60.1,-44.8,60,-46.3,60.9,-48.3,60.9,-49.2,61.4,-49.9,62.4,-51.6,63.6,-52.1,64.3,-52.3,65.2,-53.7,66.1,-53.3,66.8,-54,67.2,-53,68.4,-51.5,68.7,-51.1,69.1,-50.9,69.9,-52,69.6,-52.6,69.4,-53.5,69.3,-54.7,69.6,-54.8,70.3,-54.4,70.8,-53.4,70.8,-51.4,70.6,-53.1,71.2,-54,71.5,-55,71.4,-55.8,71.7,-54.7,72.6,-55.3,73,-56.1,73.7,-57.3,74.7,-58.6,75.1,-58.6,75.5,-61.3,76.1,-63.4,76.2,-66.1,76.1,-68.5,76.1,-69.7,76.4,-71.4,77,-68.8,77.3,-66.8,77.4,-71,77.6,-73.3,78,-73.2,78.4,-69.4,78.9,-65.7,79.4,-65.3,79.8,-68,80.1,-67.1,80.5,-63.7,81.2,-62.2,81.3,-62.6,81.8,-60.3,82,-57.2,82.2,-54.1,82.2,-53,81.9,-50.4,82.4,-48,82.1,-46.6,82,-44.5,81.7,-46.9,82.2,-46.8,82.6,-43.4,83.2,-39.9,83.2,-38.6,83.5,-35.1,83.6,-27.1,83.5]],"lk":[[81.877,7.093,81.892,7.02,81.885,6.979,81.838,6.821,81.831,6.765,81.809,6.708,81.78,6.664,81.787,6.64,81.777,6.61,81.683,6.463,81.651,6.431,81.593,6.39,81.546,6.37,81.363,6.225,81.204,6.162,81.204,6.177,81.186,6.181,81.175,6.15,81.114,6.12,80.902,6.071,80.877,6.061,80.862,6.041,80.837,6.046,80.808,6.036,80.715,5.958,80.657,5.958,80.592,5.924,80.538,5.944,80.466,5.941,80.445,5.971,80.412,5.96,80.373,5.966,80.358,5.978,80.34,5.971,80.333,5.983,80.247,6.009,80.211,6.034,80.203,6.025,80.095,6.132,80.092,6.154,80.031,6.267,80.013,6.361,79.977,6.459,79.966,6.466,79.966,6.478,79.977,6.478,79.969,6.535,79.861,6.807,79.847,6.89,79.847,6.963,79.861,7.012,79.815,7.18,79.822,7.206,79.818,7.191,79.847,7.123,79.861,7.136,79.861,7.167,79.854,7.192,79.825,7.211,79.833,7.233,79.779,7.603,79.793,7.603,79.804,7.66,79.786,7.697,79.786,7.743,79.764,7.856,79.721,7.986,79.696,8.099,79.696,8.131,79.703,8.124,79.707,8.143,79.696,8.219,79.728,8.249,79.779,8.351,79.746,8.281,79.757,8.264,79.779,8.259,79.761,8.212,79.746,8.205,79.746,8.165,79.728,8.111,79.728,8.08,79.753,8.055,79.732,8.013,79.764,7.991,79.811,7.986,79.833,8.003,79.822,8.035,79.793,8.074,79.825,8.136,79.811,8.183,79.815,8.214,79.804,8.229,79.825,8.266,79.847,8.438,79.869,8.476,79.872,8.538,79.919,8.58,79.941,8.643,79.951,8.741,79.926,8.801,79.93,8.884,79.915,8.938,79.948,8.948,80.005,9.001,80.049,9.026,80.106,9.193,80.117,9.234,80.117,9.306,80.067,9.333,80.052,9.391,80.088,9.414,80.142,9.43,80.164,9.462,80.196,9.473,80.16,9.521,80.067,9.578,80.052,9.597,80.117,9.583,80.175,9.548,80.25,9.524,80.279,9.494,80.265,9.487,80.272,9.473,80.265,9.467,80.286,9.453,80.427,9.5,80.614,9.446,80.545,9.492,80.466,9.529,80.43,9.517,80.412,9.529,80.369,9.531,80.268,9.61,80.185,9.649,80.175,9.649,80.175,9.624,80.2,9.598,80.193,9.587,80.153,9.603,80.117,9.636,80.095,9.644,80.135,9.603,80.11,9.609,80.038,9.644,80.002,9.674,79.948,9.693,79.937,9.727,79.908,9.769,79.987,9.823,80.121,9.82,80.131,9.777,80.171,9.767,80.182,9.755,80.218,9.757,80.34,9.629,80.445,9.576,80.319,9.673,80.247,9.755,80.139,9.799,80.135,9.815,80.185,9.828,80.229,9.83,80.261,9.816,80.268,9.784,80.409,9.617,80.47,9.582,80.747,9.359,80.787,9.313,80.797,9.294,80.787,9.288,80.761,9.308,80.736,9.31,80.74,9.301,80.815,9.239,80.801,9.264,80.823,9.271,80.884,9.146,80.841,9.156,80.833,9.143,80.873,9.126,80.877,9.104,80.898,9.117,80.916,9.061,80.934,9.033,80.959,9.018,80.945,9.001,80.92,9.028,80.877,9.041,80.923,8.992,80.923,8.974,80.934,8.965,80.916,8.943,80.931,8.931,80.949,8.933,80.963,8.945,80.977,8.98,81.046,8.882,81.093,8.852,81.114,8.8,81.15,8.778,81.175,8.698,81.183,8.712,81.197,8.705,81.193,8.697,81.233,8.651,81.233,8.633,81.204,8.611,81.226,8.617,81.251,8.546,81.226,8.541,81.229,8.558,81.211,8.573,81.204,8.555,81.219,8.523,81.211,8.508,81.157,8.535,81.129,8.511,81.132,8.501,81.172,8.521,81.211,8.472,81.237,8.465,81.28,8.467,81.298,8.477,81.287,8.501,81.323,8.516,81.359,8.496,81.388,8.364,81.352,8.405,81.355,8.362,81.373,8.344,81.399,8.339,81.449,8.128,81.431,8.102,81.402,8.192,81.395,8.192,81.395,8.136,81.435,8.094,81.453,8.094,81.463,8.116,81.481,8.065,81.521,7.999,81.535,8.013,81.539,7.986,81.561,7.999,81.561,7.959,81.597,7.917,81.582,7.912,81.575,7.89,81.586,7.856,81.607,7.832,81.636,7.836,81.651,7.802,81.712,7.731,81.712,7.712,81.69,7.706,81.643,7.755,81.615,7.76,81.597,7.726,81.618,7.719,81.636,7.733,81.658,7.724,81.712,7.65,81.705,7.645,81.712,7.623,81.715,7.643,81.755,7.614,81.773,7.569,81.766,7.54,81.773,7.523,81.759,7.505,81.78,7.473,81.769,7.457,81.795,7.466,81.802,7.41,81.809,7.41,81.82,7.476,81.834,7.466,81.881,7.327,81.877,7.093],[79.897,9.617,79.879,9.629,79.84,9.7,79.861,9.755,79.883,9.761,79.894,9.757,79.89,9.696,79.905,9.679,79.926,9.679,79.933,9.654,79.973,9.634,79.977,9.624,79.959,9.617,79.926,9.629,79.897,9.617],[79.714,9.075,79.699,9.09,79.699,9.099,79.714,9.104,79.8,9.094,79.883,9.053,79.915,9.021,79.854,9.041,79.879,9.012,79.908,8.974,79.887,8.977,79.8,9.05,79.714,9.075],[81.737,7.66,81.726,7.739,81.805,7.599,81.823,7.491,81.809,7.479,81.795,7.489,81.787,7.496,81.787,7.594,81.737,7.66],[79.732,9.5,79.714,9.485,79.667,9.492,79.656,9.504,79.66,9.555,79.678,9.534,79.721,9.524,79.732,9.5]]};
+/* ---------- config, data, helpers, low-poly kit ---------- */
+const CONFIG = { whatsapp: '' }; // digits only with country code, e.g. '9477XXXXXXX'. Empty = visitor picks the chat.
+
+const DEST = [
+  { id:'negombo', name:'Negombo', cat:'beach', tags:['beaches'], lat:7.2008, lon:79.8737, region:'West coast · Gampaha District',
+    tagline:'Lagoon town and fishing harbour beside the airport',
+    desc:'A long golden beach, a wide lagoon and a working fishing harbour a short drive from Bandaranaike International Airport. Negombo is the easy first or last stop of a Sri Lanka journey, with Dutch-era canals and some of the island\'s freshest seafood.',
+    attractions:['Negombo Lagoon','Lellama fish market','Dutch-era Hamilton Canal','St. Mary\'s Church','Negombo Beach Park'],
+    activities:['Lagoon and canal boat trips','Sailing on a traditional oruwa outrigger','Seafood dining by the beach','Cycling the fishing villages'],
+    best:'December to April', nights:1 },
+  { id:'tangalle', name:'Tangalle', cat:'beach', tags:['beaches','wildlife'], lat:6.0243, lon:80.7941, region:'Deep south · Hambantota District',
+    tagline:'Quiet coves, lagoons and nesting sea turtles',
+    desc:'Wide, uncrowded bays and palm-backed coves on the deep south coast. Tangalle is slower and wilder than the resorts to the west, with turtle nesting beaches and lagoons full of birdlife nearby.',
+    attractions:['Goyambokka and Silent Beach','Rekawa turtle nesting beach','Mulkirigala Rock Temple','Hummanaya blowhole','Kalametiya lagoon and bird sanctuary'],
+    activities:['Night turtle watching at Rekawa','Lagoon kayaking and birdwatching','Beach walks and swimming in sheltered coves','Temple and blowhole day trips'],
+    best:'December to April', nights:2 },
+  { id:'hiriketiya', name:'Hiriketiya', cat:'beach', tags:['beaches','surfing'], lat:5.9764, lon:80.7167, region:'South coast · near Dikwella',
+    tagline:'A horseshoe bay with waves for every level',
+    desc:'A small horseshoe bay wrapped in jungle near Dikwella. Hiriketiya has a gentle beach break in the middle for learners and a longer left-hand point break along the rocks, with cafés and yoga studios set back among the palms.',
+    attractions:['Hiriketiya Bay','Dikwella Beach','Wewurukannala Vihara','Blue Beach Island at Nilwella'],
+    activities:['Surf lessons and board hire','Point-break surfing','Yoga classes','Snorkelling on calm days'],
+    best:'November to April', nights:2 },
+  { id:'mirissa', name:'Mirissa', cat:'beach', tags:['beaches','surfing','wildlife'], lat:5.9483, lon:80.4589, region:'South coast · Matara District',
+    tagline:'Whale watching capital with a palm-ringed bay',
+    desc:'A crescent beach framed by Parrot Rock and Coconut Tree Hill. Mirissa harbour is the island\'s main base for whale watching, with blue whales, sperm whales and spinner dolphins seen offshore in season.',
+    attractions:['Coconut Tree Hill','Parrot Rock','Secret Beach','Mirissa fisheries harbour'],
+    activities:['Whale and dolphin watching (November to April)','Surfing the reef break','Snorkelling and swimming','Sunset on Coconut Tree Hill'],
+    best:'November to April', nights:2 },
+  { id:'weligama', name:'Weligama', cat:'beach', tags:['beaches','surfing'], lat:5.9737, lon:80.4296, region:'South coast · Matara District',
+    tagline:'The island\'s classroom for first-time surfers',
+    desc:'A two-kilometre sandy bay with soft, rolling waves that make it Sri Lanka\'s best-known place to learn to surf. Taprobane Island sits just offshore and stilt fishermen still work the shallows along this coast.',
+    attractions:['Weligama Bay','Taprobane Island','Stilt fishermen','Kushtarajagala rock statue'],
+    activities:['Beginner surf lessons','Surf camps and board hire','Watching the stilt fishermen at dusk','Bay-front seafood'],
+    best:'November to April', nights:2 },
+  { id:'unawatuna', name:'Unawatuna', cat:'beach', tags:['beaches'], lat:6.0098, lon:80.2496, region:'South coast · near Galle',
+    tagline:'A sheltered swimming bay beside Galle Fort',
+    desc:'A sheltered curve of sand protected by a reef, a few kilometres from the UNESCO-listed Galle Fort. Calm water, the Rumassala headland and Jungle Beach make Unawatuna an easy beach base.',
+    attractions:['Unawatuna Beach','Jungle Beach','Japanese Peace Pagoda on Rumassala','Galle Fort','Dalawella Beach'],
+    activities:['Swimming and snorkelling','Scuba diving','Walking to the Peace Pagoda','Day trip to Galle Fort'],
+    best:'December to April', nights:2 },
+  { id:'hikkaduwa', name:'Hikkaduwa', cat:'beach', tags:['beaches','surfing','wildlife'], lat:6.1395, lon:80.1063, region:'South-west coast · Galle District',
+    tagline:'Coral reef, sea turtles and reef-break surf',
+    desc:'One of Sri Lanka\'s original beach towns. Hikkaduwa National Park protects a shallow coral reef just off the sand, sea turtles feed close to shore, and reef breaks draw surfers through the season.',
+    attractions:['Hikkaduwa National Park coral reef','Turtle beach','Seenigama Muhudu Viharaya','Tsunami memorial at Peraliya'],
+    activities:['Snorkelling over the reef','Surfing Main Reef and Benny\'s','Seeing sea turtles in the shallows','Wreck and reef diving'],
+    best:'November to April', nights:2 },
+  { id:'madu-river', name:'Madu River Boat Safari', short:'Madu River', cat:'river', tags:['river','wildlife'], lat:6.2990, lon:80.0480, region:'South-west coast · Balapitiya',
+    tagline:'Mangrove tunnels and island temples by boat',
+    desc:'The Madu Ganga wetland at Balapitiya is a Ramsar-listed estuary of mangrove forest and small islands. A boat safari slips through mangrove tunnels to an island temple and cinnamon-growing families, with birds and water monitors along the banks.',
+    attractions:['Mangrove tunnels','Kothduwa island temple','Cinnamon Island','Traditional prawn fishing kraals'],
+    activities:['Guided boat safari','Birdwatching','Cinnamon peeling demonstration','Fish foot spa on the river'],
+    best:'Year-round; calmest in the early morning', nights:0.5 },
+  { id:'yala', name:'Yala National Park', short:'Yala', cat:'park', tags:['wildlife','parks'], lat:6.3728, lon:81.5169, region:'South-east · Southern and Uva Provinces',
+    tagline:'Leopard country on the edge of the Indian Ocean',
+    desc:'Sri Lanka\'s most visited national park, known for one of the highest leopard densities in the world. Scrub jungle, rock outcrops and lagoons also hold elephants, sloth bears, mugger crocodiles and more than 200 bird species.',
+    attractions:['Leopards of Block 1','Sithulpawwa Rock Temple','Patanangala beach','Lagoons and waterholes'],
+    activities:['Dawn and afternoon jeep safaris','Leopard and sloth bear tracking','Birdwatching','Full-day safaris'],
+    best:'February to July. Block 1 usually closes from about September to mid-October.', nights:1 },
+  { id:'wilpattu', name:'Wilpattu National Park', short:'Wilpattu', cat:'park', tags:['wildlife','parks'], lat:8.4567, lon:80.0406, region:'North-west · near Anuradhapura',
+    tagline:'Sri Lanka\'s largest park, dotted with natural lakes',
+    desc:'The largest national park in Sri Lanka and one of the oldest. Dense dry-zone forest opens onto villus, sand-rimmed natural lakes that draw leopards, sloth bears, elephants and herds of spotted deer.',
+    attractions:['The villus (natural lakes)','Leopard and sloth bear sightings','Kudiramalai Point','Dry-zone forest'],
+    activities:['Half-day and full-day jeep safaris','Leopard tracking','Birdwatching around the villus'],
+    best:'February to October', nights:1 },
+  { id:'minneriya', name:'Minneriya National Park', short:'Minneriya', cat:'park', tags:['wildlife','parks'], lat:8.0347, lon:80.8969, region:'North Central Province · near Habarana',
+    tagline:'Home of The Gathering of wild elephants',
+    desc:'Built around the ancient Minneriya Tank. In the dry season the receding water exposes fresh grass and hundreds of Asian elephants arrive from the surrounding forests, an event known as The Gathering.',
+    attractions:['The Gathering','Minneriya Tank','Open grasslands','Toque macaques and purple-faced langurs'],
+    activities:['Afternoon jeep safari','Elephant watching on the tank bed','Birdwatching'],
+    best:'July to October for The Gathering', nights:1 },
+  { id:'kaudulla', name:'Kaudulla National Park', short:'Kaudulla', cat:'park', tags:['wildlife','parks'], lat:8.1600, lon:80.9060, region:'North Central Province · near Habarana',
+    tagline:'The elephant corridor\'s second great reservoir',
+    desc:'Kaudulla Tank forms part of the elephant corridor linking it with Minneriya. As the dry season moves on, herds shift here to graze the exposed tank bed, often with fewer vehicles around them.',
+    attractions:['Kaudulla Tank','Large elephant herds','Dry evergreen forest','Waterbirds'],
+    activities:['Jeep safari','Elephant watching','Birdwatching on the tank'],
+    best:'August to December', nights:1 },
+  { id:'udawalawe', name:'Udawalawe National Park', short:'Udawalawe', cat:'park', tags:['wildlife','parks'], lat:6.4740, lon:80.8987, region:'Sabaragamuwa and Uva Provinces',
+    tagline:'Elephants in the open, any month of the year',
+    desc:'Open grassland around the Udawalawe Reservoir with a large resident elephant population, so sightings are dependable year-round. The Elephant Transit Home beside the park rehabilitates orphaned calves for release.',
+    attractions:['Resident elephant herds','Udawalawe Reservoir','Elephant Transit Home','Raptors and water buffalo'],
+    activities:['Morning or afternoon jeep safari','Feeding time viewing at the Elephant Transit Home','Birdwatching'],
+    best:'Year-round', nights:1 },
+];
+const BY_ID = Object.fromEntries(DEST.map(d => [d.id, d]));
+const CATS = [['all','All'],['beaches','Beaches'],['surfing','Surfing'],['river','River Experiences'],['wildlife','Wildlife'],['parks','National Parks']];
+const CAT_LABEL = { beach:'Beach', river:'River experience', park:'National park' };
+const CAT_COLOR = { beach:'#b9772a', river:'#2f8a94', park:'#3f8452' };
+const ROUTE = ['negombo','wilpattu','minneriya','kaudulla','udawalawe','yala','tangalle','hiriketiya','mirissa','weligama','unawatuna','hikkaduwa','madu-river'];
+
+const TAU = Math.PI * 2;
+const lerp = (a, b, t) => a + (b - a) * t;
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[c]));
+
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function Noise(seed) {
+  const r = mulberry32(seed), g = new Float32Array(4096); for (let i = 0; i < 4096; i++) g[i] = r();
+  const at = (x, y) => g[(x & 63) + ((y & 63) << 6)];
+  const n = (x, y) => { const xi = Math.floor(x), yi = Math.floor(y), fx = x - xi, fy = y - yi, u = fx * fx * (3 - 2 * fx), v = fy * fy * (3 - 2 * fy); return lerp(lerp(at(xi, yi), at(xi + 1, yi), u), lerp(at(xi, yi + 1), at(xi + 1, yi + 1), u), v); };
+  return (x, y, o = 3) => { let s = 0, a = .5, f = 1, t = 0; for (let i = 0; i < o; i++) { s += n(x * f, y * f) * a; t += a; a *= .5; f *= 2; } return s / t; };
+}
+const col = hex => new THREE.Color(hex).convertSRGBToLinear();
+
+const _c = new THREE.Color();
+
+/* ---------- heritage, benefits and galleries for each destination sub page ---------- */
+const EXTRA = {
+  negombo: { gallery: 2,
+    facts: [['Dutch fort', '1672'], ['Lagoon wildlife', '190+ species'], ['Nickname', 'Little Rome']],
+    heritage: 'Negombo grew up around its lagoon, which gave ships safe shelter and made the town a working port for the Sinhala kingdoms. Its Sinhala name, Migamuva, is tied to an old legend about honey found near the shore. Cinnamon made the town valuable, and three colonial powers held it in turn.',
+    timeline: [['Early 1500s', 'The Portuguese take over the cinnamon trade and bring Catholicism, the root of the Little Rome nickname.'], ['1646', 'The Dutch capture the town. Their fort dates to 1672 and their canals are still in use.'], ['1796', 'The British take control of the cinnamon trade.'], ['1907', 'The railway reaches Negombo.']],
+    why: [['Easy first or last night', 'A short drive from the international airport, so no long transfer after a flight.'], ['Living fishing culture', 'Outrigger boats, the morning fish market and seafood straight off the boats.'], ['Calm lagoon and canals', 'Boat trips through mangroves and along the Dutch-era Hamilton Canal.']] },
+  tangalle: { gallery: 2,
+    facts: [['Mulkirigala monastery', 'About 2,000 years old'], ['Rekawa turtle beach', '10 km east'], ['Dutch fort', 'In the town centre']],
+    heritage: 'Tangalle was an important anchorage on the south coast under Dutch and then British rule, and the old fort, rest house and court house still stand in town. Inland, the rock monastery of Mulkirigala has been a Buddhist site for close to two thousand years.',
+    timeline: [['About 2,000 years ago', 'Mulkirigala Raja Maha Vihara is founded on a rock outcrop 20 km north of town.'], ['Dutch period', 'The fort and court house are built around a sheltered anchorage.'], ['1826', 'George Turnour finds palm-leaf manuscripts at Mulkirigala that help unlock the Mahavamsa chronicle.'], ['Today', 'A fishing port and a quiet beach base, with a bay sheltered by reef.']],
+    why: [['Space and quiet', 'Long beaches with far fewer people than the resorts to the west.'], ['Turtles at night', 'Guided nesting watches at Rekawa in season.'], ['Culture close by', 'Cave temples, a blowhole and a bird-rich lagoon within a short drive.']] },
+  hiriketiya: { gallery: 2,
+    facts: [['Bay shape', 'Horseshoe'], ['Nearest town', 'Dikwella'], ['Seated Buddha nearby', '50 m tall']],
+    heritage: 'Hiriketiya was a small fishing cove beside the market town of Dikwella until surfers began to arrive. Dikwella itself is known for its Saturday market, its perahera festivals and the largest seated Buddha statue in Sri Lanka, 50 metres tall, at the temple just inland.',
+    timeline: [['Before tourism', 'A sheltered cove used by local fishing families.'], ['2004', 'The tsunami destroys the Dikwella beachside market, later rebuilt.'], ['Recent years', 'The bay becomes one of the best-known small surf spots on the south coast.']],
+    why: [['Two waves in one bay', 'A gentle beach break for learners and a point break for experienced surfers.'], ['Everything on foot', 'Surf, cafés and yoga studios sit within a few minutes of each other.'], ['Sheltered water', 'The horseshoe shape keeps the bay calmer than open beaches.']] },
+  mirissa: { gallery: 2,
+    facts: [['Fishing port', 'Largest on the south coast'], ['Whale season', 'November to April'], ['First guesthouse', '1980']],
+    heritage: 'Mirissa is first a fishing town. Its harbour is the largest fishing port on the south coast, landing tuna, mullet, snapper and butterfish. Tourism is recent: the first visitor accommodation opened in 1980 and the beach became popular in the mid-1990s.',
+    timeline: [['Generations back', 'A harbour village built on deep-sea fishing.'], ['1980', 'The first tourist accommodation opens.'], ['Mid-1990s', 'Visitor numbers climb as the beach becomes known.'], ['2004', 'The tsunami damages homes, guesthouses and temples; the village rebuilds.']],
+    why: [['Whales from the harbour', 'One of the island\'s main bases for whale and dolphin watching.'], ['A complete beach day', 'Swim, surf the reef break, then walk up Coconut Tree Hill for sunset.'], ['Good base', 'Weligama, Galle and the south coast surf spots are close.']] },
+  weligama: { gallery: 1,
+    facts: [['Name means', 'Sandy village'], ['Rock carving', '6th to 9th century'], ['Craft', 'Beeralu lace']],
+    heritage: 'Weligama means sandy village, after its wide bay. At the edge of town a three-metre figure of the Bodhisattva Avalokiteshvara was carved into rock between the 6th and 9th centuries; locals call it Kushtarajagala. The Portuguese brought bobbin lace-making in the 16th century and beeralu lace is still made here.',
+    timeline: [['6th to 9th century', 'The Kushtarajagala rock figure is carved.'], ['16th century', 'Portuguese settlers introduce beeralu bobbin lace.'], ['1920s', 'The Count de Mauny builds a villa on tiny Taprobane Island in the bay.'], ['Today', 'Fishing and surf tourism are the main livelihoods.']],
+    why: [['Best place to learn', 'A long sandy bay with soft, forgiving waves and plenty of instructors.'], ['Old fishing ways', 'Stilt fishermen still work the shallows along this coast.'], ['History in walking distance', 'An ancient rock carving and a lace tradition five centuries old.']] },
+  unawatuna: { gallery: 2,
+    facts: [['Legend', 'Ramayana'], ['Dutch landing', '1640'], ['Galle Fort', 'A few km away']],
+    heritage: 'Unawatuna\'s name comes from a Ramayana legend. Hanuman carried a mountain of healing herbs to the battlefield and a piece fell here, becoming the Rumassala headland; "Una-watuna" means fell down. A kovil here is believed to be more than a thousand years old, and the Dutch landed on this shore in 1640.',
+    timeline: [['Legend', 'A fragment of Hanuman\'s mountain falls and becomes Rumassala.'], ['Over 1,000 years ago', 'The local kovil is believed to date from this time.'], ['1640', 'The Dutch land here on their way to take Galle.'], ['2004 onward', 'The beach is rebuilt after the tsunami. Japanese monks build the Peace Pagoda on Rumassala.']],
+    why: [['Safe swimming', 'A reef keeps the bay calm for most of the season.'], ['Beach plus heritage', 'UNESCO-listed Galle Fort is minutes away.'], ['Nature on the headland', 'Coral, nesting turtles and the endangered purple-faced langur.']] },
+  hikkaduwa: { gallery: 2,
+    facts: [['Marine sanctuary', 'Sri Lanka\'s first'], ['Coral varieties', 'About 70'], ['Surf season', 'November to April']],
+    heritage: 'In the 19th century Hikkaduwa was a picnic resort for people from Galle, living on fishing and coconuts. In the 1960s travellers on the overland trail settled in and gave it the nickname Hippiduwa. Its reef became the island\'s first marine sanctuary.',
+    timeline: [['19th century', 'A seaside picnic spot for Galle.'], ['1960s', 'Overland travellers arrive and tourism begins.'], ['2004', 'The tsunami strikes a train at nearby Peraliya. A 30 m Buddha statue now stands as a memorial.'], ['2023', 'The wildlife department begins restoring the coral reef.']],
+    why: [['Reef from the beach', 'Snorkel over coral a short swim from the sand.'], ['Turtles up close', 'Sea turtles feed in the shallows at Turtle Beach.'], ['Surf and town life', 'Reef breaks by day and the liveliest evenings on this coast.']] },
+  'madu-river': { gallery: 0,
+    facts: [['Ramsar wetland', 'Since 2003'], ['Plant species', 'About 303'], ['Island temple', 'Kothduwa']],
+    heritage: 'The Madu Ganga is a shallow estuary dotted with mangrove islets. It was listed as a Ramsar wetland of international importance on 11 December 2003. Families on the islets still peel cinnamon and press cinnamon oil by hand, and a Buddhist temple stands alone on Kothduwa island.',
+    timeline: [['Centuries back', 'Island families farm cinnamon and fish the estuary.'], ['2003', 'The wetland is listed under the Ramsar Convention.'], ['Today', 'Boat safaris bring visitors through the mangroves to the temple and cinnamon islands.']],
+    why: [['Gentle wildlife trip', 'Birds, water monitors and mangroves seen from a quiet boat.'], ['A craft you can watch', 'See cinnamon peeled the traditional way and buy it from the growers.'], ['Easy half day', 'Fits between Colombo and the south coast beaches.']] },
+  yala: { gallery: 2,
+    facts: [['Protected since', '1900'], ['Area', 'About 979 km²'], ['Bird species', '215']],
+    heritage: 'Yala was declared a wildlife sanctuary in 1900 and a national park in 1938. People lived here long before: the ancient monasteries of Sithulpawwa and Magul Vihara stand inside the park, reminders that this was once settled, irrigated land.',
+    timeline: [['Ancient times', 'Monasteries at Sithulpawwa and Magul Vihara serve a farming civilisation.'], ['1900', 'The area becomes a wildlife sanctuary.'], ['1938', 'Yala is declared a national park.'], ['Today', 'Known for one of the highest leopard densities in the world.']],
+    why: [['Best chance of a leopard', 'Open scrub and rock outcrops make big cats easier to see.'], ['Variety in one drive', 'Elephants, sloth bears, crocodiles and more than 200 bird species.'], ['Jungle meets ocean', 'The park runs down to a wild Indian Ocean shore.']] },
+  wilpattu: { gallery: 2,
+    facts: [['Area', 'About 1,317 km²'], ['Natural lakes', 'Nearly 106'], ['Leopards counted (2018)', '133']],
+    heritage: 'Wilpattu is the island\'s largest park, a sanctuary since 1905 and a national park since 1938. The Mahavamsa chronicle places the landing of Prince Vijaya at Tambapanni, today\'s Kudiramalai Point on the park\'s coast. The park was closed from 1988 to 2003 and its wetlands were listed under Ramsar in 2013.',
+    timeline: [['Legend', 'Prince Vijaya lands at Tambapanni, now Kudiramalai Point.'], ['1905 and 1938', 'Declared a sanctuary, then a national park.'], ['1988 to 2003', 'Closed to visitors during the civil war.'], ['2013', 'Its wetlands gain Ramsar status.']],
+    why: [['Wilderness without crowds', 'Far fewer vehicles than the southern parks.'], ['Lakes in the forest', 'Sand-rimmed villus draw leopards, sloth bears and deer into the open.'], ['A place in the founding story', 'The coast where the island\'s chronicle begins.']] },
+  minneriya: { gallery: 2, best: 'June to October for The Gathering; August and September are usually the peak',
+    facts: [['Tank built', '3rd century AD'], ['National park since', '1997'], ['Elephants gathering', '150 to 200, sometimes more']],
+    heritage: 'The park surrounds Minneriya Tank, a reservoir built by King Mahasen in the 3rd century AD and still holding water today. The land was made a sanctuary in 1938 and a national park in 1997. As the dry season lowers the water, fresh grass grows on the tank bed and elephants come from across the region.',
+    timeline: [['3rd century AD', 'King Mahasen builds Minneriya Tank.'], ['1938', 'The area is declared a wildlife sanctuary.'], ['1997', 'Minneriya becomes a national park.'], ['Each dry season', 'Hundreds of elephants gather on the exposed tank bed.']],
+    why: [['The Gathering', 'One of the largest meetings of wild Asian elephants anywhere.'], ['Ancient engineering at work', 'A 1,700-year-old reservoir that still shapes the wildlife calendar.'], ['Near the Cultural Triangle', 'Easy to pair with Sigiriya, Dambulla and Polonnaruwa.']] },
+  kaudulla: { gallery: 2,
+    facts: [['National park since', '2002'], ['Tank restored', '1959'], ['Bird species', '160']],
+    heritage: 'Kaudulla Tank is one of sixteen irrigation tanks credited to King Mahasen. It fell out of use and was restored in 1959; the park around it was declared in 2002. Elephants move here from Minneriya as the dry season goes on, usually around September.',
+    timeline: [['3rd century AD', 'Kaudulla Tank is built under King Mahasen.'], ['1959', 'The abandoned tank is restored.'], ['2002', 'Kaudulla becomes a national park.'], ['Around September', 'Elephant herds shift here from Minneriya.']],
+    why: [['Second half of the elephant season', 'Good sightings when Minneriya quietens.'], ['Often less busy', 'Fewer jeeps around the herds on many days.'], ['Rich birdlife', 'About 160 bird species around the water.']] },
+  udawalawe: { gallery: 2,
+    facts: [['Established', '1972'], ['Area', '308 km²'], ['Resident elephants', 'About 250']],
+    heritage: 'Udawalawe was created on 30 June 1972 as a refuge for animals displaced when the Udawalawe Reservoir was built, and to protect the reservoir\'s catchment. Since 1995 the Elephant Transit Home beside the park has raised orphaned calves for release back into the wild.',
+    timeline: [['1972', 'The national park is declared around the new reservoir.'], ['1995', 'The Elephant Transit Home opens.'], ['Today', 'A herd of about 250 elephants lives in the park all year.']],
+    why: [['Reliable in any month', 'Resident herds mean dependable elephant sightings.'], ['Open views', 'Grassland makes animals easy to see and photograph.'], ['Conservation you can see', 'Watch orphaned calves fed at the Transit Home.']] },
+};
+/* ---------- the idea of each place, a slow day there and what to know (researched November 2026) ---------- */
+const CALM = {
+  negombo: { idea: "Arrive gently. A lagoon town where the first day of the trip can also be the slowest.",
+    day: [["Morning", "Be at the Lellama fish market before 7 am, when the night's catch is sorted and auctioned."], ["Afternoon", "Follow the Dutch-era Hamilton Canal by boat or bicycle, past fishing villages and old churches."], ["Evening", "Walk the beach as the outrigger sails come in, then eat seafood close to the sand."]],
+    know: [["Getting there", "About 10 km from Bandaranaike International Airport and roughly 37 km north of Colombo."], ["Best conditions", "November to April is drier with a calmer sea. From May to September the west coast is wetter and the water rougher."], ["Go gently", "The fish market is a workplace. Stand back, ask before you photograph, and dress modestly in the churches."]] },
+  tangalle: { idea: "Space to breathe. Long empty beaches, and turtles coming ashore after dark.",
+    day: [["Morning", "Swim in one of the sheltered coves at Goyambokka while the sand is still empty."], ["Afternoon", "Climb the uneven stone steps of Mulkirigala, a rock monastery of seven cave temples on five terraces."], ["Evening", "Join the community-run turtle watch at Rekawa, about 10 km away. Visitors usually gather at the conservation centre around 8 pm."]],
+    know: [["Getting there", "On the deep south coast, east of Matara, reached by road from Colombo or Galle."], ["Best conditions", "December to April for a calm sea. Turtles nest at Rekawa throughout the year."], ["Go gently", "On the turtle watch, follow the guide, stay quiet and never use a flash. The walk is on soft sand in low light."]] },
+  hiriketiya: { idea: "A small bay that slows you down. Surf at first light, then let the day go quiet.",
+    day: [["Morning", "Paddle out early. The bay is emptiest just after sunrise, and the sandy middle is the gentle part for learners."], ["Afternoon", "Rest in the shade, then visit Wewurukannala Vihara near Dikwella and its 50 m seated Buddha."], ["Evening", "Watch the last surfers on the point from the sand as the jungle darkens around the bay."]],
+    know: [["Getting there", "Beside Dikwella on the south coast, between Matara and Tangalle."], ["Best conditions", "November to April. Waves are usually smaller and kinder to beginners in the middle of the season, around December to March."], ["Go gently", "The reef on the left of the bay is shallow and sharp, so leave the point to experienced surfers. The bay is busy in peak season."]] },
+  mirissa: { idea: "Ocean giants and a soft crescent of sand. Go out early, then do very little.",
+    day: [["Morning", "Whale-watching boats leave the harbour between about 6 and 7 am, while the sea is calmest, and return by late morning after 3 to 5 hours."], ["Afternoon", "Swim in the bay, or find the smaller Secret Beach behind the headland."], ["Evening", "Walk up Coconut Tree Hill for the sunset over the palms."]],
+    know: [["Getting there", "On the south coast in Matara District, a short drive east of Weligama."], ["Best conditions", "Whales are seen from about mid-November to mid-April. From May to October the sea is rough and few boats go out."], ["Go gently", "Choose an operator that keeps its distance from the whales and does not chase them. Sightings are likely in season, never guaranteed."]] },
+  weligama: { idea: "Learn something new at an easy pace. A wide, forgiving bay made for first waves.",
+    day: [["Morning", "Take a lesson on the main beach, where soft waves over sand rarely rise above a metre."], ["Afternoon", "See the Kushtarajagala rock carving at the edge of town, or look for the beeralu lace makers."], ["Evening", "Watch the stilt fishermen at dusk, then eat seafood facing the bay."]],
+    know: [["Getting there", "On the south coast in Matara District, between Galle and Mirissa."], ["Best conditions", "The main surf season runs from about October or November to April. The bay can be surfed all year, with fewer people in the off season."], ["Go gently", "Surf schools line the beach and the water gets busy, so keep clear of other learners. Advanced surfers head to Ahangama, about 20 minutes away."]] },
+  unawatuna: { idea: "Calm water, an old fort next door and a white pagoda on the hill.",
+    day: [["Morning", "Swim in the reef-sheltered bay while the water is still."], ["Afternoon", "Walk through the Rumassala forest to Jungle Beach, a small sandy cove for a swim."], ["Evening", "Go up to the Japanese Peace Pagoda for sunset, with views across the bay to Galle Fort."]],
+    know: [["Getting there", "A few kilometres south-east of Galle on the coast road."], ["Best conditions", "December to April, when this coast is driest and the sea is calmest."], ["Go gently", "The Peace Pagoda, built by the Nipponzan-Myohoji order in 2005, is a place of worship. Cover shoulders and knees and remove your shoes."]] },
+  hikkaduwa: { idea: "Float above a reef. A beach town where the best view is underwater.",
+    day: [["Morning", "Snorkel over the coral sanctuary early, while the water is calm and clear."], ["Afternoon", "Visit the tsunami museum and the memorial Buddha at Peraliya, a quiet and sobering stop."], ["Evening", "Watch surfers on the reef breaks, then walk the long beach as the light goes."]],
+    know: [["Getting there", "On the south-west coast in Galle District, on the coast road and railway north of Galle."], ["Best conditions", "November to April for clear water, snorkelling and surf. December to March is the busiest time."], ["Go gently", "Do not stand on or touch the coral, and do not feed or handle the sea turtles."]] },
+  'madu-river': { idea: "Two quiet hours on still water, through green tunnels of mangrove.",
+    day: [["Early", "Start in the early morning, when the water is calmest and the birds most active."], ["On the water", "Boats slip through mangrove tunnels to the Kothduwa island temple and Cinnamon Island, where families peel cinnamon by hand."], ["Afterwards", "Carry on to the south coast beaches, or return towards Colombo."]],
+    know: [["Getting there", "At Balapitiya on the south-west coast, about 85 km and 1.5 to 2 hours by road south of Colombo."], ["Best conditions", "Runs all year. A safari takes about 1.5 to 2 hours; early morning is calmest and late afternoon has softer light."], ["Go gently", "The temple entrance and the fish foot spa are small extra fees paid on the spot. Dress modestly for the temple."]] },
+  yala: { idea: "Patience rewarded. Dry scrub, grey rock and the chance of a leopard at dawn.",
+    day: [["Dawn", "Be at the gate before it opens at about 6 am. The cool first hours are when the large animals move."], ["Midday", "Rest through the heat, as the animals do."], ["Afternoon", "Go back in for the late light, until the park closes at about 6 pm."]],
+    know: [["Getting there", "Palatupana is the main entrance to Block 1 and the busiest. The Katagamuwa gate on the northern side is much quieter."], ["Best conditions", "February to July. Block 1 normally closes for several weeks from about September to mid-October, so check dates before you plan."], ["Go gently", "Jeeps can crowd a leopard sighting in Block 1. Ask for a driver who keeps his distance and does not race to sightings."]] },
+  wilpattu: { idea: "The quiet park. Deep forest, sand-rimmed lakes and long stretches with nobody else.",
+    day: [["Dawn", "Enter at about 6 am and drive slowly between the villus, where animals come to drink."], ["Midday", "Stay in for the full day. The park is large and it takes time to get in and out."], ["Afternoon", "Watch the lake edges in the late light for leopard and sloth bear."]],
+    know: [["Getting there", "The entrance is at Hunuwilagama in the north-west, near Anuradhapura."], ["Best conditions", "February to October. Sloth bears are seen most from May to July, when they feed on ripe berries. Migrant birds arrive from November to January."], ["Go gently", "A park tracker rides with each vehicle. Sightings take longer here than in Yala, and the silence is part of the visit."]] },
+  minneriya: { idea: "Stand still and watch a hundred elephants cross an ancient lake bed.",
+    day: [["Morning", "Spend the cool hours at Sigiriya or Dambulla nearby."], ["Afternoon", "Enter at about 2:30 to 3 pm for a safari of around three hours."], ["Evening", "Be at the tank about an hour before sunset, when the herds wade in to drink and bathe."]],
+    know: [["Getting there", "In North Central Province. Habarana is the nearest town and the usual base for jeeps."], ["Best conditions", "June to October for The Gathering, with August and September usually the peak."], ["Go gently", "Herds move between Minneriya, Kaudulla and Hurulu Eco Park with the water. Stay flexible about which park you enter that week."]] },
+  kaudulla: { idea: "The quieter half of the elephant story, on a wide tank under open sky.",
+    day: [["Morning", "Visit Polonnaruwa or rest in Habarana."], ["Afternoon", "Take a jeep safari of about three hours across the exposed tank bed."], ["Evening", "Watch the herds graze in the low light, with waterbirds along the shore."]],
+    know: [["Getting there", "The park is a few kilometres off the Habarana to Trincomalee road at Gal Oya junction."], ["Best conditions", "August to December. Herds often number more than 200 in September and October, after the gathering at Minneriya."], ["Go gently", "Kaudulla is part of an elephant corridor linking Minneriya and Somawathiya. Never ask a driver to block the herds' path."]] },
+  udawalawe: { idea: "Elephants in open grassland, every month of the year, with nothing hurried.",
+    day: [["Dawn", "Enter at about 6 am, when the air is cool and the herds are in the open."], ["Midday", "Visit the Elephant Transit Home to watch orphaned calves come in for their milk."], ["Afternoon", "A second drive from about 2:30 or 3 pm catches the softer light."]],
+    know: [["Getting there", "On the border of Sabaragamuwa and Uva Provinces, often visited on the way between Ella and the south coast."], ["Best conditions", "Good all year thanks to the resident herds. The park is open from about 6 am to 6 pm."], ["Go gently", "Feeding times at the Transit Home change, so check the schedule on the day. Visitors may not touch or feed the calves."]] },
+};
+// Extra gallery photos from Wikimedia Commons: [file, author, licence, source page]
+const MORE = {"madu-river":[["madu-river-w1","Kalaiarasy","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Madu_Ganga.jpg"],["madu-river-w2","Knthabrew","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Kothduwa_Island_in_Madu_Ganga.jpg"],["madu-river-w3","Kalaiarasy","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Maduganga_Mangrove.jpg"],["madu-river-w4","Julie Anne Workman","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Mouth_of_the_Maduganga_estuary,_Sri_Lanka.jpg"]],"weligama":[["weligama-w1","Honeplus","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Weligama_Beach_in_Sri_Lanka.jpg"],["weligama-w2","PIERRE ANDRE LECLERCQ","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Weligama_beach_(6).jpg"],["weligama-w3","PIERRE ANDRE LECLERCQ","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Weligama_beach_(3).jpg"]],"negombo":[["negombo-w1","Steffen Schmitz","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Negombo,_Beach,_2025-08_CN-01.jpg"],["negombo-w2","Steffen Schmitz","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Negombo,_Lagoon,_2025-08_CN-01.jpg"]],"tangalle":[["tangalle-w1","Satdeep Gill","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Goyambokka_Beach,_Tangalle,_Sri_Lanka.jpg"],["tangalle-w2","Tuderna","CC BY 3.0","https://commons.wikimedia.org/wiki/File:Tangalle_beach_scenery_-_panoramio.jpg"],["tangalle-w3","Anjitha Senarath","CC BY 3.0","https://commons.wikimedia.org/wiki/File:Tangalle_Beach_Sri_Lanka_(50439798).jpeg"]],"mirissa":[["mirissa-w1","Ji-Elle","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Mirissa-Plage_(3).jpg"],["mirissa-w2","Abishek Palraj","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Mirissa_beach,_Srilanka.jpg"],["mirissa-w3","Thedani Karasnagoda","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Mirissa_sea_1.jpg"]],"unawatuna":[["unawatuna-w1","Bernard Gagnon","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Unawatuna.jpg"],["unawatuna-w2","Kondephy","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Unawatuna_Beach.jpg"],["unawatuna-w3","Hirushini Dematagoda","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Jungle_Beach,_Unawatuna,_Sri_Lanka.jpg"]],"hikkaduwa":[["hikkaduwa-w1","Dinusha Chathuranga","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Hikkaduwa_beach_beauty.jpg"],["hikkaduwa-w2","Rovin Shanila","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Hikkaduwa_Beach_Waves.jpg"]],"yala":[["yala-w1","Adbar","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Patanangala_Rock_Yala_National_Park.jpg"],["yala-w2","Byrdyak","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Buffalo_in_dirt_in_Yala_National_Park.jpg"]],"wilpattu":[["wilpattu-w1","Manelka Jayasundara","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Sambar_Deer_at_Wilpattu_National_Park.jpg"],["wilpattu-w2","Mithila Madawa","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Flying_Stork_Wilpattu_National_Park.jpg"],["wilpattu-w3","Jayani Jayasinghe","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Unique_Soil_in_Wilpattu_National_Park_-_Sri_Lanka.jpg"]],"minneriya":[["minneriya-w1","Eli Solidum","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Elephants_at_Minneriya_National_Park,_Sri_Lanka.jpg"],["minneriya-w2","Eli Solidum","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Elephants_of_Minneriya_National_Park,_Sri_Lanka.jpg"],["minneriya-w3","Asith costa","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Skyline_in_the_Minneriya_national_park.jpg"]],"kaudulla":[["kaudulla-w1","KR Chrutti","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Water_hole_at_Kaudulla_national_park,_Sri_Lanka.jpg"],["kaudulla-w2","Z thomas","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(39).jpg"],["kaudulla-w3","Z thomas","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(20).jpg"]],"udawalawe":[["udawalawe-w1","M.S Dulan De Silva","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Landscape_in_Udawalawe_National_Park,_Sri_Lanka.jpg"],["udawalawe-w2","Peter Addor","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Dead_Wood_in_the_Udawalawe_National_Park.jpg"],["udawalawe-w3","Ganiarachchi","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Udawalawe_National_park_Srilanka.jpg"]]};
+for (const d of DEST) { const e = EXTRA[d.id]; d.more = MORE[d.id] || []; Object.assign(d, e, CALM[d.id]); d.gallery = Array.from({ length: e.gallery }, (_, i) => d.id === 'weligama' ? 'weligama-3' : `${d.id}-${i + 2}`); }
+
+/* ---------- 3D: photographic globe, Sri Lanka terrain map, depth-mapped photo scenes ---------- */
+const SKYD = { zen: 0xf1e9d6, hor: 0xf8f2e4, sun: [.45, .78, .42], sunCol: 0xfff3d6 };
+const TL = new THREE.TextureLoader();
+const tex = (f, srgb, done) => { const t = TL.load('img/' + f, done); if (srgb) t.encoding = THREE.sRGBEncoding; t.anisotropy = 8; return t; };
+const mixc = (a, b, t) => _c.copy(a).lerp(b, clamp(t));
+
+function waterMesh(H, o, Q) {
+  const N = Q.mobile ? Math.round(o.n * .62) : o.n, g = new THREE.PlaneGeometry(o.size, o.size, N, N); g.rotateX(-Math.PI / 2);
+  const p = g.attributes.position, a = new Float32Array(p.count), hf = o.size / 2, wp = u => Math.sign(u) * (.22 * Math.abs(u) + .78 * Math.abs(u) ** 3) * hf;
+  for (let i = 0; i < p.count; i++) p.setXYZ(i, wp(p.getX(i) / hf), 0, wp(p.getZ(i) / hf));
+  for (let i = 0; i < p.count; i++) a[i] = -H(p.getX(i), p.getZ(i));
+  g.setAttribute('aDepth', new THREE.BufferAttribute(a, 1));
+  const m = new THREE.Mesh(g, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, fog: true,
+    uniforms: THREE.UniformsUtils.merge([THREE.UniformsLib.fog, { uTime: { value: 0 }, uShallow: { value: col(o.shallow) }, uDeep: { value: col(o.deep) }, uSky: { value: col(o.sky) } }]),
+    vertexShader: `attribute float aDepth; uniform float uTime; varying float vDepth; varying vec3 vW,vView;
+#include <fog_pars_vertex>
+void main(){ vec3 p=position; vDepth=aDepth; p.y+=(sin(p.x*.9+uTime*1.1)+sin(p.z*1.2+uTime*1.4+p.x*.4))*.008*smoothstep(0.,1.,aDepth);
+ vec4 w=modelMatrix*vec4(p,1.); vW=w.xyz; vView=cameraPosition-w.xyz; vec4 mvPosition=viewMatrix*w; gl_Position=projectionMatrix*mvPosition;
+#include <fog_vertex>
+}`,
+    fragmentShader: `uniform float uTime; uniform vec3 uShallow,uDeep,uSky; varying float vDepth; varying vec3 vW,vView;
+#include <fog_pars_fragment>
+void main(){ float d=vDepth; vec3 c=mix(uShallow,uDeep,smoothstep(0.,2.6,d));
+ float f=sin(d*14.-uTime*1.4+vW.x*1.3+sin(vW.z*.9)*2.)*.5+.5; float foam=(1.-smoothstep(0.,.22,d))*(.35+.65*f)*.55;
+ float sp=pow(max(0.,sin(vW.x*1.7+vW.z*.9+uTime*1.2)*sin(vW.z*2.3-vW.x*1.1-uTime)*sin(vW.x*.37+vW.z*.53+uTime*.4)),6.)*.05;
+ float fr=pow(1.-max(dot(normalize(vView),vec3(0.,1.,0.)),0.),3.); c=mix(c,uSky,fr*.45)+sp; c=mix(c,vec3(1.),clamp(foam,0.,1.));
+ gl_FragColor=vec4(c,mix(.72,.97,smoothstep(0.,1.3,d)+foam));
+#include <encodings_fragment>
+#include <fog_fragment>
+}` })); m.renderOrder = 2; return m;
+}
+
+/* ----- globe (hero, after the reference: the globe sits in the word as its O) ----- */
+const D2R = Math.PI / 180;
+const ll2v = (lat, lon, r = 1) => { const phi = (90 - lat) * D2R, th = (lon + 180) * D2R; return new THREE.Vector3(-r * Math.sin(phi) * Math.cos(th), r * Math.cos(phi), r * Math.sin(phi) * Math.sin(th)); };
+function buildGlobe(Q) {
+  const scene = new THREE.Scene(), r = mulberry32(5), globe = new THREE.Group(); scene.add(globe);
+  const map = tex('earth.jpg', true);
+  const earth = new THREE.Mesh(new THREE.SphereGeometry(1, 96, 64), new THREE.MeshPhongMaterial({ map, specularMap: tex('earth-spec.jpg'), normalMap: tex('earth-normal.jpg'), normalScale: new THREE.Vector2(.9, .9), specular: col(0x4a8a6a), shininess: 26, emissiveMap: map, emissive: 0xffffff, emissiveIntensity: .1 })); globe.add(earth);
+  // Sri Lanka as a crisp vector patch so it survives the zoom
+  const ring = DATA.lk[0], pts = []; for (let i = 0; i < ring.length - 2; i += 2) pts.push(new THREE.Vector2(ring[i], ring[i + 1]));
+  const faces = THREE.ShapeUtils.triangulateShape(pts, []), pp = [];
+  for (const f of faces) for (const i of f) { const v = ll2v(pts[i].y, pts[i].x, 1.0015); pp.push(v.x, v.y, v.z); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.Float32BufferAttribute(pp, 3));
+  const patch = new THREE.Mesh(pg, new THREE.MeshBasicMaterial({ color: col(0xf47c6a), side: THREE.DoubleSide, transparent: true, opacity: 0 })); globe.add(patch);
+  const lk = ll2v(7.87, 80.75, 1.004), pulse = new THREE.Mesh(new THREE.RingGeometry(.72, 1, 48), new THREE.MeshBasicMaterial({ color: col(0xff8fa3), side: THREE.DoubleSide, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending }));
+  pulse.position.copy(lk); pulse.lookAt(lk.clone().multiplyScalar(2)); globe.add(pulse);
+  const cl = new THREE.Mesh(new THREE.SphereGeometry(1.012, 64, 48), new THREE.MeshLambertMaterial({ map: tex('earth-clouds.png', true), transparent: true, opacity: .85, depthWrite: false })); globe.add(cl);
+  const glow = (rad, side, expr) => new THREE.Mesh(new THREE.SphereGeometry(rad, 48, 32), new THREE.ShaderMaterial({ side, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: 'varying vec3 vN; void main(){ vN=normalize(normalMatrix*normal); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: `varying vec3 vN; void main(){ float i=${expr}; gl_FragColor=vec4(.5,.8,.95,1.)*i; }` }));
+  const halo = glow(1.22, THREE.BackSide, 'pow(clamp(abs(vN.z)*1.75,0.,1.),3.)*.9'), rim = glow(1.004, THREE.FrontSide, 'pow(1.-clamp(vN.z,0.,1.),3.)*.7');
+  const fx = new THREE.Group(); fx.add(halo, rim); scene.add(fx);
+  scene.add(new THREE.AmbientLight(0xffffff, .5)); const dl = new THREE.DirectionalLight(0xfff6e6, 1.05); dl.position.set(-2.4, 2.2, 3.2); scene.add(dl);
+  const N = Q.mobile ? 140 : 320, sp = new Float32Array(N * 3); for (let i = 0; i < N; i++) { const v = new THREE.Vector3(r() - .5, r() - .5, r() - .5).normalize().multiplyScalar(2.2 + r() * 6); sp[i * 3] = v.x; sp[i * 3 + 1] = v.y; sp[i * 3 + 2] = v.z - 2; }
+  const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3));
+  const stars = new THREE.Points(sg, new THREE.PointsMaterial({ color: 0xbfb294, size: .035, transparent: true, opacity: .75, depthWrite: false })); scene.add(stars);
+  return { scene, kind: 'globe', fov: 35, near: .02, far: 60,
+    update(t, s) { const p = s.p, k = ease(clamp(p / .24)), e = 1 - Math.pow(1 - s.entrance, 3);
+      const lon = lerp(18, 80.75, k), lat = lerp(14, 7.87, k);
+      globe.rotation.y = -(90 + lon) * D2R + Math.sin(t * .25) * .07 * (1 - k) + Math.sin(t * .3) * .025 - (1 - e) * 1.9; globe.rotation.x = lat * D2R;
+      const sh = smooth(.2, .3, p) * (1 - smooth(.6, .68, p)), zk = ease(clamp((p - .62) / .17));
+      const dist = 1 + (s.dist - 1) * Math.pow(.034, zk), ww = 2 * s.dist * Math.tan(17.5 * D2R) * s.aspect, wh = 2 * s.dist * Math.tan(17.5 * D2R);
+      const gx = s.aspect > 1.05 ? -ww * .2 * sh : 0, gy = s.aspect > 1.05 ? 0 : wh * .08 * sh; globe.position.set(gx, gy, 0); fx.position.copy(globe.position); globe.scale.setScalar(lerp(.1, 1, e)); fx.scale.copy(globe.scale);
+      patch.material.opacity = smooth(.12, .22, p) * (.78 + .22 * Math.sin(t * 3)); const q = (t * .7) % 1; pulse.scale.setScalar(.022 + q * .05); pulse.material.opacity = smooth(.12, .22, p) * (1 - q) * (1 - zk);
+      cl.rotation.y = t * .012; cl.material.opacity = .85 * (1 - zk * .7); stars.rotation.y = t * .01; stars.material.opacity = .75 * (1 - zk);
+      s.camera.position.set(0, 0, dist); s.camera.lookAt(0, 0, 0); } };
+}
+
+/* ----- Sri Lanka 3D map: real coastline, raised highlands ----- */
+const MAP_S = 4.2, MAP_C = [7.87, 80.75];
+const ll2xz = (lat, lon) => [(lon - MAP_C[1]) * MAP_S, -(lat - MAP_C[0]) * MAP_S];
+function lkSigned(lon, lat) { let md = 1e9, inside = false;
+  for (const R of DATA.lk) { let inn = false; for (let i = 0, n = R.length - 2; i < n; i += 2) { const x1 = R[i], y1 = R[i + 1], x2 = R[i + 2], y2 = R[i + 3];
+      if ((y1 > lat) !== (y2 > lat) && lon < (x2 - x1) * (lat - y1) / (y2 - y1) + x1) inn = !inn;
+      const dx = x2 - x1, dy = y2 - y1, tt = clamp(((lon - x1) * dx + (lat - y1) * dy) / (dx * dx + dy * dy || 1e-9)), ex = lon - x1 - tt * dx, ey = lat - y1 - tt * dy, d = ex * ex + ey * ey; if (d < md) md = d; }
+    if (inn) inside = true; }
+  md = Math.sqrt(md); return inside ? md : -md; }
+function buildIsland(Q) {
+  const sky = SKYD, scene = new THREE.Scene(); scene.fog = new THREE.Fog(sky.hor, 60, 190);
+  const sun = new THREE.Vector3(...sky.sun).normalize();
+  const dome = new THREE.Mesh(new THREE.SphereGeometry(900, 24, 12), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: { uZen: { value: col(sky.zen) }, uHor: { value: col(sky.hor) } },
+    vertexShader: 'varying vec3 vDir; void main(){ vDir=position; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: 'uniform vec3 uZen,uHor; varying vec3 vDir; void main(){ vec3 d=normalize(vDir); gl_FragColor=vec4(mix(uHor,uZen,pow(max(d.y,0.),.5)),1.);\n#include <encodings_fragment>\n}' })); scene.add(dome);
+  scene.add(new THREE.HemisphereLight(col(0xcfeaff), col(0x6f7a55), .75));
+  const dl = new THREE.DirectionalLight(col(sky.sunCol), 1.15); dl.position.copy(sun).multiplyScalar(70);
+  if (Q.shadows) { dl.castShadow = true; dl.shadow.mapSize.set(2048, 2048); const c = dl.shadow.camera; c.left = c.bottom = -14; c.right = c.top = 14; c.near = 5; c.far = 180; dl.shadow.bias = -.0008; dl.shadow.normalBias = .04; } scene.add(dl);
+  const noise = Noise(3), ga = (lat, lon, la, lo, sa, so) => Math.exp(-(((lat - la) / sa) ** 2 + ((lon - lo) / so) ** 2));
+  const Hll = (lon, lat) => { const sd = lkSigned(lon, lat); if (sd < 0) return Math.max(sd * 1.7, -.6);
+    const hl = 1.5 * ga(lat, lon, 6.95, 80.78, .3, .25) + .85 * ga(lat, lon, 7.42, 80.82, .17, .14) + .55 * ga(lat, lon, 6.7, 80.45, .2, .2) + .4 * ga(lat, lon, 6.42, 80.62, .1, .22) + .22 * ga(lat, lon, 7.75, 80.72, .1, .1);
+    const nn = noise(lon * 9, lat * 9, 4), rg = 1 - Math.abs(noise(lon * 14 + 5, lat * 14, 3) * 2 - 1); return Math.min(sd * 2.4, .06) + hl * (.45 + .6 * nn + .5 * rg * rg) + .05 * nn * smooth(.02, .3, sd); };
+  const K = { sand: new THREE.Color(1.5, 1.4, 1.1), sea: new THREE.Color(1.05, 1.5, 1.5), g1: col(0x4f9a45), g2: col(0x2c6f38), dry: col(0x8a9f52), hi: col(0x1f5a33), tea: col(0x7aa860), paddy: col(0x86b85a) };
+  const N = Q.mobile ? 150 : 250, tw = 2.9 * MAP_S, th = 4.6 * MAP_S, ox = 0, oz = -(7.86 - MAP_C[0]) * MAP_S;
+  const g = new THREE.PlaneGeometry(tw, th, N, Math.round(N * th / tw)); g.rotateX(-Math.PI / 2); const P = g.attributes.position, cl = new Float32Array(P.count * 3), hs = new Map();
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i) + ox, z = P.getZ(i) + oz, lon = x / MAP_S + MAP_C[1], lat = -z / MAP_S + MAP_C[0], h = Hll(lon, lat); P.setY(i, h);
+    let c; if (h < 0) c = K.sea; else if (h < .035) c = K.sand; else { const n = noise(x * 1.6, z * 1.6, 4), n2 = noise(x * 7, z * 7, 2);
+      mixc(K.g1, K.g2, n * 1.5 - .25); _c.lerp(K.paddy, smooth(.6, .8, n2) * (1 - smooth(.1, .3, h)) * .5); _c.lerp(K.dry, clamp(smooth(7.5, 8.5, lat) * .8 + smooth(81.0, 81.7, lon) * .7) * .8); _c.lerp(K.hi, smooth(.25, .8, h)); _c.lerp(K.tea, smooth(1.0, 1.5, h) * .7); _c.multiplyScalar(.88 + n2 * .24); c = _c; }
+    if (h >= .035) c = _c.setRGB(1, 1, 1).multiplyScalar(1.05 + smooth(.3, 1.2, h) * .25); cl[i * 3] = c.r; cl[i * 3 + 1] = c.g; cl[i * 3 + 2] = c.b; }
+  g.setAttribute('color', new THREE.BufferAttribute(cl, 3)); g.computeVertexNormals();
+  const land = new THREE.Mesh(g, new THREE.MeshLambertMaterial({ vertexColors: true, map: tex('island.jpg', true) })); land.position.set(ox, 0, oz); land.castShadow = land.receiveShadow = true; scene.add(land);
+  const Hxz = (x, z) => { const k = Math.round(x * 40) + '_' + Math.round(z * 40); let v = hs.get(k); if (v === undefined) { v = Hll(x / MAP_S + MAP_C[1], -z / MAP_S + MAP_C[0]); hs.set(k, v); } return v; };
+  const water = waterMesh((x, z) => { const lon = x / MAP_S + MAP_C[1], lat = -z / MAP_S + MAP_C[0]; if (Math.abs(lon - 80.75) > 2.2 || Math.abs(lat - 7.86) > 3) return -3; return Math.min(-.02, lkSigned(lon, lat) * 9); },
+    { size: 420, n: 190, shallow: 0xdcf5f0, deep: 0xa3d5dc, sky: sky.hor }, Q); scene.add(water);
+  const pins = new THREE.Group(); scene.add(pins); const pos = {};
+  for (const d of DEST) { const [x, z] = ll2xz(d.lat, d.lon), y = Math.max(Hxz(x, z), 0) + .02; pos[d.id] = new THREE.Vector3(x, y + .55, z);
+    const c = new THREE.Color(CAT_COLOR[d.cat]).convertSRGBToLinear(), gp = new THREE.Group();
+    const beam = new THREE.Mesh(new THREE.CylinderGeometry(.014, .014, .5, 6), new THREE.MeshBasicMaterial({ color: c })); beam.position.y = .25;
+    const head = new THREE.Mesh(new THREE.SphereGeometry(.08, 14, 10), new THREE.MeshBasicMaterial({ color: c })); head.position.y = .55;
+    const halo = new THREE.Mesh(new THREE.RingGeometry(.1, .15, 24), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: .7, side: THREE.DoubleSide, depthWrite: false })); halo.rotation.x = -Math.PI / 2; halo.position.y = .03;
+    gp.add(beam, head, halo); gp.position.set(x, y, z); gp.userData = { id: d.id, halo, head }; pins.add(gp); }
+  const HD = innerWidth < innerHeight ? 50 : 31;
+  return { scene, kind: 'island', fov: 34, near: .3, far: 1200, pos, pins,
+    rig: { t: [0, .3, .2], dist: HD, az: 0, el: .98, minEl: .32, maxEl: 1.5, minDist: 9, maxDist: 62 },
+    home: { t: [0, .3, .2], dist: HD, az: 0, el: .98 },
+    update(t, s) { water.material.uniforms.uTime.value = t;
+      for (const gp of pins.children) { const on = s.visible ? s.visible(gp.userData.id) : true, sel = s.selected === gp.userData.id; gp.visible = on; const q = (t * .6 + gp.position.x) % 1; gp.userData.halo.scale.setScalar(1 + q * (sel ? 3.2 : 1.6)); gp.userData.halo.material.opacity = .8 * (1 - q); gp.userData.head.scale.setScalar(sel ? 1.7 : 1); } } };
+}
+
+/* ----- photo scenes: each image is pushed into real geometry by its depth map, so the camera can move through it ----- */
+const PHOTO_D0 = 5, PHOTO_FOV = 38, PHOTO_DEPTH = .62;
+let _dot;
+function dotTex() { if (_dot) return _dot; const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'), g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.4, 'rgba(255,255,255,.35)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return _dot = new THREE.CanvasTexture(c); }
+function buildPhoto(id, Q) {
+  const A = 1527 / 789, scene = new THREE.Scene(); let ready = 0, fade = 0;
+  const u = { uMap: { value: tex(id + '.jpg', false, () => ready++) }, uDepthMap: { value: tex(id + '-d.jpg', false, () => ready++) }, uDepth: { value: PHOTO_DEPTH }, uFade: { value: 0 }, uTime: { value: 0 } };
+  u.uMap.value.minFilter = THREE.LinearFilter; u.uMap.value.generateMipmaps = false;
+  const seg = Q.mobile ? 150 : 260, mesh = new THREE.Mesh(new THREE.PlaneGeometry(A, 1, seg, Math.round(seg / A)), new THREE.ShaderMaterial({ uniforms: u, transparent: true,
+    vertexShader: 'uniform sampler2D uDepthMap; uniform float uDepth; varying vec2 vUv; varying float vD; void main(){ vUv=uv; vD=texture2D(uDepthMap,uv).r; vec3 p=position; p.z+=vD*uDepth; gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.); }',
+    fragmentShader: `uniform sampler2D uMap; uniform float uFade,uTime; varying vec2 vUv; varying float vD;
+void main(){ vec3 c=texture2D(uMap,vUv).rgb; vec2 q=vUv-.5; float v=smoothstep(.95,.35,length(q)); c*=mix(.72,1.,v);
+ c+=vec3(1.,.93,.8)*.05*(1.-vD)*(.6+.4*sin(uTime*.4+vUv.x*5.)); c=mix(vec3(dot(c,vec3(.299,.587,.114))),c,1.08); gl_FragColor=vec4(c,uFade); }` }));
+  scene.add(mesh);
+  const n = Q.mobile ? 26 : 60, pp = new Float32Array(n * 3), r = mulberry32(id.length * 31 + 7); for (let i = 0; i < n; i++) { pp[i * 3] = (r() - .5) * 5; pp[i * 3 + 1] = (r() - .5) * 3; pp[i * 3 + 2] = 1.2 + r() * 2.4; }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(pp, 3));
+  const motes = new THREE.Points(pg, new THREE.PointsMaterial({ map: dotTex(), size: .045, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, color: 0xfff1cf })); scene.add(motes);
+  const rig = { t: [0, 0, PHOTO_DEPTH * .5], dist: PHOTO_D0, az: 0, el: 0, minEl: -.13, maxEl: .13, minAz: -.3, maxAz: .3, minDist: PHOTO_D0 * .6, maxDist: PHOTO_D0 };
+  return { scene, kind: 'photo', fov: PHOTO_FOV, near: .1, far: 50, rig, home: { ...rig, t: [...rig.t] },
+    update(t, s) { const vh = 2 * (PHOTO_D0 + PHOTO_DEPTH * .5) * Math.tan(PHOTO_FOV / 2 * D2R), sc = Math.max(vh, vh * s.aspect / A) * 1.06; mesh.scale.set(sc, sc, 1); mesh.position.x = (s.pan || 0) * Math.max(0, (sc * A - vh * s.aspect) / 2 - .25);
+      if (ready >= 2) fade = Math.min(1, fade + s.dt * 2.2); u.uFade.value = fade; u.uTime.value = t; motes.material.opacity = .5 * fade; motes.rotation.y = Math.sin(t * .07) * .12; motes.position.y = Math.sin(t * .11) * .15; } };
+}
+
+/* ---------- engine + interface (pages: home, journey, map, destinations, planner, and one page per destination) ---------- */
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const small = () => innerWidth < 820;
+const Q = { mobile: small() || matchMedia('(pointer: coarse)').matches, shadows: true };
+if (Q.mobile) Q.shadows = false;
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const PAGES = ['home', 'journey', 'map', 'destinations', 'planner'];
+const TITLES = { home: 'Travel Surf Lanka', journey: 'Journey', map: '3D map', destinations: 'Destinations', planner: 'Trip planner' };
+const st = { favs: new Set(store.get('tsl-favs', [])), trip: new Set(store.get('tsl-trip', [])), filter: 'all', mapFilter: 'all', query: '', hover: null, tapped: null, page: null, dest: null, prev: 'destinations', pending: null, entering: null, enterT: 0, intro: 0, mouse: { x: 0, y: 0 }, fade: 1, railIdx: -1, sy: {} };
+const match = (d, f) => f === 'all' || (f === 'saved' ? st.favs.has(d.id) : d.tags.includes(f));
+const sname = d => d.short || d.name;
+const thumbImg = d => `<img data-thumb="${d.id}" src="img/${d.id}-t.jpg" alt="${esc(sname(d))}" loading="lazy">`;
+const heart = d => `<button class="heart${st.favs.has(d.id) ? ' on' : ''}" data-fav="${d.id}" aria-pressed="${st.favs.has(d.id)}" aria-label="Save ${esc(sname(d))} to favourites"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.300 2.800 4.500 6.500 4.500c2 0 3.500 1 5.500 3 2-2 3.500-3 5.500-3 3.700 0 5.600 3.800 4.100 7.200C19.500 16.400 12 21 12 21z"/></svg></button>`;
+const waLink = text => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`;
+const hav = (a, b) => { const R = 6371, dl = (b.lat - a.lat) * D2R, dn = (b.lon - a.lon) * D2R, h = Math.sin(dl / 2) ** 2 + Math.cos(a.lat * D2R) * Math.cos(b.lat * D2R) * Math.sin(dn / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)); };
+
+/* ----- static interface ----- */
+function buildUI() {
+  $('#rail').innerHTML = DEST.map((d, i) => `<li><button data-open="${d.id}" data-i="${i}"><span>${esc(sname(d))}</span><i></i></button></li>`).join('');
+  for (const el of $$('[data-chips]')) el.innerHTML = el.dataset.chips.split(',').map(id => { const d = BY_ID[id]; return `<a class="pcard" href="#${id}">${thumbImg(d)}<span><b>${esc(sname(d))}</b><small>${esc(d.tagline)}</small></span></a>`; }).join('');
+  const chips = (cur, attr, extra = []) => CATS.concat(extra).map(([k, l]) => `<button class="chip${k === cur ? ' on' : ''}" ${attr}="${k}" aria-pressed="${k === cur}">${l}</button>`).join('');
+  $('#mapFilters').innerHTML = chips('all', 'data-mapfilter'); $('#exFilters').innerHTML = chips('all', 'data-filter', [['saved', 'Saved']]);
+  $('#markers').innerHTML = DEST.map(d => `<button class="mk" data-mk="${d.id}" style="--c:${CAT_COLOR[d.cat]}" aria-label="${esc(d.name)}. ${esc(d.tagline)}"><i></i><span class="tip">${thumbImg(d)}<span><em style="color:${CAT_COLOR[d.cat]}">${CAT_LABEL[d.cat]}</em><b>${esc(sname(d))}</b><small>${esc(d.tagline)}</small><u>Click to fly in</u></span></span></button>`).join('');
+  $('#wa').href = waLink('Hello Travel Surf Lanka, I would like help planning a trip to Sri Lanka.');
+  for (const c of $$('.chapter')) c.style.setProperty('--ph', `url(img/${c.dataset.scene}.jpg)`);
+  setTimeout(() => { for (const id of ['sigiriya', ...$$('.chapter').map(c => c.dataset.scene)]) { new Image().src = `img/${id}.jpg`; new Image().src = `img/${id}-d.jpg`; } }, 2500);
+  renderGrid(); renderMapList(); renderPlanner(); renderFavCount();
+}
+function renderGrid() { const q = st.query.trim().toLowerCase();
+  const list = DEST.filter(d => match(d, st.filter) && (!q || [d.name, d.region, d.tagline, d.desc, d.heritage, d.idea, ...d.day.flat(), ...d.know.flat(), ...d.attractions, ...d.activities, CAT_LABEL[d.cat]].join(' ').toLowerCase().includes(q)));
+  $('#grid').innerHTML = list.map(d => `<article class="card" data-tilt><a class="card-in" href="#${d.id}">${thumbImg(d)}<div class="card-b"><p class="eyebrow" style="color:${CAT_COLOR[d.cat]}">${CAT_LABEL[d.cat]}</p><h3>${esc(d.name)}</h3><p>${esc(d.tagline)}</p><p class="meta">${esc(d.region)}</p><span class="go">Explore destination</span></div></a>${heart(d)}</article>`).join('')
+    || `<p class="empty">No destinations match ${q ? `“${esc(st.query)}”` : 'this filter'}. Clear the search or pick another category.</p>`;
+  $('#exCount').textContent = `${list.length} of ${DEST.length} destinations`; }
+function renderMapList() { const list = DEST.filter(d => match(d, st.mapFilter));
+  $('#mapList').innerHTML = list.map(d => `<li><button data-enter="${d.id}" data-hover="${d.id}"><i style="background:${CAT_COLOR[d.cat]}"></i>${esc(sname(d))}</button></li>`).join('');
+  for (const m of $$('.mk')) m.hidden = !match(BY_ID[m.dataset.mk], st.mapFilter); }
+function markHover() { const id = st.hover || st.tapped; for (const m of $$('.mk')) m.classList.toggle('on', m.dataset.mk === id); for (const b of $$('#mapList button')) b.classList.toggle('on', b.dataset.enter === id); }
+function renderFavCount() { $('#favCount').textContent = st.favs.size; $('#favBtn').classList.toggle('has', st.favs.size > 0); }
+
+/* ----- trip planner ----- */
+let planText = '';
+function renderPlanner() {
+  $('#tripPick').innerHTML = DEST.map(d => `<button class="chip${st.trip.has(d.id) ? ' on' : ''}" data-trip="${d.id}" aria-pressed="${st.trip.has(d.id)}"><i style="background:${CAT_COLOR[d.cat]}"></i>${esc(sname(d))}</button>`).join('');
+  const sel = ROUTE.filter(id => st.trip.has(id)).map(id => BY_ID[id]), out = $('#plan'), days = clamp(parseInt($('#days').value, 10) || 10, 2, 30);
+  if (!sel.length) { out.innerHTML = '<p class="muted">Choose the places you want to visit and the route appears here, ordered as a loop from the airport. Your stops also light up on the island behind.</p>'; planText = ''; $('#planActions').hidden = true; return; }
+  const nights = sel.map(d => d.nights), base = nights.reduce((a, b) => a + b, 0); let extra = Math.floor(days - base), i = 0; const beaches = sel.map((d, k) => d.cat === 'beach' ? k : -1).filter(k => k >= 0);
+  while (extra > 0 && i < beaches.length * 2) { nights[beaches[i++ % beaches.length]]++; extra--; }
+  let day = 1, prev = { lat: 7.1808, lon: 79.8841 }, html = '', txt = `Trip plan: ${days} days in Sri Lanka\n`, km = 0;
+  sel.forEach((d, k) => { const dist = Math.round(hav(prev, d) * 1.35 / 5) * 5, hrs = dist / 38, n = nights[k], from = Math.floor(day), to = Math.floor(day + Math.max(n, .5) - .01);
+    const when = n < 1 ? `Day ${from}, half-day stop` : from === to ? `Day ${from}` : `Days ${from} to ${to}`; km += dist;
+    html += `<li style="--i:${k}"><div class="pday">${when}</div><div><h4><a href="#${d.id}">${esc(d.name)}</a></h4><p class="meta">About ${dist} km, ${hrs < 1 ? 'under 1 hour' : `${hrs.toFixed(1)} hours`} by road from ${k ? esc(sname(sel[k - 1])) : 'the airport'}${n >= 1 ? ` · ${n} night${n > 1 ? 's' : ''}` : ''}</p><p>${esc(d.activities.slice(0, 2).join(' · '))}</p></div></li>`;
+    txt += `${when}: ${d.name}${n >= 1 ? ` (${n} night${n > 1 ? 's' : ''})` : ''}\n`; day += n; prev = d; });
+  const used = Math.ceil(day - 1), note = used > days ? `<p class="warn">These stops need about ${used} days. Add days or drop a stop to keep the pace comfortable.</p>` : used < days ? `<p class="muted">${days - used} spare day${days - used > 1 ? 's' : ''} left for the hill country, the Cultural Triangle or extra beach time.</p>` : '';
+  out.innerHTML = `<ol class="plan">${html}</ol>${note}<p class="muted fine">Distances and drive times are estimates from straight-line distance; real roads vary. Total about ${km} km before the return to the airport.</p>`;
+  planText = txt + 'Please send me a quote and availability.'; $('#planActions').hidden = false; $('#planWa').href = waLink(planText); }
+
+/* ----- destination sub page ----- */
+let io;
+function renderDest(d) { const i = DEST.indexOf(d), pv = DEST[(i + DEST.length - 1) % DEST.length], nx = DEST[(i + 1) % DEST.length];
+  const near = DEST.filter(o => o !== d).map(o => [hav(d, o), o]).sort((a, b) => a[0] - b[0]).slice(0, 3);
+  const back = st.prev === 'map' ? ['#map', '3D map'] : st.prev === 'journey' ? ['#journey', 'Journey'] : st.prev === 'planner' ? ['#planner', 'Trip planner'] : ['#destinations', 'All destinations'];
+  $('#dest').innerHTML = `
+  <section class="d-hero"><div class="d-head">
+    <a class="btn light sm" href="${back[0]}">← ${back[1]}</a>
+    <p class="eyebrow" style="color:${CAT_COLOR[d.cat]}">${String(i + 1).padStart(2, '0')} / ${DEST.length} · ${CAT_LABEL[d.cat]} · ${esc(d.region)}</p>
+    <h1>${esc(d.name)}</h1><p class="lead">${esc(d.tagline)}</p>
+    <ul class="d-facts">${d.facts.map(([l, v], k) => `<li style="--i:${k}"><b>${esc(v)}</b><span>${esc(l)}</span></li>`).join('')}</ul>
+    <div class="row fw"><a class="btn coral" href="${waLink(`Hello Travel Surf Lanka, I would like to enquire about ${d.name}.`)}" target="_blank" rel="noopener">Enquire on WhatsApp</a><button class="btn ghost" data-trip="${d.id}" aria-pressed="${st.trip.has(d.id)}">${st.trip.has(d.id) ? 'In your trip ✓' : 'Add to trip'}</button>${heart(d)}</div>
+    <p class="scrollhint">Scroll to go deeper · drag to look around</p>
+  </div></section>
+  <div class="d-body">
+    <section class="rv idea"><p class="eyebrow">The feeling</p><p class="idea-t">${esc(d.idea)}</p></section>
+    <section class="glass rv d-two"><div><p class="eyebrow">Overview</p><h2>What ${esc(sname(d))} is like</h2><p>${esc(d.desc)}</p></div>
+      <dl><div><dt>Best time</dt><dd>${esc(d.best)}</dd></div><div><dt>Suggested stay</dt><dd>${d.nights < 1 ? 'Half a day' : d.nights + (d.nights > 1 ? ' nights' : ' night')}</dd></div><div><dt>Coordinates</dt><dd>${d.lat.toFixed(4)}°N, ${d.lon.toFixed(4)}°E</dd></div></dl></section>
+    <section class="glass rv"><p class="eyebrow">Heritage and history</p><h2>The story of this place</h2><p>${esc(d.heritage)}</p>
+      <ol class="tl">${d.timeline.map(([y, t], k) => `<li style="--i:${k}"><b>${esc(y)}</b><span>${esc(t)}</span></li>`).join('')}</ol></section>
+    <section class="rv"><p class="eyebrow pad">A slow day here</p><div class="day3">${d.day.map(([h, t], k) => `<article class="glass" data-tilt style="--i:${k}"><b>${esc(h)}</b><p>${esc(t)}</p></article>`).join('')}</div></section>
+    <section class="rv"><p class="eyebrow pad">Why go</p><div class="why">${d.why.map(([h, t], k) => `<article class="glass" data-tilt style="--i:${k}"><span>${k + 1}</span><h3>${esc(h)}</h3><p>${esc(t)}</p></article>`).join('')}</div></section>
+    <section class="glass rv d-two"><div><p class="eyebrow">See</p><h2>Main attractions</h2><ul class="ticks">${d.attractions.map(a => `<li>${esc(a)}</li>`).join('')}</ul></div><div><p class="eyebrow">Do</p><h2>Activities</h2><ul class="ticks">${d.activities.map(a => `<li>${esc(a)}</li>`).join('')}</ul></div></section>
+    <section class="glass rv"><p class="eyebrow">Good to know</p><h2>Before you go</h2><dl class="know">${d.know.map(([h, t]) => `<div><dt>${esc(h)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl></section>
+    ${d.gallery.length || d.more.length ? `<section class="rv"><p class="eyebrow pad">Gallery</p><div class="gal">${[d.id, ...d.gallery, ...d.more.map(m => m[0])].map((g, k) => `<figure data-tilt style="--i:${k}"><img src="img/${g}${k ? '' : '-t'}.jpg" alt="${esc(sname(d))} photo ${k + 1}" loading="lazy"></figure>`).join('')}</div>${d.more.length ? `<p class="gal-c">Additional photos via Wikimedia Commons: ${d.more.map(m => `<a href="${esc(m[3])}" target="_blank" rel="noopener">${esc(m[1])}</a> (${esc(m[2])})`).join(' · ')}</p>` : ''}</section>` : ''}
+    <section class="rv"><p class="eyebrow pad">Nearby</p><div class="near">${near.map(([km, o]) => `<a class="pcard" href="#${o.id}">${thumbImg(o)}<span><b>${esc(sname(o))}</b><small>About ${Math.round(km * 1.35 / 5) * 5} km by road · ${esc(o.tagline)}</small></span></a>`).join('')}</div></section>
+    <nav class="pn glass rv"><a href="#${pv.id}">← ${esc(sname(pv))}</a><a href="#map">See on the 3D map</a><a href="#${nx.id}">${esc(sname(nx))} →</a></nav>
+    <p class="muted fine pad">History and figures summarised from Wikipedia; practical details from travel guides and operators, checked November 2026. Seasons, hours and access change, so confirm before you travel.</p>
+  </div>`;
+  observe(); }
+function observe() { const els = $$('.rv'); if (reduce || !('IntersectionObserver' in window)) return els.forEach(e => e.classList.add('in'));
+  if (!io) io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(e => { if (!e.classList.contains('in')) io.observe(e); }); }
+
+/* ----- routing ----- */
+function parse() { const h = location.hash.slice(1); if (BY_ID[h]) return { page: 'dest', dest: h }; return { page: PAGES.includes(h) ? h : 'home', dest: null }; }
+function route() { const n = parse(); if (n.page === st.page && n.dest === st.dest) return; st.pending = n; }
+function apply(n) { if (st.page) { st.sy[st.page] = scrollY; if (st.page !== 'dest') st.prev = st.page; }
+  const from = st.page; st.page = n.page; st.dest = n.dest; st.hover = st.tapped = null; st.intro = 1; st.railIdx = -1;
+  document.body.dataset.page = n.page; document.body.classList.remove('menu', 'entering');
+  for (const a of $$('#navLinks a')) a.classList.toggle('on', a.getAttribute('href') === '#' + n.page);
+  if (n.page === 'dest') { renderDest(BY_ID[n.dest]); document.title = `${BY_ID[n.dest].name} · Travel Surf Lanka`; } else document.title = n.page === 'home' ? TITLES.home : `${TITLES[n.page]} · Travel Surf Lanka`;
+  $('#bg').style.backgroundImage = !gl3d && n.page === 'dest' ? `url(img/${n.dest}.jpg)` : '';
+  const isl = cache.get('island'); if (isl) { isl.fly = null; Object.assign(isl.rig, { ...isl.home, t: [...isl.home.t] }); }
+  document.documentElement.style.scrollBehavior = 'auto'; measure(); scrollTo(0, from === 'dest' && n.page !== 'dest' ? st.sy[n.page] || 0 : 0); observe(); markHover(); }
+function enterDest(id) { if (st.entering) return; const S = cache.get('island');
+  if (gl3d && S && st.page === 'map' && !reduce) { const p = S.pos[id]; S.fly = { t: [p.x, .1, p.z], dist: 2.4, el: .5 }; st.entering = id; st.enterT = 0; document.body.classList.add('entering'); setTimeout(() => { st.entering = null; st.fade = 1; location.hash = id; }, 1250); }
+  else location.hash = id; }
+
+/* ----- 3D engine ----- */
+let renderer, camera, gl3d = false, active = null, activeKey = '', vw = 1, vh = 1, heroScroll = 1, segs = [], globeDist = 5.4;
+const cache = new Map(), lru = [], KEEP = new Set(['globe', 'island', 'sigiriya']);
+function dispose(S) { S.scene.traverse(o => { if (o.geometry) o.geometry.dispose(); const m = o.material; if (!m) return; if (m.uniforms) for (const k in m.uniforms) { const v = m.uniforms[k].value; if (v && v.isTexture) v.dispose(); } if (m.map && m.map !== _dot) m.map.dispose(); m.dispose(); }); }
+function getScene(key) { let S = cache.get(key);
+  if (!S) { S = key === 'globe' ? buildGlobe(Q) : key === 'island' ? buildIsland(Q) : buildPhoto(key, Q); cache.set(key, S); }
+  if (!KEEP.has(key)) { const i = lru.indexOf(key); if (i >= 0) lru.splice(i, 1); lru.push(key); while (lru.length > (Q.mobile ? 3 : 5)) { const k = lru.shift(); if (k !== activeKey) { dispose(cache.get(k)); cache.delete(k); } } }
+  return S; }
+function activate(key) { active = getScene(key); activeKey = key; camera.fov = active.fov; camera.near = active.near; camera.far = active.far; camera.updateProjectionMatrix();
+  if (active.kind === 'photo') Object.assign(active.rig, { ...active.home, t: [...active.home.t], pan: 0 }); }
+function applyRig(cam, r) { const ce = Math.cos(r.el); cam.position.set(r.t[0] + r.dist * ce * Math.sin(r.az), r.t[1] + r.dist * Math.sin(r.el), r.t[2] + r.dist * ce * Math.cos(r.az)); cam.lookAt(r.t[0], r.t[1], r.t[2]); }
+function measure() { vw = innerWidth; vh = innerHeight; const p = st.page;
+  if (p === 'home') { heroScroll = Math.max(1, $('#top').offsetHeight - vh); const G = .78 * heroScroll + vh / 2; segs = [{ key: 'globe', a: 0, b: G }, { key: 'sigiriya', a: G, b: 1e9, len: vh * 1.4 }]; }
+  else if (p === 'journey') { const ch = $$('.chapter'); segs = ch.map((c, i) => ({ key: c.dataset.scene, a: c.offsetTop, b: i === ch.length - 1 ? 1e9 : c.offsetTop + c.offsetHeight, len: c.offsetHeight })); }
+  else segs = [{ key: p === 'dest' ? st.dest : 'island', a: 0, b: 1e9 }];
+  const D = Math.min(.58 * vh, .42 * vw); globeDist = 1 / (Math.tan(17.5 * D2R) * (D / vh)); document.documentElement.style.setProperty('--gd', D + 'px');
+  if (gl3d) { renderer.setPixelRatio(Math.min(devicePixelRatio || 1, Q.mobile ? 1.5 : 2)); renderer.setSize(vw, vh, false); camera.aspect = vw / vh; camera.updateProjectionMatrix(); } }
+function init3D() { try { const cv = $('#gl'); renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: !Q.mobile, alpha: true, powerPreference: 'high-performance' });
+    if (!renderer.getContext()) throw 0; renderer.outputEncoding = THREE.sRGBEncoding; renderer.setClearColor(0x000000, 0); renderer.shadowMap.enabled = Q.shadows; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    camera = new THREE.PerspectiveCamera(35, 1, .1, 2000); gl3d = true;
+    cv.addEventListener('webglcontextlost', e => { e.preventDefault(); gl3d = false; document.body.classList.add('no3d'); });
+  } catch (e) { gl3d = false; document.body.classList.add('no3d'); } }
+
+/* ----- frame ----- */
+const drag = { on: false, x: 0, y: 0, pts: new Map(), pinch: 0 }, off = { x: 0, y: 0 }, _mv = new THREE.Vector3();
+let t0 = 0, last = 0;
+const veil = $('#veil'), shade = $('#shade'), hpA = $('.hp-a'), hpB = $('.hp-b'), hpD = $('.hp-d'), word = $('#heroWord'), markers = $('#markers');
+function frame(ms) { requestAnimationFrame(frame); if (!t0) t0 = ms; const dt = Math.min(.1, (ms - last) / 1000); last = ms; const t = ms / 1000 * (reduce ? .3 : 1);
+  if (st.pending) { st.fade = Math.min(1, st.fade + dt * 5); if (st.fade >= 1) { apply(st.pending); st.pending = null; } } else st.fade = Math.max(0, st.fade - dt * 1.5);
+  const page = st.page, y = scrollY, ref = y + vh / 2, p = clamp(y / heroScroll), ent = reduce ? 1 : clamp((ms - t0) / 2600);
+  const seg = segs.find(s => ref < s.b) || segs[segs.length - 1], key = seg.key;
+  if (page === 'home') { const e2 = reduce ? 1 : smooth(.45, 1, ent), a = (1 - smooth(.16, .23, p)) * e2, b = smooth(.25, .31, p) * (1 - smooth(.6, .66, p)), d = smooth(.82, .9, p);
+    word.style.opacity = a; word.style.transform = `translate(-50%,-50%) scale(${lerp(1.12, 1, e2) + p * .3})`; hpA.style.opacity = a; hpA.style.visibility = a > .01 ? 'visible' : 'hidden';
+    hpB.style.opacity = b; hpB.style.visibility = b > .01 ? 'visible' : 'hidden'; hpD.style.opacity = d; hpD.style.visibility = d > .01 ? 'visible' : 'hidden'; hpD.style.transform = `translateY(${(1 - d) * 30}px)`;
+    const idx = clamp(Math.floor((p - .29) / .3 * DEST.length), 0, DEST.length - 1);
+    if (idx !== st.railIdx) { st.railIdx = idx; const d2 = DEST[idx]; $$('#rail button').forEach((bn, i) => bn.classList.toggle('on', i === idx));
+      $('#railCard').innerHTML = `${thumbImg(d2)}<div><p class="eyebrow" style="color:${CAT_COLOR[d2.cat]}">${String(idx + 1).padStart(2, '0')} / ${DEST.length} · ${CAT_LABEL[d2.cat]}</p><h3>${esc(d2.name)}</h3><p>${esc(d2.tagline)}</p><a class="btn coral sm" href="#${d2.id}">Explore</a></div>`; } }
+  let v = 0; const i = segs.indexOf(seg), fd = vh * .3; if (i > 0) v = Math.max(v, 1 - (ref - seg.a) / fd); if (i < segs.length - 1) v = Math.max(v, 1 - (seg.b - ref) / fd);
+  if (st.entering) { st.enterT += dt; v = Math.max(v, smooth(.5, 1.2, st.enterT)); }
+  v = Math.max(clamp(v), st.fade); veil.style.opacity = v; veil.classList.toggle('coral', page === 'home' && !st.pending && (key === 'globe' || ref < seg.a + vh));
+  document.body.classList.toggle('scrolled', y > 30 && page !== 'home');
+  const docH = Math.max(1, document.documentElement.scrollHeight - vh), sq = clamp(y / docH);
+  shade.style.opacity = page === 'dest' ? smooth(0, .25, sq) * .62 : page === 'destinations' || page === 'planner' ? .7 : 0;
+  if (!gl3d) { if (page === 'map') place2D(); return; }
+  if (key !== activeKey) activate(key);
+  const S = active; let fx = 0, fy = 0;
+  if (S.kind === 'globe') S.update(t, { p, entrance: ent, dist: globeDist, aspect: vw / vh, camera });
+  else if (S.kind === 'island') { const r = S.rig;
+    S.update(t, { visible: id => page === 'planner' ? st.trip.has(id) : page === 'destinations' ? match(BY_ID[id], st.filter) : match(BY_ID[id], st.mapFilter), selected: st.entering || st.hover || st.tapped });
+    if (S.fly) { const k = 1 - Math.exp(-dt * 3.4), f = S.fly; for (let j = 0; j < 3; j++) r.t[j] = lerp(r.t[j], f.t[j], k); r.dist = lerp(r.dist, f.dist, k); r.el = lerp(r.el, f.el, k); if (f.az != null) r.az = lerp(r.az, f.az, k); if (!st.entering && Math.abs(r.dist - f.dist) < .05) S.fly = null; }
+    else if (page !== 'map' && !reduce) r.az += dt * .04;
+    applyRig(camera, r); if (page === 'map' && !st.entering) { if (small()) fy = .15; else fx = .17; } }
+  else { const r = S.rig; st.intro = Math.max(0, st.intro - dt / 1.9); const push = PHOTO_D0 * .1 * st.intro ** 3;
+    if (page === 'dest') { if (!drag.on) r.pan = lerp(r.pan || 0, Math.sin(t * .12) * .8, .01); S.update(t, { aspect: vw / vh, dt, pan: r.pan || 0 }); const sw = drag.on ? 0 : 1;
+      applyRig(camera, { t: r.t, dist: lerp(PHOTO_D0 * .9, PHOTO_D0 * .7, ease(sq)) + push, az: r.az + Math.sin(t * .32) * .06 * sw + st.mouse.x * .03, el: r.el + Math.sin(t * .21) * .02 * sw - st.mouse.y * .02 }); }
+    else { const q = clamp((ref - seg.a) / (seg.len || vh)), k = q * q * (3 - 2 * q); S.update(t, { aspect: vw / vh, dt, pan: lerp(.7, -.7, q) });
+      applyRig(camera, { t: r.t, dist: lerp(PHOTO_D0, PHOTO_D0 * .76, k), az: lerp(-.12, .12, k) + st.mouse.x * .06, el: -st.mouse.y * .04 }); } }
+  off.x = lerp(off.x, fx, 1 - Math.exp(-dt * 5)); off.y = lerp(off.y, fy, 1 - Math.exp(-dt * 5));
+  if (S.kind === 'island' && Math.abs(off.x) + Math.abs(off.y) > .002) camera.setViewOffset(vw, vh, -off.x * vw, off.y * vh, vw, vh); else if (camera.view) { camera.clearViewOffset(); off.x = off.y = 0; }
+  renderer.render(S.scene, camera);
+  if (page === 'map' && S.kind === 'island') for (const m of markers.children) { if (m.hidden) continue; _mv.copy(S.pos[m.dataset.mk]).project(camera); const x = (_mv.x * .5 + .5) * vw, yy = (-_mv.y * .5 + .5) * vh;
+    m.style.transform = `translate(${x.toFixed(1)}px,${yy.toFixed(1)}px)`; m.classList.toggle('flip', x > vw - 330); m.classList.toggle('up', yy > vh - 150); if (vw < 820) m.style.setProperty('--tx', (clamp(x - 119, 8, vw - 246) - x).toFixed(0) + 'px'); }
+}
+/* flat fallback map */
+function draw2D() { const c = $('#map2d'), x = c.getContext('2d'), W = c.width = 520, Hh = c.height = 860, X = lon => (lon - 79.45) / 2.6 * W, Y = lat => (9.95 - lat) / 4.3 * Hh;
+  x.clearRect(0, 0, W, Hh); for (const R of DATA.lk) { x.beginPath(); for (let i = 0; i < R.length; i += 2) i ? x.lineTo(X(R[i]), Y(R[i + 1])) : x.moveTo(X(R[i]), Y(R[i + 1])); x.closePath(); const g = x.createLinearGradient(0, 0, W, Hh); g.addColorStop(0, '#8fbf6a'); g.addColorStop(1, '#2f8140'); x.fillStyle = g; x.shadowColor = 'rgba(150,240,150,.8)'; x.shadowBlur = 26; x.fill(); x.shadowBlur = 0; x.strokeStyle = '#f3e2b4'; x.lineWidth = 3; x.stroke(); } }
+function place2D() { const r = $('#map2d').getBoundingClientRect(); for (const m of markers.children) { const d = BY_ID[m.dataset.mk], x = r.left + (d.lon - 79.45) / 2.6 * r.width; m.style.transform = `translate(${x}px,${r.top + (9.95 - d.lat) / 4.3 * r.height}px)`; m.classList.toggle('flip', x > vw - 330); } }
+
+/* ----- input ----- */
+function tweenScroll(to, dur) { if (reduce) return scrollTo(0, to); const from = scrollY, s = performance.now(); const step = n => { const k = clamp((n - s) / dur); scrollTo(0, lerp(from, to, ease(k))); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
+function bind() {
+  addEventListener('resize', measure); addEventListener('hashchange', route);
+  addEventListener('pointermove', e => { st.mouse.x = e.clientX / vw * 2 - 1; st.mouse.y = e.clientY / vh * 2 - 1; });
+  const cv = $('#gl'), can = () => gl3d && !st.entering && (st.page === 'dest' || st.page === 'map');
+  cv.addEventListener('pointerdown', e => { if (!can()) return; drag.pts.set(e.pointerId, [e.clientX, e.clientY]); drag.on = true; drag.x = e.clientX; drag.y = e.clientY; drag.pinch = 0; if (active) active.fly = null; if (st.tapped) { st.tapped = null; markHover(); } cv.setPointerCapture(e.pointerId); cv.classList.add('grab'); });
+  cv.addEventListener('pointermove', e => { if (!drag.on || !active || !active.rig) return; const r = active.rig; drag.pts.set(e.pointerId, [e.clientX, e.clientY]);
+    if (drag.pts.size > 1) { const [a, b] = [...drag.pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (drag.pinch && active.kind === 'island') r.dist = clamp(r.dist * drag.pinch / d, r.minDist, r.maxDist); drag.pinch = d; return; }
+    const kk = active.kind === 'photo' ? .25 : 1; if (active.kind === 'photo' && vw < vh) r.pan = clamp((r.pan || 0) + (e.clientX - drag.x) * .006, -1, 1);
+    r.az -= (e.clientX - drag.x) * .005 * kk; if (r.minAz != null) r.az = clamp(r.az, r.minAz, r.maxAz); r.el = clamp(r.el + (e.clientY - drag.y) * .004 * kk, r.minEl, r.maxEl); drag.x = e.clientX; drag.y = e.clientY; });
+  const up = e => { drag.pts.delete(e.pointerId); if (!drag.pts.size) { drag.on = false; cv.classList.remove('grab'); } drag.pinch = 0; };
+  cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+  addEventListener('wheel', e => { if (!gl3d || st.page !== 'map' || st.entering || e.target.closest('.map-panel')) return; const S = cache.get('island'); if (!S) return; e.preventDefault(); S.fly = null; S.rig.dist = clamp(S.rig.dist * (1 + Math.sign(e.deltaY) * .08), S.rig.minDist, S.rig.maxDist); }, { passive: false });
+  document.addEventListener('pointerover', e => { if (e.pointerType === 'touch') return; const el = e.target.closest && e.target.closest('[data-mk],[data-hover]'), id = el ? el.dataset.mk || el.dataset.hover : null; if (id !== st.hover) { st.hover = id; markHover(); } });
+  document.addEventListener('click', e => { const el = e.target.closest('[data-fav],[data-trip],[data-scroll],[data-filter],[data-mapfilter],[data-enter],[data-mk],[data-open],[data-zoom]'); if (!el) return; const ds = el.dataset;
+    if (ds.fav) { e.preventDefault(); e.stopPropagation(); st.favs.has(ds.fav) ? st.favs.delete(ds.fav) : st.favs.add(ds.fav); store.set('tsl-favs', [...st.favs]); for (const h of $$(`[data-fav="${ds.fav}"]`)) { h.classList.toggle('on', st.favs.has(ds.fav)); h.setAttribute('aria-pressed', st.favs.has(ds.fav)); } renderFavCount(); if (st.filter === 'saved') renderGrid(); }
+    else if (ds.trip) { st.trip.has(ds.trip) ? st.trip.delete(ds.trip) : st.trip.add(ds.trip); store.set('tsl-trip', [...st.trip]); renderPlanner(); for (const b of $$(`#dest [data-trip="${ds.trip}"]`)) { b.textContent = st.trip.has(ds.trip) ? 'In your trip ✓' : 'Add to trip'; b.setAttribute('aria-pressed', st.trip.has(ds.trip)); } }
+    else if (ds.scroll === 'island') tweenScroll(heroScroll * .93, Math.max(1200, 4200 * (1 - scrollY / heroScroll)));
+    else if (ds.scroll === 'saved') { st.filter = 'saved'; $$('[data-filter]').forEach(c => c.classList.toggle('on', c.dataset.filter === 'saved')); renderGrid(); location.hash = 'destinations'; }
+    else if (ds.filter) { st.filter = ds.filter; $$('[data-filter]').forEach(c => { c.classList.toggle('on', c === el); c.setAttribute('aria-pressed', c === el); }); renderGrid(); }
+    else if (ds.mapfilter) { st.mapFilter = ds.mapfilter; $$('[data-mapfilter]').forEach(c => { c.classList.toggle('on', c === el); c.setAttribute('aria-pressed', c === el); }); renderMapList(); }
+    else if (ds.mk) { if (e.pointerType === 'touch' && st.tapped !== ds.mk) { st.tapped = ds.mk; markHover(); } else enterDest(ds.mk); }
+    else if (ds.enter) enterDest(ds.enter);
+    else if (ds.open) location.hash = ds.open;
+    else if (ds.zoom) { const S = cache.get('island'); if (!S) return; if (ds.zoom === 'reset') S.fly = { ...S.home, t: [...S.home.t] }; else S.fly = { t: [...S.rig.t], el: S.rig.el, dist: clamp(S.rig.dist * (ds.zoom === 'in' ? .7 : 1.4), S.rig.minDist, S.rig.maxDist) }; } });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && st.page === 'dest') location.hash = st.prev === 'home' ? 'destinations' : st.prev; });
+  $('#menuBtn').addEventListener('click', () => document.body.classList.toggle('menu'));
+  $('#heroSearch').addEventListener('submit', e => { e.preventDefault(); st.query = $('#hq').value; $('#q').value = st.query; st.filter = 'all'; $$('[data-filter]').forEach(c => c.classList.toggle('on', c.dataset.filter === 'all')); renderGrid(); location.hash = 'destinations'; });
+  $('#q').addEventListener('input', e => { st.query = e.target.value; renderGrid(); });
+  $('#exSearch').addEventListener('submit', e => e.preventDefault());
+  $('#days').addEventListener('input', renderPlanner);
+  $('#planCopy').addEventListener('click', async e => { try { await navigator.clipboard.writeText(planText); e.target.textContent = 'Copied'; } catch (x) { e.target.textContent = 'Copy failed. Select the plan text instead.'; } setTimeout(() => e.target.textContent = 'Copy plan', 1800); });
+  $('#useFavs').addEventListener('click', () => { for (const id of st.favs) st.trip.add(id); store.set('tsl-trip', [...st.trip]); renderPlanner(); });
+  document.addEventListener('pointermove', e => { const c = e.target.closest && e.target.closest('[data-tilt]'); for (const o of $$('[data-tilt].tilting')) if (o !== c) { o.classList.remove('tilting'); o.style.transform = ''; }
+    if (!c || reduce || e.pointerType === 'touch') return; const r = c.getBoundingClientRect(), px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5; c.classList.add('tilting'); c.style.transform = `perspective(900px) rotateY(${px * 12}deg) rotateX(${-py * 10}deg) translateZ(14px)`; });
+}
+buildUI(); init3D(); apply(parse()); bind(); draw2D(); requestAnimationFrame(frame);
+addEventListener('load', measure); if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+
+})();
+</script>
+</body>
+</html>

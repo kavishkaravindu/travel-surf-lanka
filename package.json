@@ -1,0 +1,14 @@
+{
+  "name": "travel-surf-lanka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Travel Surf Lanka static website",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4",
+    "sharp": "^0.35.6"
+  }
+}

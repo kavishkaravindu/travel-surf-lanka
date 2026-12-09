@@ -1,0 +1,4645 @@
+{
+ "yala": {
+  "wiki": {
+   "title": "Yala National Park",
+   "coord": [
+    6.55,
+    81.5
+   ],
+   "image": "Yala_Beach.jpg",
+   "item": "Q1530863",
+   "extract": "Yala National Park is a national park in Sri Lanka, bordering the Indian Ocean and covering 979 km2 (378 sq mi). It was designated as a wildlife sanctuary in 1900. It hosts diverse ecosystems ranging from moist monsoon forests to freshwater and marine wetlands, and is important for the conservation of Sri Lankan elephants, Sri Lankan leopards and 44 mammal species. It is one of the 70 Important Bird Areas in Sri Lanka harbouring 215 bird species including six endemic species of Sri Lanka.\nThe area around Yala National Park has hosted several ancient civilizations. Two important Buddhist pilgrim sites, Sithulpahuwa and Magul Vihara, are situated within the park. The 2004 Indian Ocean earthquake and tsunami caused severe damage on the Yala National Park, and 250 people died in its vicinity.\n\n"
+  },
+  "wd": {
+   "id": "Q1530863",
+   "coord": [
+    6.55,
+    81.5
+   ],
+   "commons": "Yala National Park",
+   "image": "Yala Beach.jpg"
+  },
+  "osm": [
+   {
+    "name": "Yala National Park Entrance, Yala Santuary Road, Palatupana, Hambantota District, Southern Province, 95000, Sri Lanka",
+    "lat": 6.2814987,
+    "lon": 81.4125774,
+    "type": "building/yes",
+    "district": "Hambantota District",
+    "province": "Southern Province",
+    "id": "way/353432330"
+   }
+  ]
+ },
+ "wilpattu": {
+  "wiki": {
+   "title": "Wilpattu National Park",
+   "coord": [
+    8.43333333,
+    80
+   ],
+   "image": "WilpattuNationalPark-April2014_(3).JPG",
+   "item": "Q3524793",
+   "extract": "Wilpattu National Park (Sinhala: විල්පත්තු ජාතික වනෝද්‍යානය) is one of the oldest national parks in Sri Lanka. The unique feature of this park is the existence of \"Willus\" (natural lakes) – natural, sand-rimmed water basins or depressions that fill with rainwater. Located on the northwest coast lowland dry zone of Sri Lanka, the park is 30 km (19 mi) west of Anuradhapura and 26 km (16 mi) north of Puttalam (approximately 180 km (110 mi) north of Colombo). The park is 1,317 km2 (508 sq mi) (131,693 hectares) in area and ranges from 0–152 m (0–499 ft) above sea level. Nearly one hundred and six lakes (Willu) and tanks are found spread throughout Wilpattu.\n\n"
+  },
+  "wd": {
+   "id": "Q3524793",
+   "coord": [
+    8.43333,
+    80
+   ],
+   "commons": "Wilpattu National Park",
+   "image": "Himantopus himantopus -Wilpattu National Park, Sri Lanka-8.jpg"
+  },
+  "osm": [
+   {
+    "name": "Wilpattu Sanctuary Road, Hunuwilagama, Anuradhapura District, North Central Province, Sri Lanka",
+    "lat": 8.2710226,
+    "lon": 80.147257,
+    "type": "highway/primary",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "way/199462541"
+   },
+   {
+    "name": "Safaria Lodge Wilpattu National Nark, Wilpattu Sanctuary Road, Hunuwilagama, Anuradhapura District, North Central Province, Sri Lanka",
+    "lat": 8.2568961,
+    "lon": 80.1396769,
+    "type": "tourism/chalet",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "node/13783975388"
+   },
+   {
+    "name": "Wilpattu Tree House, Wilpattu Sanctuary Road, Hunuwilagama, Anuradhapura District, North Central Province, Sri Lanka",
+    "lat": 8.3041185,
+    "lon": 80.1472305,
+    "type": "tourism/hotel",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "node/11583966469"
+   },
+   {
+    "name": "Wilpattu National Park Main Entrance, Wilpattu Sanctuary Road, Hunuwilagama, Anuradhapura District, North Central Province, Sri Lanka",
+    "lat": 8.3075535,
+    "lon": 80.1480485,
+    "type": "building/yes",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "way/733519316"
+   }
+  ]
+ },
+ "minneriya": {
+  "wiki": {
+   "title": "Minneriya National Park",
+   "coord": [
+    7.97888889,
+    80.84888889
+   ],
+   "image": "Birds_at_the_Minneriya-Giritale_National_Park.jpg",
+   "item": "Q15253488",
+   "extract": "Minneriya National Park (Sinhala: මින්නේරිය ජාතික වනෝද්‍යානය, romanized: Minnēriya Jātika Vanōdyānaya; Tamil: மின்னேரியா தேசிய வனம், romanized: Miṉṉēriyā Tēciya Vaṉam) is a national park in North Central Province of Sri Lanka. The area was designated as a national park on 12 August 1997, having been originally declared as a wildlife sanctuary in 1938. The reason for declaring the area as  protected is to protect the catchment of Minneriya tank and the wildlife of the surrounding area. The tank is of historical importance, having been built by King Mahasen in third century AD. The park is a dry season feeding ground for the elephant population dwelling in forests of Matale, Polonnaruwa, and Trincomalee districts. The park earned revenue of Rs. 10.7 million in the six months ending in August 2009. Along with Kaudulla and Girithale, Minneriya forms one of the 70 Important Bird Areas (IBAs) of Sri Lanka. The park is situated 182 kilometres (113 mi) from Colombo."
+  },
+  "wd": {
+   "id": "Q15253488",
+   "coord": [
+    7.97888889,
+    80.84888889
+   ],
+   "commons": "Minneriya National Park",
+   "image": "Birds at the Minneriya-Giritale National Park.jpg"
+  },
+  "osm": [
+   {
+    "name": "Minneriya National Park Entrance, Habarana-Polonnaruwa Road, Moragaswewa, Polonnaruwa District, North Central Province, Sri Lanka",
+    "lat": 8.031547,
+    "lon": 80.8257713,
+    "type": "military/checkpoint",
+    "district": "Polonnaruwa District",
+    "province": "North Central Province",
+    "id": "node/896200942"
+   }
+  ]
+ },
+ "kaudulla": {
+  "wiki": {
+   "title": "Kaudulla National Park",
+   "coord": null,
+   "image": "Kaudulla_National_Park_(30661269788).jpg",
+   "item": "Q6378661",
+   "extract": "Kaudulla National Park, is a large national park situated in the North Central Province of Sri Lanka. It is situated about 200 km from Colombo. It was designated a national park on April 1, 2002, becoming the 15th such area on the island. The park is managed under the Department of Wildlife Conservation (DWC). Kaudulla National Park is a known elephant migratory corridor, along with Minneriya National Park & Hurulu Eco Park, home to over 400 elephants. The national park attracts over 80,000 visitors per year and generates over 29 million of total annual revenue.\n\nHistorically Kaudulla was one of the 16 irrigation tanks built by King Mahasen & his sister, Queen Biso-Bandara. Following a period of abandonment it was reconstructed in 1959. It now attracts and supports a variety of plant and animal life, including large mammals, fish and reptiles.\n\n"
+  },
+  "wd": {
+   "id": "Q6378661",
+   "coord": [
+    8.16111111,
+    80.905
+   ],
+   "commons": "Kaudulla National Park",
+   "image": "Thimindu 2009 12 31 Kaudulla Pompadour Green Pigeon 1.jpg"
+  },
+  "osm": [
+   {
+    "name": "Kaudulla National Park Eingang, Minneriya-Gal Oya Road, Galoya, Polonnaruwa District, North Central Province, Sri Lanka",
+    "lat": 8.1341492,
+    "lon": 80.8775612,
+    "type": "tourism/information",
+    "district": "Polonnaruwa District",
+    "province": "North Central Province",
+    "id": "node/11036534305"
+   }
+  ]
+ },
+ "udawalawe": {
+  "wiki": {
+   "title": "Udawalawe National Park",
+   "coord": [
+    6.43833333,
+    80.88833333
+   ],
+   "image": "Udawalawe_National_Park_(Udawalawa_Reservoir).jpg",
+   "item": "Q131875",
+   "extract": "Udawalawe National Park is a national park on the boundary of Uva and Sabaragamuwa Provinces in Sri Lanka. The park was created to provide a sanctuary for wild animals displaced by the construction of the Udawalawe Reservoir on the Walawe River, as well as to protect the catchment of the  reservoir. The reserve covers 30,821 hectares (119.00 mi2) of land area and was established on 30 June 1972.\nBefore the designation of the national park, the area was used for shifting cultivation (chena farming). The farmers were gradually removed once the national park was declared. The park is 165 kilometres (103 mi) from Colombo. Udawalawe is an important habitat for water birds and Sri Lankan elephants. It is a popular tourist destination and the third-most visited park in the country.\n\n"
+  },
+  "wd": {
+   "id": "Q131875",
+   "coord": [
+    6.4383444444444,
+    80.888455555556
+   ],
+   "commons": "Uda Walawe National Park",
+   "image": "Eléphant-Uda Walawe National Park (6).jpg"
+  },
+  "osm": []
+ },
+ "kumana": {
+  "wiki": null,
+  "wd": null,
+  "osm": []
+ },
+ "bundala": {
+  "wiki": {
+   "title": "Bundala National Park",
+   "coord": [
+    6.21388889,
+    81.225
+   ],
+   "image": "Wildlife_Preserve_Near_Kirinda,_Sri_Lanka.jpg",
+   "item": "Q2003663",
+   "extract": "Bundala National Park is an internationally important wintering ground for migratory water birds in Sri Lanka. Bundala harbors 197 species of birds, the highlight being the greater flamingo, which migrate in large flocks. Bundala was designated a wildlife sanctuary in 1969 and redesignated to a national park on 4 January 1993. In 1991 Bundala became the first wetland to be declared as a Ramsar site in Sri Lanka. In 2005 the national park was designated as a biosphere reserve by UNESCO, the fourth biosphere reserve in Sri Lanka. The national park is situated 245 kilometres (152 mi) southeast of Colombo.\n\n"
+  },
+  "wd": {
+   "id": "Q2003663",
+   "coord": [
+    6.2138888888889,
+    81.225
+   ],
+   "commons": "Bundala National Park",
+   "image": "SL Bundala NP asv2020-01 img05.jpg"
+  },
+  "osm": []
+ },
+ "gal-oya": {
+  "wiki": {
+   "title": "Gal Oya National Park",
+   "coord": [
+    7.21666667,
+    81.36666667
+   ],
+   "image": "Gal_Oya_National_Park_(Senanayake_Samudhraya).JPG",
+   "item": "Q5517737",
+   "extract": "Gal Oya National Park in Sri Lanka was established in 1954 and serves as the main catchment area for Senanayake Samudraya, the largest reservoir in Sri Lanka. Senanayake Samudraya was built under the Gal Oya development project by damming the Gal Oya at Inginiyagala in 1950. An important feature of the Gal Oya National Park is its elephant herd that can be seen throughout the year. Three important herbs of the Ayurveda medicine, triphala: Terminalia chebula, Terminalia bellirica and Emblica officinalis are amongst the notable flora of the forest. From 1954 to 1965 the park was administrated by the Gal Oya Development Board until the Department of Wildlife Conservation took over administration. The national park is situated 314 km (195 miles) from Colombo."
+  },
+  "wd": {
+   "id": "Q5517737",
+   "coord": [
+    7.21666667,
+    81.36666667
+   ],
+   "commons": "Gal Oya National Park",
+   "image": "Gal Oya National Park (Senanayake Samudhraya).JPG"
+  },
+  "osm": [
+   {
+    "name": "Inginiyagala, Monaragala District, Uva Province, Sri Lanka",
+    "lat": 7.2194056,
+    "lon": 81.5448535,
+    "type": "place/village",
+    "district": "Monaragala District",
+    "province": "Uva Province",
+    "id": "node/1877384841"
+   },
+   {
+    "name": "Inginiyagala Summit, Inginiyagala, Monaragala District, Uva Province, Sri Lanka",
+    "lat": 7.2200248,
+    "lon": 81.536128,
+    "type": "natural/peak",
+    "district": "Monaragala District",
+    "province": "Uva Province",
+    "id": "node/11143148230"
+   }
+  ]
+ },
+ "wasgamuwa": {
+  "wiki": {
+   "title": "Wasgamuwa National Park",
+   "coord": [
+    7.71666667,
+    80.93333333
+   ],
+   "image": "WasgamuwaNationalPark-September2014_(1).JPG",
+   "item": "Q7971410",
+   "extract": "Wasgamuwa National Park is a natural park in Sri Lanka situated in the Matale and Polonnaruwa Districts. It was declared to protect and to make a refuge for the displaced wild animals during the Mahaweli Development Project in 1984 and is one of the four National Parks designated under the Project. Originally it was designated as a nature reserve in 1938, and then in the early 1970s the area was regraded as a strict nature reserve. Wasgamuwa is one of the protected areas where Sri Lankan Elephants can be seen in large herds. It is also one of the Important Bird Areas in Sri Lanka. The name of the Wasgamuwa has derived from the words \"Walas Gamuwa\". \"Walasa\" is Sinhala for sloth bear and \"Gamuwa\" means a wood. The park is situated 225 km away from Colombo."
+  },
+  "wd": {
+   "id": "Q7971410",
+   "coord": [
+    7.71667,
+    80.9333
+   ],
+   "commons": "Wasgamuwa National Park",
+   "image": "WasgamuwaNationalPark-September2014 (1).JPG"
+  },
+  "osm": [
+   {
+    "name": "Wasgamuwa National Park Entrance, Hettipola-Wasgamuwa Road, Handungamuwa Tract 19, Matale District, Central Province, Sri Lanka",
+    "lat": 7.6497353,
+    "lon": 80.9285106,
+    "type": "shop/ticket",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "way/755382370"
+   }
+  ]
+ },
+ "maduru-oya": {
+  "wiki": {
+   "title": "Maduru Oya National Park",
+   "coord": [
+    7.57583333,
+    81.14277778
+   ],
+   "image": "A_Hill_in_Maduru_Oya.jpg",
+   "item": "Q6728863",
+   "extract": "Maduru Oya National Park (Sinhala: මාදුරු ඔය ජාතික වනෝද්‍යානය, romanized: Māduru Oya Jātika Vanōdyānaya; Tamil: மாதுரு ஓயா தேசிய பூங்கா, romanized: Māturu Ōyā Tēciya Pūṅkā) is a national park of Sri Lanka, established under the Mahaweli development project and also acts as a catchment of the Maduru Oya Reservoir. The park was designated on 9 November 1983. Providing a sanctuary to wildlife, especially for elephants and protecting the immediate catchments of five reservoirs are the importance of the park. A community of Vedda people, the indigenous ethnic group of Sri Lanka lives within the park boundary in Henanigala. The park is situated 288 kilometres (179 mi) north-east of Colombo.\n\n"
+  },
+  "wd": {
+   "id": "Q6728863",
+   "coord": [
+    7.57583333,
+    81.14277778
+   ],
+   "commons": "Maduru Oya National Park",
+   "image": "Maduru Oya National Park grassland.jpg"
+  },
+  "osm": [
+   {
+    "name": "Maduru Oya National Park, Badulla District, Uva Province, Sri Lanka",
+    "lat": 7.537625,
+    "lon": 81.1194996,
+    "type": "boundary/national_park",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "relation/8041112"
+   }
+  ]
+ },
+ "horton-plains": {
+  "wiki": {
+   "title": "Horton Plains National Park",
+   "coord": [
+    6.8,
+    80.8
+   ],
+   "image": "Srilankamountainforest.jpg",
+   "item": "Q1630245",
+   "extract": "Horton Plains National Park (Sinhala: හෝර්ටන් තැන්න ජාතික උද්‍යානය, romanized: Hortan Thanna Jathika Udyanaya) is a national park in the central highlands of Sri Lanka that was designated in 1988. It encompasses an area of 31 km2 (12 sq mi) and borders Thotupalakanda Nature Reserve. It is located at an elevation of 2,100–2,300 m (6,900–7,500 ft) and encompasses montane grassland and cloud forest. It is rich in biodiversity and many species found here are endemic to the region.\nThe Horton Plains are the headwaters of three major Sri Lankan rivers, the Mahaweli, Kelani, and Walawe rivers. In Sinhala the plains are known as Maha Eliya Plains (මහ එළිය තැන්න). Stone tools dating back to Balangoda culture have been found here. The plains' vegetation is grasslands interspersed with montane forest and includes many endemic woody plants. Large herds of Sri Lankan sambar deer feature as typical mammals and the park is also an Important Bird Area with many species not only endemic to Sri Lanka but restricted to the Horton Plains. Forest dieback is one of the major threats to the park and some studies suggest that it is caused by a natural phenomenon.\nThe sheer precipice of World's End and Baker..."
+  },
+  "wd": {
+   "id": "Q1630245",
+   "coord": [
+    6.8,
+    80.8
+   ],
+   "commons": "Horton Plains National Park",
+   "image": "SL Horton Plains NP asv2020-01 img08.jpg"
+  },
+  "osm": []
+ },
+ "sinharaja": {
+  "wiki": {
+   "title": "Sinharaja Forest Reserve",
+   "coord": [
+    6.41666667,
+    80.5
+   ],
+   "image": "20160128_Sri_Lanka_4132_Sinharaja_Forest_Preserve_sRGB_(25674474901).jpg",
+   "item": "Q375634",
+   "extract": "Sinharaja Forest Reserve is the last virgin Rainforest left in Sri Lanka. Home to many rare endemic flora and fauna, it has been designated a World Heritage Site by UNESCO.\nFormed during the Jurassic period (from 200 to 145 million years ago), Sinharaja forest is the most dense rain forest in Asia.The total vegetation density has been estimated to be around 240,000 plants per hectare.\n\n"
+  },
+  "wd": {
+   "id": "Q375634",
+   "coord": [
+    6.24,
+    80.28
+   ],
+   "commons": "Sinharaja Forest Reserve",
+   "image": "SL Sinharaja Forest asv2020-01 img08.jpg"
+  },
+  "osm": [
+   {
+    "name": "Sinharaja, Kudawa Entrance, Weddagala-Kudawa Road, Kudawa, Ratnapura District, Sabaragamuwa Province, Sri Lanka",
+    "lat": 6.435998,
+    "lon": 80.4197266,
+    "type": "amenity/parking",
+    "district": "Ratnapura District",
+    "province": "Sabaragamuwa Province",
+    "id": "node/10570567283"
+   },
+   {
+    "name": "Sinharaja ticket office, Kudawa Entrance, Weddagala-Kudawa Road, Kudawa, Ratnapura District, Sabaragamuwa Province, Sri Lanka",
+    "lat": 6.4429653,
+    "lon": 80.4204474,
+    "type": "office/forestry",
+    "district": "Ratnapura District",
+    "province": "Sabaragamuwa Province",
+    "id": "way/1031964888"
+   }
+  ]
+ },
+ "kanneliya": {
+  "wiki": {
+   "title": "Kanneliya–Dediyagala–Nakiyadeniya",
+   "coord": [
+    6.18333333,
+    80.41666667
+   ],
+   "image": null,
+   "item": "Q6364032",
+   "extract": "Kanneliya–Dediyagala–Nakiyadeniya or KDN is a forest complex in southern Sri Lanka. The forest complex was designated as a biosphere reserve in 2004 by UNESCO. The KDN complex is the last large remaining rainforest in Sri Lanka other than Sinharaja. This forest area has been identified as one of the floristically richest areas in South Asia. The forest complex is situated 35 km northwest of city of Galle. The rain forest is a major catchment area for two of the most important rivers in southern Sri Lanka, the Gin and Nilwala Rivers. This biosphere reserve harbors many plants and animal species endemic to Sri Lanka."
+  },
+  "wd": {
+   "id": "Q6364032",
+   "coord": [
+    6.13,
+    81.23
+   ],
+   "commons": "Kanneliya-Dediyagala-Nakiyadeniya",
+   "image": "Anagimala waterfall.jpg"
+  },
+  "osm": [
+   {
+    "name": "Kanneliya-Dediyagala-Nakiyadeniya Forest Reserve, Weerapana, Galle District, Southern Province, Sri Lanka",
+    "lat": 6.2365516,
+    "lon": 80.3798582,
+    "type": "leisure/nature_reserve",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "relation/9343842"
+   }
+  ]
+ },
+ "pigeon-island": {
+  "wiki": {
+   "title": "Pigeon Island National Park",
+   "coord": [
+    8.71666667,
+    81.2
+   ],
+   "image": "Pigeon_Island_National_Park,_Trincomalee.jpg",
+   "item": "Q7193301",
+   "extract": "Pigeon Island National Park is one of the three marine national parks of Sri Lanka. The national park is situated 1 km off the coast of Nilaveli, a coastal town in Eastern Province, encompassing a total area of 471.429 hectares. The island's name derives from the rock pigeon which has colonized it. The national park contains some of the best remaining coral reefs of Sri Lanka. Pigeon Island was designated as a sanctuary in 1963. In 2003 it was re-designated as a national park, making it the 17th such park in Sri Lanka. The island was used as a shooting range during the colonial era. Pigeon Island was one of the several protected areas affected by the Indian Ocean tsunami in 2004."
+  },
+  "wd": {
+   "id": "Q7193301",
+   "coord": [
+    8.7166666666667,
+    81.2
+   ],
+   "commons": "Pigeon Island, Sri Lanka",
+   "image": "Sri Lanka-Trincomalee-Pigeon Island.JPG"
+  },
+  "osm": [
+   {
+    "name": "National Park Office - Marine Park - Pigeon Island, Trincomalee-Nilaveli Road, Nilaveli, Trincomalee District, Eastern Province, 31010, Sri Lanka",
+    "lat": 8.6935042,
+    "lon": 81.1947699,
+    "type": "information/office",
+    "district": "Trincomalee District",
+    "province": "Eastern Province",
+    "id": "way/658409583"
+   },
+   {
+    "name": "Pigeon Island Tours, 42/1,B, 4th Cross Lane, Nilaveli, Trincomalee District, Eastern Province, 31010, Sri Lanka",
+    "lat": 8.6924728,
+    "lon": 81.18921,
+    "type": "tourism/attraction",
+    "district": "Trincomalee District",
+    "province": "Eastern Province",
+    "id": "node/11617756581"
+   },
+   {
+    "name": "Pigeon Island Beach Resort, Trincomalee-Pulmoddai Road, Nilaveli, Trincomalee District, Eastern Province, 31010, Sri Lanka",
+    "lat": 8.7123253,
+    "lon": 81.1835804,
+    "type": "tourism/hotel",
+    "district": "Trincomalee District",
+    "province": "Eastern Province",
+    "id": "node/4254170175"
+   }
+  ]
+ },
+ "sigiriya": {
+  "wiki": {
+   "title": "Sigiriya",
+   "coord": [
+    7.95694444,
+    80.75972222
+   ],
+   "image": "Sigiriya_(141688197).jpeg",
+   "item": "Q272153",
+   "extract": "Sigiriya or Sinhagiri (Lion  Rock Sinhala: සීගිරිය, Tamil: சிகிரியா/சிங்ககிரி, ) is an ancient rock fortress located in the northern Matale District near the town of Dambulla in the Central Province, Sri Lanka. It is a site of historical and archaeological significance that is dominated by a massive column of granite approximately 180 m (590 ft) high.\nAccording to the ancient Sri Lankan chronicle the Cūḷavaṃsa, this area was a large forest, then after storms and landslides it became a hill and was selected by King Kashyapa (CE 477–495) for his new capital. He built his palace on top of this rock and decorated its sides with colourful frescoes. On a small plateau about halfway up the side of this rock he built a gateway in the form of an enormous lion. The name of this place is derived from this structure; Sinhagiri, the Lion Rock.\nThe capital and the royal palace were abandoned after the king's death. It was used as a Buddhist monastery until the 14th century. Sigiriya today is a UNESCO listed World Heritage Site. It is one of the best preserved examples of ancient urban planning.\n\n"
+  },
+  "wd": {
+   "id": "Q272153",
+   "coord": [
+    7.9569444444444,
+    80.759722222222
+   ],
+   "commons": "Sigiriya",
+   "image": "Sigiriya Apprach.JPG"
+  },
+  "osm": [
+   {
+    "name": "Sigiriya, Ehalagala, Matale District, Central Province, 21121, Sri Lanka",
+    "lat": 7.9566634,
+    "lon": 80.7599301,
+    "type": "natural/peak",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "node/4366143463"
+   },
+   {
+    "name": "Pidurangala Rock, Ehalagala, Matale District, Central Province, Sri Lanka",
+    "lat": 7.966063,
+    "lon": 80.7616591,
+    "type": "natural/bare_rock",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "relation/6067380"
+   },
+   {
+    "name": "Road to Rock, Sigiriya Road, Sigiriya, Matale District, Central Province, 12120, Sri Lanka",
+    "lat": 7.9312658,
+    "lon": 80.7040663,
+    "type": "amenity/cafe",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "node/6649050385"
+   },
+   {
+    "name": "Sigiriya Rock View Tree House, Kayamwala Road, Sigiriya, Matale District, Central Province, 21121, Sri Lanka",
+    "lat": 7.9402192,
+    "lon": 80.7597229,
+    "type": "tourism/guest_house",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "node/13045112702"
+   }
+  ]
+ },
+ "pidurangala": {
+  "wiki": {
+   "title": "Pidurangala Vihara",
+   "coord": [
+    7.96583333,
+    80.76241667
+   ],
+   "image": "Pidurangala_Buddha_(1).jpg",
+   "item": "Q16669900",
+   "extract": "Pidurangala Vihara (Sinhala: පිදුරංගල විහාරය) is an ancient Buddhist temple situated on Pidurangala Rock in Matale District, Sri Lanka. The rock is located about 1 km north of the more visited Sigiriya rock.\n\n"
+  },
+  "wd": {
+   "id": "Q16669900",
+   "coord": [
+    7.96583333,
+    80.76241667
+   ],
+   "commons": "Pidurangala temple",
+   "image": "Pidurangala Buddha (1).jpg"
+  },
+  "osm": [
+   {
+    "name": "Pidurangala Rock, Ehalagala, Matale District, Central Province, Sri Lanka",
+    "lat": 7.966063,
+    "lon": 80.7616591,
+    "type": "natural/bare_rock",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "relation/6067380"
+   }
+  ]
+ },
+ "ambuluwawa": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Ambuluwawa Tower, Ambuluwaawa Road, Rathmalkaduwa, Kandy District, Central Province, 20500, Sri Lanka",
+    "lat": 7.1615272,
+    "lon": 80.5473577,
+    "type": "man_made/tower",
+    "district": "Kandy District",
+    "province": "Central Province",
+    "id": "way/1165925845"
+   }
+  ]
+ },
+ "ella-rock": {
+  "wiki": {
+   "title": "Ella Rock",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Ella Rock, Ella, Badulla District, Uva Province, 90900, Sri Lanka",
+    "lat": 6.8550355,
+    "lon": 81.0523841,
+    "type": "natural/peak",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/4683720698"
+   }
+  ]
+ },
+ "little-adams-peak": {
+  "wiki": {
+   "title": "Little Adam's Peak",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Little Adam's Peak, Ella, Badulla District, Uva Province, 90900, Sri Lanka",
+    "lat": 6.86505,
+    "lon": 81.0630167,
+    "type": "natural/peak",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/1105822211"
+   }
+  ]
+ },
+ "adams-peak": {
+  "wiki": {
+   "title": "Adam's Peak",
+   "coord": [
+    6.8094,
+    80.4997
+   ],
+   "image": "Sri_Pada.JPG",
+   "item": "Q60789",
+   "extract": "Adam's Peak is a 2,243-metre-tall (7,359-foot) conical sacred mountain and place of pilgrimage in central Sri Lanka, famous for the Sri Pada (IAST: Śrī Pāda; Sinhala: ශ්‍රී පාද, lit. 'sacred footprint'), a 1.8 m (5 ft 11 in) hollow, footprint-like rock formation near the summit whose name is also used for the mountain itself. The formation is identified differently by adherents of several religious traditions: in Buddhist tradition as the footprint of the Buddha; in Sri Lankan Hindu tradition as that of Hanuman or Shiva (its Tamil name, சிவனொளிபாதமலை, Sivanolipaathamalai, means 'Mountain of Shiva's Light'); and in some Islamic and Christian traditions as that of Adam or St. Thomas the Apostle.\nIn Buddhist sources the mountain is also known as Mount Malaya, particularly in the Mahayana Lankavatara Sutra, which states that the Buddha preached the sutra on its summit and describes the mountain as the abode of Ravana, overlord of the Rakshasas and ruler of Lanka. Other names found in Sanskrit sources include Mount Lanka, Ratnagiri (\"Mountain of Gems\"), Malayagiri, and Mount Rohana.\nAdam's Peak is also regarded as the abode of the deity Saman and consequently bears several names associated..."
+  },
+  "wd": {
+   "id": "Q60789",
+   "coord": [
+    6.809444444444445,
+    80.49972222222222
+   ],
+   "commons": "Adam's Peak",
+   "image": "Adam's Peak - February 2020 (4).jpg"
+  },
+  "osm": [
+   {
+    "name": "Adam's Peak Inn, Hatton - Maskeliya - Sri Pada Road, Rothes, Nallathanniya, Nuwara Eliya District, Central Province, 22080, Sri Lanka",
+    "lat": 6.8261677,
+    "lon": 80.5232448,
+    "type": "tourism/hotel",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/5014112524"
+   },
+   {
+    "name": "White House Guesthouse, Hatton - Maskeliya - Sri Pada Road, Rothes, Hatton, Nuwara Eliya District, Central Province, 22070, Sri Lanka",
+    "lat": 6.8264161,
+    "lon": 80.5254274,
+    "type": "tourism/hotel",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/3513452768"
+   }
+  ]
+ },
+ "knuckles": {
+  "wiki": {
+   "title": "Knuckles Mountain Range",
+   "coord": [
+    7.45,
+    80.8
+   ],
+   "image": "Knuckles_Range.JPG",
+   "item": "Q3531488",
+   "extract": "The Dumbara Mountain Range lies in central Sri Lanka, in the Districts of Matale and Kandy. The Sinhalese residents have traditionally referred to the area as Dumbara Kanduvetiya meaning Mist-laden Mountain Range. Early British surveyors gave the name knuckles, referring to a series of recumbent folds and peaks in the west of the massif which resemble the knuckles of clenched fist when viewed from certain locations in the Kandy District. \nThe higher montane area is often robed in thick layers of cloud. In addition to its aesthetic value, the range is of great scientific interest. It is a climatic microcosm of the rest of Sri Lanka as the conditions of all the climatic zones in the country are exhibited in the massif. At higher elevations there is a series of isolated cloud forests, harbouring a variety of flora and fauna. Although the range constitutes approximately 0.03% of the island's total area, it is home to a significantly higher proportion of the country's biodiversity. The isolated Dumbara range harbours several relict, endemic flora and fauna that are distinct from central massif. More than 34 percent of Sri Lanka's endemic trees, shrubs, and herbs are only found in these forests..."
+  },
+  "wd": {
+   "id": "Q3531488",
+   "coord": [
+    7.400277777777778,
+    80.81
+   ],
+   "commons": "Knuckles Mountain Range",
+   "image": "Knuckles Range.JPG"
+  },
+  "osm": []
+ },
+ "riverston": {
+  "wiki": {
+   "title": "Riverston",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Riverston, Midlands, Matale District, Central Province, Sri Lanka",
+    "lat": 7.5237457,
+    "lon": 80.7370801,
+    "type": "place/isolated_dwelling",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "node/4946791093"
+   },
+   {
+    "name": "Riverston, VHF Station Road, Midlands, Matale District, Central Province, Sri Lanka",
+    "lat": 7.5303944,
+    "lon": 80.7330583,
+    "type": "tourism/attraction",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "node/4397313911"
+   },
+   {
+    "name": "Riverston, VHF Station Road, Midlands, Matale District, Central Province, Sri Lanka",
+    "lat": 7.5245225,
+    "lon": 80.7338588,
+    "type": "tourism/viewpoint",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "node/4112028263"
+   }
+  ]
+ },
+ "meemure": {
+  "wiki": {
+   "title": "Meemure",
+   "coord": [
+    7.43333333,
+    80.83333333
+   ],
+   "image": "Meemure_Village_Sri_Lanka.jpg",
+   "item": "Q6807565",
+   "extract": "Meemure is a village with a population of about 420 people living in it It is located near the border between Kandy District and Matale District in the Knuckles Mountain Range.  Meemure is one of the least populated villages in Sri Lanka with the only access via a 14 km (8.7 mi) trail from the town of Loolwatte.  There is some cellular services (Operate by SLT mobitel) and  CDMA telephone service is available. There is no direct mail delivery to the village; a villager journeys each day to Thapal Junction  to exchange incoming and outgoing postal mail with a postman.\n\nLakegala mountain is in Meemure village. Residents of the village depend on several staple crops including pepper, cardamom, paddy and ginger. The distance from Colombo capital to Meemure is about 175 km."
+  },
+  "wd": {
+   "id": "Q6807565",
+   "coord": [
+    7.4333333333333,
+    80.833333333333
+   ],
+   "commons": null,
+   "image": "Meemure Paddy Fields.JPG"
+  },
+  "osm": [
+   {
+    "name": "Meemure, Kandy District, Central Province, Sri Lanka",
+    "lat": 7.4415244,
+    "lon": 80.8442148,
+    "type": "place/village",
+    "district": "Kandy District",
+    "province": "Central Province",
+    "id": "node/2712296528"
+   },
+   {
+    "name": "Meemure, Hunnasgiriya - Meemure Road, Meemure, Kandy District, Central Province, Sri Lanka",
+    "lat": 7.4414369,
+    "lon": 80.8442225,
+    "type": "tourism/viewpoint",
+    "district": "Kandy District",
+    "province": "Central Province",
+    "id": "node/14316293601"
+   }
+  ]
+ },
+ "worlds-end": {
+  "wiki": {
+   "title": "World's End, Sri Lanka",
+   "coord": [
+    6.78317778,
+    80.79286111
+   ],
+   "image": "SL_Horton_Plains_NP_asv2020-01_img15.jpg",
+   "item": "Q16903749",
+   "extract": "World's End is located within the Horton Plains National Park in Nuwara Eliya District, Sri Lanka. It is a sheer cliff, with a drop of about 1,200 metres (4,000 ft). It is one of the most visited parts of the Park, and a key tourist attraction in the Nuwara Eliya District and the country at large.\n1 km (0.62 mi) away from the main cliff is a smaller cliff with a 300 metres (1,000 ft) drop, colloquially known as Mini World's End. The Indian Ocean, 81 km (50 mi) to the south, can be observed on clear days."
+  },
+  "wd": null,
+  "osm": []
+ },
+ "liptons-seat": {
+  "wiki": {
+   "title": "Haputale",
+   "coord": [
+    6.76777778,
+    80.95861111
+   ],
+   "image": "Haputale_town_01_640.jpg",
+   "item": "Q3533257",
+   "extract": "Haputale (Sinhala: හපුතලේ; Tamil: ஹபுதலே) is a town of Badulla District in the Uva Province, Sri Lanka, governed by an Urban Council. The elevation is 1431 m (4695 ft) above the sea level. The area has a rich bio-diversity dense with numerous varieties of flora and fauna. Haputale is surrounded by hills covered with cloud forests and tea plantations. The town has a cooler climate than its surroundings, due to its elevation. The Haputale pass allows views across the Southern plains of Sri Lanka. The South-West boundary of Uva basin is marked by the Haputale mountain ridges, which continue on to Horton Plains and Adam's Peak to the west. CNN in 2010 named Haputale as one of Asia's most overlooked destinations."
+  },
+  "wd": {
+   "id": "Q3533257",
+   "coord": [
+    6.7677777777778,
+    80.958611111111
+   ],
+   "commons": "Haputale",
+   "image": "Haputale, Sri Lanka, Tea plantations in clouds.jpg"
+  },
+  "osm": [
+   {
+    "name": "Lipton's seat, Lipton's Seat Road, Maousakelie, Bandara Eliya, Badulla District, Uva Province, 19160, Sri Lanka",
+    "lat": 6.7806643,
+    "lon": 81.0155075,
+    "type": "tourism/viewpoint",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/598181176"
+   }
+  ]
+ },
+ "ella": {
+  "wiki": {
+   "title": "Ella, Sri Lanka",
+   "coord": [
+    6.87527778,
+    81.03833333
+   ],
+   "image": "Ella_railway_station.jpg",
+   "item": "Q14214903",
+   "extract": "Ella (Sinhala: ඇල්ල, lit. 'fall', [ællə]; Tamil: எல்ல) is a small town in the Badulla District of Uva Province, Sri Lanka governed by  Ella Pradeshiya Sabha. It is approximately 200 kilometres (120 mi) east of Colombo and is situated at an elevation of 1,041 metres (3,415 ft) above sea level. The area has a rich bio-diversity, dense with numerous varieties of flora and fauna. Ella is surrounded by hills covered with cloud forests and tea plantations. The town has a cooler climate than surrounding lowlands, due to its elevation. The Ella Gap allows views across the southern plains of Sri Lanka."
+  },
+  "wd": {
+   "id": "Q14214903",
+   "coord": [
+    6.87528,
+    81.0383
+   ],
+   "commons": "Ella, Sri Lanka",
+   "image": "SL Ella asv2020-01 img22 View from Little Adams Peak.jpg"
+  },
+  "osm": [
+   {
+    "name": "Ella, Badulla District, Uva Province, 90090, Sri Lanka",
+    "lat": 6.8736058,
+    "lon": 81.0489927,
+    "type": "place/town",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/41626831"
+   },
+   {
+    "name": "Badulla-Bandarawela Road, Helahalpe, Ella, Badulla District, Uva Province, 90122, Sri Lanka",
+    "lat": 6.886954,
+    "lon": 81.0408133,
+    "type": "highway/trunk",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "way/1378894935"
+   }
+  ]
+ },
+ "ohiya": {
+  "wiki": {
+   "title": "Ohiya",
+   "coord": [
+    6.81972222,
+    80.83916667
+   ],
+   "image": "Ohiya_Rahangala_Pattipola.jpg",
+   "item": "Q7081070",
+   "extract": "Ohiya (Sinhala: ඔහිය) is a rural village located in Badulla District of Uva Province, Sri Lanka. It is located approximately 224 km (139 mi) southeast of Colombo. Ohiya is in the Welimada Divisional Secretariat Division  and the Grama Niladhari Division number is 62A.\nIt is the nearest major settlement to the Horton Plains National Park and serves as a gateway to the National Park and several other nature reserves."
+  },
+  "wd": {
+   "id": "Q7081070",
+   "coord": [
+    6.8197222222222,
+    80.839166666667
+   ],
+   "commons": "Ohiya",
+   "image": "Ohiya Rahangala Pattipola.jpg"
+  },
+  "osm": [
+   {
+    "name": "Ohiya, Ohiya-Horton Plains Road, Ohiya, Badulla District, Uva Province, 90354, Sri Lanka",
+    "lat": 6.8177121,
+    "lon": 80.8430198,
+    "type": "railway/station",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/1178458796"
+   }
+  ]
+ },
+ "haputale": {
+  "wiki": {
+   "title": "Haputale",
+   "coord": [
+    6.76777778,
+    80.95861111
+   ],
+   "image": "Haputale_town_01_640.jpg",
+   "item": "Q3533257",
+   "extract": "Haputale (Sinhala: හපුතලේ; Tamil: ஹபுதலே) is a town of Badulla District in the Uva Province, Sri Lanka, governed by an Urban Council. The elevation is 1431 m (4695 ft) above the sea level. The area has a rich bio-diversity dense with numerous varieties of flora and fauna. Haputale is surrounded by hills covered with cloud forests and tea plantations. The town has a cooler climate than its surroundings, due to its elevation. The Haputale pass allows views across the Southern plains of Sri Lanka. The South-West boundary of Uva basin is marked by the Haputale mountain ridges, which continue on to Horton Plains and Adam's Peak to the west. CNN in 2010 named Haputale as one of Asia's most overlooked destinations."
+  },
+  "wd": {
+   "id": "Q3533257",
+   "coord": [
+    6.7677777777778,
+    80.958611111111
+   ],
+   "commons": "Haputale",
+   "image": "Haputale, Sri Lanka, Tea plantations in clouds.jpg"
+  },
+  "osm": [
+   {
+    "name": "Haputale, Badulla District, Uva Province, 90160, Sri Lanka",
+    "lat": 6.7681528,
+    "lon": 80.9602296,
+    "type": "place/town",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/598167631"
+   }
+  ]
+ },
+ "belihuloya": {
+  "wiki": {
+   "title": "Belihuloya",
+   "coord": null,
+   "image": null,
+   "item": "Q16314060",
+   "extract": "Belihuloya is a village in the Ratnapura District, Sabaragamuwa Province of Sri Lanka. It is approximately 150 kilometres (93 mi) south-east of Colombo and is situated at an elevation of 616 metres (2,021 ft) above sea level. This hillside location is a climatically transitional area, linking both the dry and wet zones and the hill and low country. Belihuloya is derived from the Belih Oya (\"Oya\" being the Sinhala word for river), which flows through the area."
+  },
+  "wd": {
+   "id": "Q16314060",
+   "coord": [
+    6.7180555555556,
+    80.767222222222
+   ],
+   "commons": null,
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Belihuloya, Ratnapura District, Sabaragamuwa Province, 70140, Sri Lanka",
+    "lat": 6.7197996,
+    "lon": 80.7719451,
+    "type": "place/village",
+    "district": "Ratnapura District",
+    "province": "Sabaragamuwa Province",
+    "id": "node/4454589404"
+   }
+  ]
+ },
+ "namunukula": {
+  "wiki": {
+   "title": "Namunukula",
+   "coord": [
+    6.9331,
+    81.1136
+   ],
+   "image": "Namunukula.jpg",
+   "item": "Q6962123",
+   "extract": "Namunukula, literally \"Nine Peaks\" in Sinhala language, is the name of a mountain range in Sri Lanka's province of Uva. Its main peak is 2,036 metres (6,679.8 ft) high. The nearby town is also sometimes called Namunukula Town.\nDuring the Ming treasure voyages of the 15th century, the Chinese fleet led by Admiral Zheng He made use of this geographical feature in their navigation to Sri Lanka, as the mountain is the first visible landmark of Sri Lanka after departing from Sumatra."
+  },
+  "wd": {
+   "id": "Q6962123",
+   "coord": [
+    6.933055555555556,
+    81.11361111111111
+   ],
+   "commons": null,
+   "image": "Namunukula.jpg"
+  },
+  "osm": []
+ },
+ "bible-rock": {
+  "wiki": {
+   "title": "Bible Rock",
+   "coord": [
+    7.18833333,
+    80.43444444
+   ],
+   "image": "Bathalegala.jpg",
+   "item": "Q4868555",
+   "extract": "Bible Rock (Batalegala in the Sinhala language) is a mountain near the town of Aranayake in Kegalle District in central Sri Lanka. It derives its name \"Bible rock\" from its resemblance to a book on a lectern.\n\n"
+  },
+  "wd": {
+   "id": "Q4868555",
+   "coord": [
+    7.18833,
+    80.4344
+   ],
+   "commons": null,
+   "image": "Bathalegala.jpg"
+  },
+  "osm": [
+   {
+    "name": "Bathalegala, Hospital Road, Dippitiya, Wilpola Junction, Aranayake, Kegalle District, Sabaragamuwa Province, 71530, Sri Lanka",
+    "lat": 7.1900861,
+    "lon": 80.4338935,
+    "type": "tourism/viewpoint",
+    "district": "Kegalle District",
+    "province": "Sabaragamuwa Province",
+    "id": "node/8506615202"
+   }
+  ]
+ },
+ "diyaluma-upper-falls": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Upper Diyaluma Falls, Diyaluma, Badulla District, Uva Province, 90190, Sri Lanka",
+    "lat": 6.7352354,
+    "lon": 81.0325087,
+    "type": "waterway/waterfall",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/5756356721"
+   }
+  ]
+ },
+ "nine-arch": {
+  "wiki": {
+   "title": "Nine Arch Bridge",
+   "coord": [
+    6.876667,
+    81.061111
+   ],
+   "image": "The_Nine_Arches_Bridge.jpg",
+   "item": "Q20722599",
+   "extract": "The Nine Arch Bridge (Sinhala: ආරුක්කු නමයේ පාලම; Tamil: ஒன்பது வளைவுகள் பாலம்) also called the Bridge in the Sky, is a viaduct bridge in Sri Lanka and one of the best examples of colonial-era railway construction in the country.\nThe bridge was designed to accommodate a challenging nine-degree curve and steep gradient. Built entirely by local labor under British supervision, the construction faced significant logistical challenges, including difficult terrain and material transport. Completed in 1919, the bridge used concrete cornice blocks for arch support and locally produced sand-cement blocks for facing."
+  },
+  "wd": {
+   "id": "Q20722599",
+   "coord": [
+    6.876666666666667,
+    81.06111111111112
+   ],
+   "commons": "Nine Arches Bridge, Demodara",
+   "image": "The Nine Arches Bridge.jpg"
+  },
+  "osm": [
+   {
+    "name": "Nine Arches Bridge Viewpoint, Footpath to Little Adam's Peak, Southerland, Ella, Badulla District, Uva Province, 90900, Sri Lanka",
+    "lat": 6.8760426,
+    "lon": 81.061567,
+    "type": "tourism/viewpoint",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/5305807110"
+   }
+  ]
+ },
+ "diyaluma-falls": {
+  "wiki": {
+   "title": "Diyaluma Falls",
+   "coord": [
+    6.73328215,
+    81.03146967
+   ],
+   "image": "Diyaluma_Falls_1.jpg",
+   "item": "Q37549",
+   "extract": "Diyaluma Falls is 220 m (720 ft) high and the second highest waterfall in Sri Lanka and 619th highest waterfall in the world. It is situated 6 km (3.7 mi) away from Koslanda in Badulla District on Colombo-Badulla highway. The falls are formed by Punagala Oya, a tributary of Kuda Oya which in turn, is a tributary of Kirindi Oya."
+  },
+  "wd": {
+   "id": "Q37549",
+   "coord": [
+    6.733282146005565,
+    81.03146967470734
+   ],
+   "commons": "Diyaluma Falls",
+   "image": "Diyaluma Falls 1.jpg"
+  },
+  "osm": [
+   {
+    "name": "Diyaluma Falls, Diyaluma, Badulla District, Uva Province, 90190, Sri Lanka",
+    "lat": 6.733071,
+    "lon": 81.031448,
+    "type": "waterway/waterfall",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/9606186707"
+   },
+   {
+    "name": "Diyaluma Falls, Diyaluma Trail, Diyaluma, Badulla District, Uva Province, 90190, Sri Lanka",
+    "lat": 6.7332925,
+    "lon": 81.0314914,
+    "type": "tourism/viewpoint",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/1712902149"
+   }
+  ]
+ },
+ "ravana-falls": {
+  "wiki": {
+   "title": "Ravana Ella",
+   "coord": [
+    6.84083333,
+    81.05444444
+   ],
+   "image": "SL_Ella_asv2020-01_img01_Ravana_Falls.jpg",
+   "item": "Q37424",
+   "extract": "Ravana Ella, also known as Ravama Falls, or Bambaragala Falls (Sinhala: බඹරගල ඇල්ල, romanized: Bambaragala Ella) is a popular sightseeing attraction in Uva province of Sri Lanka. It currently ranks as one of the widest falls in the country."
+  },
+  "wd": {
+   "id": "Q37424",
+   "coord": [
+    6.9038888888889,
+    81.051666666667
+   ],
+   "commons": "Ravana Falls",
+   "image": "SL Ella asv2020-01 img01 Ravana Falls.jpg"
+  },
+  "osm": [
+   {
+    "name": "Ravana Falls, Wellawaya-Ella-Kumbalwela Road, Wewatenna, Ella, Badulla District, Uva Province, 90108, Sri Lanka",
+    "lat": 6.8411694,
+    "lon": 81.0550963,
+    "type": "tourism/viewpoint",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/6301206992"
+   }
+  ]
+ },
+ "bambarakanda-falls": {
+  "wiki": {
+   "title": "Bambarakanda Falls",
+   "coord": [
+    6.77333333,
+    80.83111111
+   ],
+   "image": "Bambarakanda_Waterfall.jpg",
+   "item": "Q37540",
+   "extract": "Bambarakanda Falls (also known as Bambarakele Falls) is the tallest waterfall in Sri Lanka. With a height of 263 m (863 ft), it ranks as the 461st highest waterfall in the world. Situated in Kalupahana in the Badulla District, this waterfall is 5 km (3.1 mi) away from the A4 Highway. The waterfall was formed by Kuda Oya, which is a tributary of the Walawe River. The Bambarakanda Falls can be found in a forest of pine trees."
+  },
+  "wd": {
+   "id": "Q37540",
+   "coord": [
+    6.7733333333333,
+    80.831111111111
+   ],
+   "commons": "Bambarakanda Falls",
+   "image": "Bambarakanda Waterfall.jpg"
+  },
+  "osm": [
+   {
+    "name": "Upper Bambarakanda Falls, West Haputale, Badulla District, Uva Province, Sri Lanka",
+    "lat": 6.7742969,
+    "lon": 80.8311072,
+    "type": "waterway/waterfall",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/6533610507"
+   }
+  ]
+ },
+ "dunhinda-falls": {
+  "wiki": {
+   "title": "Dunhinda Falls",
+   "coord": [
+    7.01666667,
+    81.06666667
+   ],
+   "image": "Dunhinda.jpg",
+   "item": "Q38347",
+   "extract": "Dunhinda Falls is a waterfall located about 5 kilometres (3.1 mi) from Badulla in the lower central hills of Sri Lanka.   \nThe waterfall, which is 64 metres (210 ft) high, is created by the Badulu Oya, a river that flows through Badulla. The name \"Dunhinda\" is derived from the Sinhala word dun (දුන්), meaning mist or smoke, referring to the smoky spray-like mist that rises at the base of the falls.\nDunhinda is one of the most popular and scenic waterfalls in Sri Lanka. Although it is not among the tallest waterfalls in the country, it is renowned for its dramatic appearance and surrounding natural beauty, and is often described as one of the most picturesque waterfalls on the island."
+  },
+  "wd": {
+   "id": "Q38347",
+   "coord": [
+    7.0166666666667,
+    81.066666666667
+   ],
+   "commons": "Dunhinda Falls",
+   "image": "SL Badulla asv2020-01 img24 Dunhinda Falls.jpg"
+  },
+  "osm": [
+   {
+    "name": "Dunhinda Falls, Badulla, Badulla District, Uva Province, 90000, Sri Lanka",
+    "lat": 7.0169435,
+    "lon": 81.063492,
+    "type": "waterway/waterfall",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/3301935943"
+   }
+  ]
+ },
+ "bakers-falls": {
+  "wiki": {
+   "title": "Baker's Falls",
+   "coord": [
+    6.79222222,
+    80.78944444
+   ],
+   "image": "SL_Horton_Plains_NP_asv2020-01_img11.jpg",
+   "item": "Q37307",
+   "extract": "Baker's Falls (Sinhala: බේකර් ඇල්ල Bekar Ælla, originally known as Gonagala Ella) is a famous waterfall in Horton Plains National Park in the Nuwara Eliya District of Sri Lanka. Approximately 20 metres (66 ft) high, the waterfall is formed by the Belihul Oya, a major tributary of the Walawe River. \nBaker's falls are 20 metres (66 ft) high and 25 m (82 ft) wide. The falls were named after British explorer and big game hunter Sir Samuel Baker, who is credited with discovering it in 1845 during his expeditions in the central highlands. \nBaker’s Falls is characterised by its twin cascades and rocky surroundings. The waterfall flows forcefully into a rock pool, creating a loud, misty spray that enhances its scenic charm. The plunge pool beneath the falls is estimated to be around 12 m (39 ft) deep, and has a reputation for being dangerous. Several accidents have been reported here, so swimming is discouraged.\n\n"
+  },
+  "wd": {
+   "id": "Q37307",
+   "coord": [
+    6.7922222222222,
+    80.789444444444
+   ],
+   "commons": "Baker's Falls",
+   "image": "SL Horton Plains NP asv2020-01 img11.jpg"
+  },
+  "osm": [
+   {
+    "name": "Gonagala Falls, Nuwara Eliya District, Central Province, Sri Lanka",
+    "lat": 6.7925595,
+    "lon": 80.789623,
+    "type": "waterway/waterfall",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/676861111"
+   }
+  ]
+ },
+ "st-clairs-falls": {
+  "wiki": {
+   "title": "St. Clair's Falls",
+   "coord": [
+    6.951178,
+    80.647877
+   ],
+   "image": "UG-LK_Photowalk_-_2018-03-25_-_St_Clairs_Falls_(1).jpg",
+   "item": "Q38350",
+   "extract": "St. Clair's Falls (Sinhala: සාන්ත ක්ලෙයාර් ඇල්ල) is one of the widest waterfalls in Sri Lanka and is commonly known as the \"Little Niagara of Sri Lanka\". It is one of six waterfalls affected by the Upper Kotmale Hydropower Project.\nThe falls are situated 3 kilometres (1.9 mi) west of the town of Talawakele on the Hatton-Talawakele Highway in Nuwara Eliya District. \nThe falls are located along the Kotmale Oya, a tributary of the Mahaweli River, as it cascades over three rock outcrops into a large pool, running through a tea estate, after which the falls are named.  The waterfalls consist of two falls called \"Maha Ella\" (Sinhalese \"The Greater Fall\"), which is 80 metres (260 ft) high and 50 metres (160 ft) wide and \"Kuda Ella\", (Sinhalese \"The Lesser Fall\"), which is 50 metres (160 ft) high and located immediately downstream of the main fall. St Clair's falls are the 20th highest waterfall in Sri Lanka."
+  },
+  "wd": {
+   "id": "Q38350",
+   "coord": [
+    6.9511777777778,
+    80.647877777778
+   ],
+   "commons": "St. Clair's Falls",
+   "image": "St.ClairsFalls-Srilanka.JPG"
+  },
+  "osm": []
+ },
+ "devon-falls": {
+  "wiki": {
+   "title": "Devon Falls",
+   "coord": [
+    6.95166667,
+    80.62972222
+   ],
+   "image": "UG-LK_Photowalk_-_2018-03-25_-_Devon_Falls_(2).jpg",
+   "item": "Q37551",
+   "extract": "Devon Falls, known as the 'Veil of the Valley', is a waterfall in Sri Lanka, situated 6 km (3.7 mi) west of Talawakele, Nuwara Eliya District on the A7 highway. The falls is named after a pioneer English coffee planter called Devon, whose plantation was situated nearby. The waterfall is 97 m (318 ft) high and is the 19th highest in the country. The falls are formed by a tributary of Kothmale Oya, which is a tributary of Mahaweli River. The elevation of Devon Falls is 1,140 m (3,740 ft) above sea level."
+  },
+  "wd": {
+   "id": "Q37551",
+   "coord": [
+    6.9516666666667,
+    80.629722222222
+   ],
+   "commons": "Devon Falls",
+   "image": "UG-LK Photowalk - 2018-03-25 - Devon Falls (2).jpg"
+  },
+  "osm": [
+   {
+    "name": "Devon Falls, Madakumbura State Road, Madakumbura State, Watagoda, Nuwara Eliya District, Central Province, 22120, Sri Lanka",
+    "lat": 6.9515033,
+    "lon": 80.6301127,
+    "type": "tourism/attraction",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/247212347"
+   }
+  ]
+ },
+ "lovers-leap-falls": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Lover's Leap Waterfall, Nuwara Eliya, Nuwara Eliya District, Central Province, 22200, Sri Lanka",
+    "lat": 6.9784844,
+    "lon": 80.7867203,
+    "type": "waterway/waterfall",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/3254826636"
+   }
+  ]
+ },
+ "bopath-ella": {
+  "wiki": {
+   "title": "Bopath Ella Falls",
+   "coord": [
+    6.8,
+    80.36666667
+   ],
+   "image": "Bopath_Ella.ogv",
+   "item": "Q37738",
+   "extract": "Bopath Ella (Sinhala: බෝපත් ඇල්ල) is a waterfall situated in the Ratnapura District of Sri Lanka. It has a shape very similar to the leaf of the Sacred fig or \"Bo\" (බෝ) tree, which has earned it this name. The waterfall is a major tourist attraction in the country. Local myths say that it is haunted and that it hides a treasure trove."
+  },
+  "wd": {
+   "id": "Q37738",
+   "coord": [
+    6.8,
+    80.366666666667
+   ],
+   "commons": "Bopath Ella Falls",
+   "image": "Bopath Falls.jpg"
+  },
+  "osm": [
+   {
+    "name": "Bopath Ella, Higgashena-Devipahala Road, Keeragala, Ratnapura District, Sabaragamuwa Province, 70550, Sri Lanka",
+    "lat": 6.8017623,
+    "lon": 80.3692116,
+    "type": "tourism/viewpoint",
+    "district": "Ratnapura District",
+    "province": "Sabaragamuwa Province",
+    "id": "node/3517289196"
+   }
+  ]
+ },
+ "laxapana-falls": {
+  "wiki": {
+   "title": "Laxapana Falls",
+   "coord": [
+    6.9,
+    80.5
+   ],
+   "image": "Laxapana_falls_1.JPG",
+   "item": "Q6505129",
+   "extract": "Laxapana Falls is, at 126 m (413 ft) high, the 8th highest waterfall in Sri Lanka and 625th highest in the world. It is situated in Maskeliya area in Nuwara Eliya District, about 16 km (10 mi) from Maskeliya town on Maskeliya-Norton Bridge road, in a village called Kiriwan Eliya. It is formed by Maskeliya Oya near the confluence of Kehelgamu Oya and Maskeliya Oya which forms Kelani River. The falls gives its name to twin hydroelectric power stations, Old Laxapana Power Station which generates 50 MW of electricity and New Laxapana Power Station which generates 100 MW."
+  },
+  "wd": {
+   "id": "Q6505129",
+   "coord": [
+    6.9,
+    80.5
+   ],
+   "commons": "Laxapana Falls",
+   "image": "Laxapana falls 1.JPG"
+  },
+  "osm": [
+   {
+    "name": "Laxapana Falls, Kiriwan Eliya, Nuwara Eliya District, Central Province, Sri Lanka",
+    "lat": 6.899106,
+    "lon": 80.5009038,
+    "type": "waterway/waterfall",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/3207148721"
+   }
+  ]
+ },
+ "sera-ella": {
+  "wiki": {
+   "title": "Sera Ella",
+   "coord": [
+    7.588304,
+    80.7549405
+   ],
+   "image": "Sera_Ella_Falls.jpg",
+   "item": "Q25104534",
+   "extract": "Sera Ella (Sinhala:සේර ඇල්ල) is a waterfall located in Pothatawela village, a place near Laggala in the Matale District of Sri Lanka. It is formed by the waters of Kitul Canal which runs down Kaudagammana peak and the Hunumadala River, which flows from the mountains of Gonamada and Deyuthu Gammmaduwa, combining to form the Puwakpitiya River, a waterway which joins Thelgamu Oya to create the waterfall at its point of joining."
+  },
+  "wd": {
+   "id": "Q25104534",
+   "coord": [
+    7.588304,
+    80.7549405
+   ],
+   "commons": null,
+   "image": "Sera Ella Falls.jpg"
+  },
+  "osm": [
+   {
+    "name": "Sera Ella Water Fall, Sera Ella Footpath, Dambagahamada, Poththatawela, Matale District, Central Province, Sri Lanka",
+    "lat": 7.588254,
+    "lon": 80.7552087,
+    "type": "tourism/viewpoint",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "node/5043038322"
+   }
+  ]
+ },
+ "aberdeen-falls": {
+  "wiki": {
+   "title": "Aberdeen Falls",
+   "coord": [
+    6.94833333,
+    80.50194444
+   ],
+   "image": "Aberdeen_falls_sri_lanka.JPG",
+   "item": "Q37408",
+   "extract": "Aberdeen Falls (sinhala: ඇබර්ඩීන් දිය ඇල්ල) is a 98 m (322 ft) high waterfall on the Kehelgamu Oya near Ginigathena, in the Nuwara Eliya District of Sri Lanka. Kehelgamu Oya is a major tributary of the Kelani River. The waterfall is ranked as the 18th highest on the Island.\nThe naturally formed rock formations at the base of the waterfall allow visitors to walk behind the curtain of water. This makes it one of the few waterfalls in Sri Lanka that can be viewed from the inside. The waterfall is characterized by its two-tiered cascade. The water descends over two distinct and closely spaced vertical drops. The upper tier is more gradual, while the lower tier has a more pronounced drop where the water plunges into a pool at the base of the waterfall. A large plunge pool is located at the base of the waterfall."
+  },
+  "wd": {
+   "id": "Q37408",
+   "coord": [
+    6.95,
+    80.5
+   ],
+   "commons": "Aberdeen Falls",
+   "image": "Aberdeen falls sri lanka.JPG"
+  },
+  "osm": []
+ },
+ "gartmore-falls": {
+  "wiki": {
+   "title": "Gartmore Falls",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Sri Pada Falls (Adam Peak's Falls), Gartmore Estate, Nuwara Eliya District, Central Province, 22070, Sri Lanka",
+    "lat": 6.798623,
+    "lon": 80.5487307,
+    "type": "waterway/waterfall",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/2714398571"
+   },
+   {
+    "name": "Moray Falls, Gartmore Estate, Nuwara Eliya District, Central Province, 22070, Sri Lanka",
+    "lat": 6.7983418,
+    "lon": 80.5426007,
+    "type": "waterway/waterfall",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/2611001772"
+   }
+  ]
+ },
+ "bomburu-ella": {
+  "wiki": {
+   "title": "Bomburu Ella",
+   "coord": [
+    6.9475,
+    80.83083333
+   ],
+   "image": "Bomburu_ella_falls.jpg",
+   "item": "Q38384",
+   "extract": "Bomburu Ella, also known as Perawella Falls, is a waterfall in Uva-Paranagama Divisional Secretariat of Sri Lanka. It is located near the border of Nuwara Eliya and Badulla districts, approximately 15 km from Welimada town. The fall is about 50 m in height and 20 m in width and consists of several small waterfalls grouped together. The source of the falls is a lake located in the central highlands of Sri Lanka. Renowned as the widest waterfall in the country, it is composed of several smaller cascades that converge to form a single, expansive waterfall."
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Bomburu Ella, Nuwara Eliya, Nuwara Eliya District, Central Province, 90364, Sri Lanka",
+    "lat": 6.9473172,
+    "lon": 80.8306935,
+    "type": "waterway/waterfall",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/3833099699"
+   }
+  ]
+ },
+ "kirindi-ella": {
+  "wiki": {
+   "title": "Kirindi Ella",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Luxor Kirindi Ella, Diyatalawa-Bandarawela Road, Hope, Kahagolla, Badulla District, Uva Province, 90100, Sri Lanka",
+    "lat": 6.8197999,
+    "lon": 80.9833775,
+    "type": "tourism/hotel",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/13039079801"
+   },
+   {
+    "name": "Kirindi Ella Waterfall Pelmadulla, Kuttapitiya Road, Pelmadulla, Ratnapura District, Sabaragamuwa Province, Sri Lanka",
+    "lat": 6.6422499,
+    "lon": 80.5646175,
+    "type": "tourism/attraction",
+    "district": "Ratnapura District",
+    "province": "Sabaragamuwa Province",
+    "id": "node/4502013947"
+   }
+  ]
+ },
+ "hunnas-falls": {
+  "wiki": {
+   "title": "Hunnas Falls",
+   "coord": [
+    7.4019,
+    80.6897
+   ],
+   "image": "Hunnas_Falls_Starting_Point.jpg",
+   "item": "Q5943668",
+   "extract": "Hunnas waterfall, also known as Hunnasgiriya falls, is located about 22 kilometres (14 mi) from Kandy, Sri Lanka. It is located in Matale District near the village of Elkaduwa. There are two roads to reach Hunnas waterfall, one is coming from Matale to Elkaduwa, and the other is Wattegama (Kandy) to Elkaduwa. \nThis waterfall is 48 metres (157 ft) high and at a height of 1,765 metres (5,791 ft) above sea level. It is a man-made waterfall, which is located in the landscaped garden of the Hunas Falls Hotel. It is fed by a stream from the nearby Hunnasgiriya mountain peak. Apart from the main fall, several streams can be seen during rainy seasons."
+  },
+  "wd": {
+   "id": "Q5943668",
+   "coord": [
+    7.401944444444444,
+    80.68972222222222
+   ],
+   "commons": null,
+   "image": null
+  },
+  "osm": []
+ },
+ "dunsinane-falls": {
+  "wiki": {
+   "title": "Dunsinane Falls",
+   "coord": [
+    7.01172222,
+    80.70566667
+   ],
+   "image": "Dunsinane_Falls.jpg",
+   "item": "Q19710937",
+   "extract": "Dunsinane Falls (or Pundalu Oya Falls) (Sinhala: ඩන්සිනන් දියඇල්ල) is a waterfall in Nuwara Eliya District of Sri Lanka. It is situated in Pundaluoya village and between the Tea estates known as Dunsinane (named after Dunsinane Hill in Scotland) and Sheen. Therefore, sometimes this falls is called as Dunsinane Sheen falls. The waterfall is created by the Pundalu Oya river which is a tributary of Kotmale Oya."
+  },
+  "wd": {
+   "id": "Q19710937",
+   "coord": [
+    7.01172222,
+    80.70566667
+   ],
+   "commons": "Dunsinane Falls",
+   "image": "Dunsinane Falls.jpg"
+  },
+  "osm": [
+   {
+    "name": "Pundalu Oya (Dunsinane) Ella Falls, Dunsinane, Nuwara Eliya District, Central Province, 22120, Sri Lanka",
+    "lat": 7.0060363,
+    "lon": 80.6881134,
+    "type": "waterway/waterfall",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/5549946421"
+   }
+  ]
+ },
+ "negombo": {
+  "wiki": {
+   "title": "Negombo",
+   "coord": [
+    7.21111111,
+    79.83861111
+   ],
+   "image": "Negombo_Beach_resort_pool_(Unsplash).jpg",
+   "item": "Q668616",
+   "extract": "Negombo (Sinhala: මීගමුව, romanized: Mîgamuwa, IPA: [miːɡəmuʋə], Tamil: நீர்கொழும்பு, romanized: Nīrkoḻumpu, IPA: [n̪iːɾxoɻumbɯ]), also known as Punchi Romaya (Little Rome) and Mîpura (city of bees), is a major city in Sri Lanka, situated on the west coast and at the mouth of the Negombo Lagoon, in the Western Province, 38 km (24 mi) from Colombo via the Colombo–Katunayake Expressway and the nearest major city from the Bandaranaike International Airport (about 9 km distance).\nNegombo is a major commercial centre in the country and the largest city in Gampaha District, and is also the administrative centre of Negombo Division.  Negombo has a population of about 142,136 within its divisional secretariat division. Negombo municipal boundary is fully extended throughout its Divisional Secretariat area.\nNegombo is known for its long sandy beaches and centuries old fishing industry. Negombo has a large bilingual (Sinhala/Tamil) population with a large Christian majority."
+  },
+  "wd": {
+   "id": "Q668616",
+   "coord": [
+    7.2111111111111,
+    79.838611111111
+   ],
+   "commons": "Negombo",
+   "image": "SL Negombo asv2020-01 img02 Dutch canal.jpg"
+  },
+  "osm": [
+   {
+    "name": "Negombo Beach Park, Ettukala, Gampaha District, Western Province, Sri Lanka",
+    "lat": 7.2424579,
+    "lon": 79.8408979,
+    "type": "natural/beach",
+    "district": "Gampaha District",
+    "province": "Western Province",
+    "id": "way/276371680"
+   }
+  ]
+ },
+ "tangalle": {
+  "wiki": {
+   "title": "Tangalle",
+   "coord": [
+    6.01666667,
+    80.78333333
+   ],
+   "image": null,
+   "item": "Q598658",
+   "extract": "Tangalle (Sinhala තංගල්ල [ˈtaŋɡalːə], Tamil: தங்காலை) (also known as Tangalla) is a large town in Hambantota District, Southern Province, Sri Lanka, governed by an Urban Council. It is one of the largest towns in southern province. It is located 195 km (121 mi) south of Colombo and 35 km (22 mi) east of Matara. It has a mild climate, in comparison to the rest of the district, and sandy beaches.\nTangalle is a regionally important fishing port, situated on one of the largest bays in Sri Lanka, which is protected from the ocean by an enclosing reef. It is a centre of tourism and a popular holiday destination on the south coast. In the town centre there is an old Dutch fort which is used as a prison today. The Dutch and subsequently the British used Tangalle as an important anchorage on the southern coast of the island. The Dutch Fort, Rest House and Court House are a few remaining examples of Dutch architecture in Tangalle."
+  },
+  "wd": {
+   "id": "Q598658",
+   "coord": [
+    6.024,
+    80.7911
+   ],
+   "commons": "Tangalle",
+   "image": "Tangalle harbour.jpg"
+  },
+  "osm": [
+   {
+    "name": "Rekawa Beach, Kotuwegoda, Tangalle, Hambantota District, Southern Province, Sri Lanka",
+    "lat": 6.0353003,
+    "lon": 80.8033605,
+    "type": "natural/beach",
+    "district": "Hambantota District",
+    "province": "Southern Province",
+    "id": "relation/5892245"
+   },
+   {
+    "name": "Paravi Wella Beach, Kotuwegoda, Tangalle, Hambantota District, Southern Province, Sri Lanka",
+    "lat": 6.0226458,
+    "lon": 80.800765,
+    "type": "natural/beach",
+    "district": "Hambantota District",
+    "province": "Southern Province",
+    "id": "relation/5892198"
+   },
+   {
+    "name": "Oceana Beach Cafe & Seafood Restaurant, Parakrama Road, Tangalle, Kotuwegoda, Tangalle, Hambantota District, Southern Province, 82200, Sri Lanka",
+    "lat": 6.0265548,
+    "lon": 80.7974462,
+    "type": "amenity/restaurant",
+    "district": "Hambantota District",
+    "province": "Southern Province",
+    "id": "node/5338533737"
+   },
+   {
+    "name": "Ananthaya Beach Resort, Tomorrowland Road, Tangalle, Hambantota District, Southern Province, 82135, Sri Lanka",
+    "lat": 6.0526731,
+    "lon": 80.8654161,
+    "type": "tourism/guest_house",
+    "district": "Hambantota District",
+    "province": "Southern Province",
+    "id": "node/3634939796"
+   }
+  ]
+ },
+ "hiriketiya": {
+  "wiki": {
+   "title": "Hiriketiya",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Beach House, Hiriketiya, Dikwella, Matara District, Southern Province, 81200, Sri Lanka",
+    "lat": 5.9627833,
+    "lon": 80.707008,
+    "type": "amenity/cafe",
+    "district": "Matara District",
+    "province": "Southern Province",
+    "id": "node/6317900185"
+   }
+  ]
+ },
+ "mirissa": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Mirissa Beach, Mirissa, Matara District, Southern Province, Sri Lanka",
+    "lat": 5.9431556,
+    "lon": 80.4618001,
+    "type": "natural/beach",
+    "district": "Matara District",
+    "province": "Southern Province",
+    "id": "way/229404800"
+   }
+  ]
+ },
+ "weligama": {
+  "wiki": {
+   "title": "Weligama",
+   "coord": [
+    5.97388889,
+    80.42944444
+   ],
+   "image": "Weligama_Beach_in_Sri_Lanka.jpg",
+   "item": "Q3534843",
+   "extract": "Weligama (Sinhala: වැලිගම, Tamil: வெலிகாமம்) is a town on the south coast of Sri Lanka, located in Matara District, Southern Province, Sri Lanka, governed by an Urban Council. The name Weligama, literally means \"sandy village\" which refers to the area's sandy sweep bay. It is approximately 144 kilometres (89 mi) south of Colombo and is situated at an elevation of 9 metres (30 ft) above the sea level.\n\n"
+  },
+  "wd": {
+   "id": "Q3534843",
+   "coord": [
+    5.975,
+    80.429722222222
+   ],
+   "commons": "Weligama",
+   "image": "Weligama Beach in Sri Lanka.jpg"
+  },
+  "osm": [
+   {
+    "name": "Weligama Beach, Weligama, Matara District, Southern Province, Sri Lanka",
+    "lat": 5.9688378,
+    "lon": 80.4251596,
+    "type": "natural/beach",
+    "district": "Matara District",
+    "province": "Southern Province",
+    "id": "way/392336871"
+   }
+  ]
+ },
+ "unawatuna": {
+  "wiki": {
+   "title": "Unawatuna",
+   "coord": [
+    6.01833333,
+    80.2525
+   ],
+   "image": "Unawatuna.jpg",
+   "item": "Q651301",
+   "extract": "Unawatuna is a coastal town in Galle district of Sri Lanka. Unawatuna is a major tourist attraction in Sri Lanka and known for its beach and corals. It is a suburb of Galle, about five kilometres (three miles) southeast of the city center and approximately 108 kilometres (67 mi) south of Colombo. Unawatuna is situated at an elevation of 5 metres (16 ft) above sea level. Despite significant development in the last decade it is still home to the endangered and endemic purple-faced langur, an unusually shy monkey species only found in Sri Lanka's forests.\n\n"
+  },
+  "wd": {
+   "id": "Q651301",
+   "coord": [
+    6.0166667,
+    80.25
+   ],
+   "commons": "Unawatuna",
+   "image": "Unawatuna.jpg"
+  },
+  "osm": [
+   {
+    "name": "Unawatuna, Rumassala, Galle District, Southern Province, Sri Lanka",
+    "lat": 6.0081669,
+    "lon": 80.2443683,
+    "type": "natural/beach",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "way/303723769"
+   },
+   {
+    "name": "Delawella Beach, Unawatuna, Heenatigala Junction, Galle District, Southern Province, Sri Lanka",
+    "lat": 6.0017329,
+    "lon": 80.259496,
+    "type": "natural/beach",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "way/481558086"
+   },
+   {
+    "name": "White Jungle beach, Unawatuna, Rumassala, Galle District, Southern Province, Sri Lanka",
+    "lat": 6.0175495,
+    "lon": 80.2377513,
+    "type": "natural/beach",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "relation/7371234"
+   }
+  ]
+ },
+ "hikkaduwa": {
+  "wiki": {
+   "title": "Hikkaduwa",
+   "coord": null,
+   "image": "Hikkaduwa3.JPG",
+   "item": "Q1618065",
+   "extract": "Hikkaduwa, in south-west of Sri Lanka, is a large coastal area with eleven different villages over 6.5 km (4.0 mi) on the Indian Ocean, and 3 km (1.9 mi) inland, in the Galle District.\nLocated in the Southern Province of Sri Lanka, this area is under the dual jurisdiction of the Hikkaduwa Urban Council and the Hikkaduwa Divisional Secretariat with 24 km (15 mi) of coastline on the Indian Ocean.\nThe Hikkaduwa region is divided into several main areas (from north to south): the townsite; the tourist hub (from Baddegama Rd: Wewala; Narigama [partly residential area]; and the upmarket area of Thiranagama, which borders Narigama Beach, a 3 km (1.9 mi) stretch of sand extending from Narigama, running along Patuwatha down south to Dodanduwa."
+  },
+  "wd": {
+   "id": "Q1618065",
+   "coord": [
+    6.141084,
+    80.100034
+   ],
+   "commons": "Hikkaduwa",
+   "image": "Map of Hikkaduwa Town and its Neighbourhoods--Map of the Southern and Eastern Villages.png"
+  },
+  "osm": [
+   {
+    "name": "Hikkaduwa Beach, Hikkaduwa, Galle District, Southern Province, Sri Lanka",
+    "lat": 6.1346944,
+    "lon": 80.0997142,
+    "type": "natural/beach",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "way/195275709"
+   }
+  ]
+ },
+ "arugam-bay": {
+  "wiki": {
+   "title": "Arugam Bay",
+   "coord": [
+    6.85,
+    81.83333333
+   ],
+   "image": "Beach_of_Arugam_Bay.jpg",
+   "item": "Q4802027",
+   "extract": "Arugam Bay (Tamil: அறுகம் குடா, romanized: Aṟukam kuṭā; Sinhala: ආරුගම් බොක්ක, romanized: ārugam bokka), is situated on the Indian Ocean in the dry zone of Sri Lanka's southeast coast, and a historic settlement of the ancient Batticaloa Territory (Mattakallappu Desam). \n\n"
+  },
+  "wd": {
+   "id": "Q4802027",
+   "coord": [
+    6.85,
+    81.833333333333
+   ],
+   "commons": "Arugam Bay",
+   "image": "Arugam bay beach.jpg"
+  },
+  "osm": [
+   {
+    "name": "Arugam Bay, Ampara District, Eastern Province, 32506, Sri Lanka",
+    "lat": 6.8468506,
+    "lon": 81.8306961,
+    "type": "place/village",
+    "district": "Ampara District",
+    "province": "Eastern Province",
+    "id": "node/1874239446"
+   },
+   {
+    "name": "Arugam Bay, Ampara District, Eastern Province, Sri Lanka",
+    "lat": 6.85051,
+    "lon": 81.8367517,
+    "type": "natural/bay",
+    "district": "Ampara District",
+    "province": "Eastern Province",
+    "id": "way/447948760"
+   },
+   {
+    "name": "Arugam Bay, Pottuvil, Ampara District, Eastern Province, Sri Lanka",
+    "lat": 6.8617416,
+    "lon": 81.8368731,
+    "type": "natural/beach",
+    "district": "Ampara District",
+    "province": "Eastern Province",
+    "id": "way/176935534"
+   }
+  ]
+ },
+ "nilaveli": {
+  "wiki": {
+   "title": "Nilaveli",
+   "coord": [
+    8.68333333,
+    81.2
+   ],
+   "image": "Nillaveli_Beach.JPG",
+   "item": "Q7036906",
+   "extract": "Nilaveli (Tamil: நிலாவெளி, romanized: Nilāveḷi; Sinhala: නිල්වැල්ල, romanized: Nilvælla) is a coastal resort town and suburb of the Trincomalee District, Sri Lanka located 16 km northwest of the city of Trincomalee.  A historically popular Tamil village and tourist destination of the district alongside the nearby Uppuveli, the numbers of visitors declined following the 2004 Indian Ocean tsunami and Sri Lankan Civil War, but have risen again since 2010.\nPigeon Island National Park, one of the two marine national parks of the region is situated 1 km off the coast of Nilaveli, its many species of vegetation, coral and reef fish contributing to Nilaveli's rich biodiversity.\n\n"
+  },
+  "wd": {
+   "id": "Q7036906",
+   "coord": [
+    8.68333333,
+    81.2
+   ],
+   "commons": "Nilaveli",
+   "image": "Nillaveli Beach.JPG"
+  },
+  "osm": [
+   {
+    "name": "Nilaveli Beach, Irakkandi, Trincomalee District, Eastern Province, Sri Lanka",
+    "lat": 8.698386,
+    "lon": 81.192893,
+    "type": "natural/beach",
+    "district": "Trincomalee District",
+    "province": "Eastern Province",
+    "id": "way/1578197232"
+   }
+  ]
+ },
+ "uppuveli": {
+  "wiki": {
+   "title": "Uppuveli",
+   "coord": null,
+   "image": "Uppveli_Beach_in_Trincomalee,_Sri_Lanka.jpg",
+   "item": "Q15061644",
+   "extract": "Uppuveli (Tamil: உப்புவெளி) is a gold sand coastal resort town of the Trincomalee District, Sri Lanka located in the suburb of Sambalativu, 6 km northwest of the city of Trincomalee.  A historically popular tourist destination of the island alongside the nearby Nilaveli, the numbers of visitors declined following the 2004 Indian Ocean Tsunami and Sri Lankan Civil War, but have risen again since 2010. It is home to the Salli Muthumariamman Kovil on its coast."
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Uppuveli Beach, Trincomalee, Trincomalee District, Eastern Province, Sri Lanka",
+    "lat": 8.5987375,
+    "lon": 81.2226276,
+    "type": "natural/beach",
+    "district": "Trincomalee District",
+    "province": "Eastern Province",
+    "id": "way/187164885"
+   }
+  ]
+ },
+ "pasikudah": {
+  "wiki": {
+   "title": "Pasikudah",
+   "coord": null,
+   "image": "Pasikudah_beach.JPG",
+   "item": "Q7142136",
+   "extract": "Pasikudah or Pasikuda (Tamil: பாசிக்குடா; Sinhala: පාසිකුඩා; (Pronounced Paasikkudah - historic Tamil translation \"Green-Algae-Bay\") is a coastal resort town located 35 kilometers northwest of Batticaloa, Batticaloa District, Sri Lanka. Historically a small Tamil hamlet alongside nearby Kalkudah, it used to be a popular tourist destination. However, it suffered huge devastation following  the 2004 Indian Ocean tsunami and the Sri Lankan civil war. Foreign travel to Pasikudah has recently increased due to growth in investment and development. It is home to the Pasikudah Mariamman temple. Pasikudah is easily accessible from the cities of Trincomalee and Batticaloa. The nearest airport is Batticaloa Airport, which has scheduled flights operating from Colombo Bandaranaike International Airport."
+  },
+  "wd": {
+   "id": "Q7142136",
+   "coord": [
+    7.7333333333333,
+    81.616666666667
+   ],
+   "commons": "Pasikudah",
+   "image": "Pasikudah beach.JPG"
+  },
+  "osm": [
+   {
+    "name": "Pasikudah Beach, Pasikudah, Batticaloa District, Eastern Province, Sri Lanka",
+    "lat": 7.9294868,
+    "lon": 81.5613931,
+    "type": "natural/beach",
+    "district": "Batticaloa District",
+    "province": "Eastern Province",
+    "id": "way/179218768"
+   }
+  ]
+ },
+ "kalkudah": {
+  "wiki": {
+   "title": "Kalkudah",
+   "coord": [
+    8.11666667,
+    79.71666667
+   ],
+   "image": "Kalkudah_Beach.jpg",
+   "item": "Q6353436",
+   "extract": "Kalkudah or Kalkuda (Pronounced Kal-Kuda, Tamil translation rock-bay) is a coastal resort town located about 35 kilometers northwest of Batticaloa, Batticaloa District, Sri Lanka.  The 2004 Indian Ocean tsunami severely damaged Sri Lanka’s tourism sector, causing extensive damage to the tourist infrastructure and threatening tens of thousands of livelihoods. The subsequent civil conflict further depressed visitor numbers to coastal resorts on the east coast, including Kalkudah and Pasikudah. After the end of the war and reconstruction efforts, the region has seen renewed investment in the tourism infrastructure and a gradual return of tourists.\nIn recent time, Kalkudah receives plenty of visitors to Pasikudah beach."
+  },
+  "wd": {
+   "id": "Q6353436",
+   "coord": [
+    8.11667,
+    79.7167
+   ],
+   "commons": "Kalkudah",
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Beach, Kalkudah Road, Kalkudah, Batticaloa District, Eastern Province, 30414, Sri Lanka",
+    "lat": 7.9154315,
+    "lon": 81.5675397,
+    "type": "amenity/water_point",
+    "district": "Batticaloa District",
+    "province": "Eastern Province",
+    "id": "node/5828304185"
+   }
+  ]
+ },
+ "kalpitiya": {
+  "wiki": {
+   "title": "Kalpitiya",
+   "coord": [
+    8.16666667,
+    79.71666667
+   ],
+   "image": "SL_Kalpitiya_asv2020-01_img4_Fishery_harbour.jpg",
+   "item": "Q14220105",
+   "extract": "Kalpitiya (Sinhala: කල්පිටිය, romanized: Kalpiṭiya, Tamil: கற்பிட்டி, romanized: Kaṟpiṭṭi) is a coastal town located in western region of Puttalam District. The Kalpitiya peninsula consists of a total fourteen islands. It is developing as a tourist destination."
+  },
+  "wd": {
+   "id": "Q14220105",
+   "coord": [
+    8.16666667,
+    79.71666667
+   ],
+   "commons": "Kalpitiya",
+   "image": "SL Kalpitiya asv2020-01 img6 Dutch fort.jpg"
+  },
+  "osm": [
+   {
+    "name": "Kalpitiya, Puttalam District, North Western Province, 61360, Sri Lanka",
+    "lat": 8.2368062,
+    "lon": 79.7661508,
+    "type": "place/village",
+    "district": "Puttalam District",
+    "province": "North Western Province",
+    "id": "node/1150550162"
+   }
+  ]
+ },
+ "bentota": {
+  "wiki": {
+   "title": "Bentota",
+   "coord": [
+    6.42,
+    80
+   ],
+   "image": "Sri_Lanka,_Bentota,_beach_(2).JPG",
+   "item": "Q4890663",
+   "extract": "Bentota is a coastal town in Sri Lanka, located in the Galle District of the Southern Province. It is approximately 65 kilometres (40 mi) south of Colombo and 56 kilometres (35 mi) north of Galle. Bentota is situated on the southern bank of the Bentota River mouth, at an elevation of 3 metres (9.8 ft) above the sea level."
+  },
+  "wd": {
+   "id": "Q4890663",
+   "coord": [
+    6.42,
+    80
+   ],
+   "commons": "Bentota",
+   "image": "TurtlesNesting.jpg"
+  },
+  "osm": [
+   {
+    "name": "Bentota, Galle District, Southern Province, Sri Lanka",
+    "lat": 6.4290746,
+    "lon": 79.9943317,
+    "type": "natural/beach",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "way/128600426"
+   }
+  ]
+ },
+ "dickwella-beach": {
+  "wiki": {
+   "title": "Dikwella",
+   "coord": [
+    5.96666667,
+    80.68333333
+   ],
+   "image": "Budda_Dickwella_Sri_Lanka.jpg",
+   "item": "Q1210193",
+   "extract": "Dikwella, also known as Dickwella and as Dikwella South, is a small coastal market town in the Matara district in Southern Province of Sri Lanka. It is located 22 km (14 mi) east of the city of Matara. Dikwella is noted for its long sandy beach which is protected by headlands, reefs and sand-bars, making it safer for swimming.\nDikwella is the location of Sri Lanka's largest seated Buddha statue, which is 50 metres (160 ft) tall. Walls in the rooms of the building behind the statue are decorated with a 'library' of colourful pictures depicting scenes from the life of the Buddha and punishments of miscreants."
+  },
+  "wd": {
+   "id": "Q1210193",
+   "coord": [
+    5.96666667,
+    80.695
+   ],
+   "commons": null,
+   "image": "Dickwella wesak-perahera.jpg"
+  },
+  "osm": [
+   {
+    "name": "Dickwella beach, Dikwella, Matara District, Southern Province, Sri Lanka",
+    "lat": 5.9620378,
+    "lon": 80.6998544,
+    "type": "natural/beach",
+    "district": "Matara District",
+    "province": "Southern Province",
+    "id": "way/320947732"
+   },
+   {
+    "name": "Dikwella Beach, Dikwella, Matara District, Southern Province, Sri Lanka",
+    "lat": 5.9612651,
+    "lon": 80.6868353,
+    "type": "natural/beach",
+    "district": "Matara District",
+    "province": "Southern Province",
+    "id": "way/317928248"
+   }
+  ]
+ },
+ "kudawella-beach": {
+  "wiki": {
+   "title": "Hummanaya",
+   "coord": [
+    5.9778905,
+    80.7369175
+   ],
+   "image": "Hummanaya-1.jpg",
+   "item": "Q5940915",
+   "extract": "Hummanaya Blowhole is the only known blowhole in Sri Lanka and it is considered to be the second largest blowhole in the world. Hummanaya (Sinhala: හුම්මානය = හූ+මානය) refers to the noise, \"hoo\", that can be heard a distance away when the blowhole is active.\n\n"
+  },
+  "wd": {
+   "id": "Q5940915",
+   "coord": [
+    5.9778905,
+    80.7369175
+   ],
+   "commons": null,
+   "image": "Hummanaya-1.jpg"
+  },
+  "osm": [
+   {
+    "name": "Kudawella, Hambantota District, Southern Province, 81200, Sri Lanka",
+    "lat": 5.9796329,
+    "lon": 80.7333273,
+    "type": "place/village",
+    "district": "Hambantota District",
+    "province": "Southern Province",
+    "id": "node/3248030104"
+   },
+   {
+    "name": "Kudawella, Hambantota District, Southern Province, Sri Lanka",
+    "lat": 5.9823827,
+    "lon": 80.7309844,
+    "type": "landuse/residential",
+    "district": "Hambantota District",
+    "province": "Southern Province",
+    "id": "relation/5846793"
+   }
+  ]
+ },
+ "rekawa-beach": {
+  "wiki": {
+   "title": "Rekawa",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Rekawa Beach, Kotuwegoda, Tangalle, Hambantota District, Southern Province, Sri Lanka",
+    "lat": 6.0353003,
+    "lon": 80.8033605,
+    "type": "natural/beach",
+    "district": "Hambantota District",
+    "province": "Southern Province",
+    "id": "relation/5892245"
+   }
+  ]
+ },
+ "polhena-beach": {
+  "wiki": {
+   "title": "Polhena",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Polhena Beach, Thotamuna, Weliweriya (SP), Polhena, Matara District, Southern Province, Sri Lanka",
+    "lat": 5.9361875,
+    "lon": 80.5256355,
+    "type": "natural/beach",
+    "district": "Matara District",
+    "province": "Southern Province",
+    "id": "way/170181121"
+   }
+  ]
+ },
+ "dalawella-beach": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Eka Beach, 442, Galle Road, Kaluwella, Galle, Galle District, Southern Province, 80600, Sri Lanka",
+    "lat": 6.0023254,
+    "lon": 80.2593008,
+    "type": "tourism/guest_house",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "node/3081242181"
+   }
+  ]
+ },
+ "jungle-beach": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Jungle Beach, Jungle Beach road, Unawatuna, Rumassala, Galle District, Southern Province, 80600, Sri Lanka",
+    "lat": 6.0119744,
+    "lon": 80.2391711,
+    "type": "tourism/hotel",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "node/3081359024"
+   }
+  ]
+ },
+ "secret-beach-mirissa": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Secret Beach, Mirissa, Matara District, Southern Province, Sri Lanka",
+    "lat": 5.9435116,
+    "lon": 80.4502288,
+    "type": "natural/beach",
+    "district": "Matara District",
+    "province": "Southern Province",
+    "id": "way/573467082"
+   }
+  ]
+ },
+ "peanut-farm-beach": {
+  "wiki": null,
+  "wd": null,
+  "osm": []
+ },
+ "marble-beach": {
+  "wiki": {
+   "title": "Marble Beach, Sri Lanka",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Marble Beach, Trincomalee, Trincomalee District, Eastern Province, Sri Lanka",
+    "lat": 8.5122958,
+    "lon": 81.21047,
+    "type": "natural/beach",
+    "district": "Trincomalee District",
+    "province": "Eastern Province",
+    "id": "way/316635383"
+   }
+  ]
+ },
+ "casuarina-beach": {
+  "wiki": {
+   "title": "Casuarina Beach",
+   "coord": null,
+   "image": "Casuarina_Beach_1.jpg",
+   "item": "Q5050932",
+   "extract": "Casuarina Beach (also Casoorina, Cashoorina) is in Karainagar, Jaffna District, Sri Lanka, about 20 kilometres (12 mi) from Jaffna. The 1.5 km long white sand beach is considered to be the best beach in the Jaffna Peninsula. The beach is named after the Casuarina trees that grow on the shore.\n\n"
+  },
+  "wd": {
+   "id": "Q5050932",
+   "coord": null,
+   "commons": "Casuarina Beach",
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Casuarina Beach, Karainagar, Jaffna District, Northern Province, Sri Lanka",
+    "lat": 9.7631004,
+    "lon": 79.8876687,
+    "type": "natural/beach",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "way/364998120"
+   },
+   {
+    "name": "Casuarina Beach, Karainagar, Jaffna District, Northern Province, Sri Lanka",
+    "lat": 9.7621638,
+    "lon": 79.8847676,
+    "type": "place/locality",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "node/3220249174"
+   },
+   {
+    "name": "Casuarina Beach, Beach Access Path, Karainagar, Jaffna District, Northern Province, Sri Lanka",
+    "lat": 9.7623085,
+    "lon": 79.8858088,
+    "type": "tourism/viewpoint",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "node/1642999046"
+   }
+  ]
+ },
+ "koggala-beach": {
+  "wiki": {
+   "title": "Koggala",
+   "coord": [
+    5.99027778,
+    80.3225
+   ],
+   "image": "Koggala.JPG",
+   "item": "Q2536094",
+   "extract": "Koggala (Sinhala: කොග්ගල, romanized: Koggala; Tamil: கொக்கலை, romanized: Kokkalai) is a small coastal town, situated at the edge of a lagoon on the south coast of Sri Lanka, located in Galle District, Southern Province, Sri Lanka, governed by an Urban Council. Koggala is bounded on one side by a reef, and on the other by a large lake, Koggala Lake, into which the numerous tributaries of the Koggala Oya drain. It is approximately 139 kilometres (86 mi) south of Colombo and is situated at an elevation of 3 metres (9.8 ft) above sea level."
+  },
+  "wd": {
+   "id": "Q2536094",
+   "coord": [
+    5.98962,
+    80.32666
+   ],
+   "commons": "Koggala, Sri Lanka",
+   "image": "Koggala.JPG"
+  },
+  "osm": [
+   {
+    "name": "Koggala Beach, Habaraduwa, Galle District, Southern Province, Sri Lanka",
+    "lat": 5.9897762,
+    "lon": 80.3196714,
+    "type": "natural/beach",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "way/394241360"
+   }
+  ]
+ },
+ "anuradhapura": {
+  "wiki": {
+   "title": "Anuradhapura",
+   "coord": [
+    8.335,
+    80.41083333
+   ],
+   "image": "Ruwanweli_Maha_Saaya.jpg",
+   "item": "Q5724",
+   "extract": "Anuradhapura (Sinhala: අනුරාධපුරය, romanised: Anurādhapuraya, IPA: [ənuraːd̪əpurəjə]; Tamil: அனுராதபுரம், romanised: Aṉurātapuram, IPA: [ɐnuɾaːðɐβuɾɐm]) is a major city located in the north central plain of Sri Lanka. It is the capital city of North Central Province and the capital of Anuradhapura District. The city lies 205 kilometres (127 mi) north of the current capital of Colombo in the North Central Province, on the banks of the historic Malwathu Oya. The city is now a World Heritage Site famous for its well-preserved ruins of the ancient Sinhalese civilisation.\nWhile Mahāvaṃsa places the founding of the city in 437 BCE, the site has been inhabited for much longer, making it a major human settlement on the island for almost three millennia and one of the oldest continuously occupied cities in Asia. It is the cradle of the Hydraulic Sinhalese civilisation, Theravada Buddhism, and the longest-serving ancient capital of Sri Lanka that has survived for 1500 years. Moreover, it was the first capital of the Sinhala Kingdom of Rajarata, following the kingdoms of Tambapanni and Upatissa Nuwara. Anuradhapura was also the centre of Theravada Buddhism for many centuries and has been a major..."
+  },
+  "wd": {
+   "id": "Q5724",
+   "coord": [
+    8.335,
+    80.410833333333
+   ],
+   "commons": "Anuradhapura",
+   "image": "SL Anuradhapura asv2020-01 img11 Ruwanwelisaya Stupa.jpg"
+  },
+  "osm": [
+   {
+    "name": "Sri Maha Bodhi, Swarnamali Mawatha, Thisawewa, Anuradhapura, Anuradhapura District, North Central Province, 50000, Sri Lanka",
+    "lat": 8.3447251,
+    "lon": 80.3974552,
+    "type": "amenity/place_of_worship",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "way/398907394"
+   }
+  ]
+ },
+ "polonnaruwa": {
+  "wiki": {
+   "title": "Polonnaruwa",
+   "coord": [
+    7.93333333,
+    81
+   ],
+   "image": "Polonnaruwa_01.jpg",
+   "item": "Q394443",
+   "extract": "Poḷonnaruwa, (Sinhala: පොළොන්නරුව, romanized: Poḷonnaruva; Tamil: பொலன்னறுவை, romanized: Polaṉṉaṟuvai) also referred as Pulathisipura and Vijayarajapura in ancient times, is the main town of Polonnaruwa District in North Central Province, Sri Lanka. The modern town of Polonnaruwa is also known as New Town, and the other part of Polonnaruwa remains as the royal ancient city of the Kingdom of Polonnaruwa.\nThe second-oldest of all Sri Lanka's kingdoms, Polonnaruwa was first established as a military post by the Sinhalese kingdom. It was renamed Jananathamangalam by the Chola dynasty after their successful invasion of the country's then capital, Anuradhapura, in the 10th century. The Ancient City of Polonnaruwa has been declared a World Heritage Site."
+  },
+  "wd": {
+   "id": "Q394443",
+   "coord": [
+    7.9333333333333,
+    81
+   ],
+   "commons": "Polonnaruwa",
+   "image": "Polonnaruwa.jpg"
+  },
+  "osm": [
+   {
+    "name": "Vatadage, Habarana-Polonnaruwa Road, 26th Mile Post, Polonnaruwa, Polonnaruwa District, North Central Province, 51000, Sri Lanka",
+    "lat": 7.9473418,
+    "lon": 81.0014847,
+    "type": "historic/monument",
+    "district": "Polonnaruwa District",
+    "province": "North Central Province",
+    "id": "way/275333336"
+   },
+   {
+    "name": "Bus to Medirigiriya Vatadage (Ambagaswewa), Hingurakgoda-Medirigiriya Road, Hingurakgoda, Polonnaruwa District, North Central Province, Sri Lanka",
+    "lat": 8.0422664,
+    "lon": 80.9532686,
+    "type": "highway/bus_stop",
+    "district": "Polonnaruwa District",
+    "province": "North Central Province",
+    "id": "node/10875005805"
+   },
+   {
+    "name": "Bus to Medirigiriya Vatadage (Ambagaswewa), 1st Cross Street, Hingurakgoda, Polonnaruwa District, North Central Province, Sri Lanka",
+    "lat": 8.0401289,
+    "lon": 80.9519785,
+    "type": "highway/bus_stop",
+    "district": "Polonnaruwa District",
+    "province": "North Central Province",
+    "id": "node/12547023942"
+   }
+  ]
+ },
+ "dambulla-cave-temple": {
+  "wiki": {
+   "title": "Dambulla cave temple",
+   "coord": [
+    7.85666667,
+    80.64916667
+   ],
+   "image": "Dambulla-buddhastupa.jpg",
+   "item": "Q45690",
+   "extract": "Dambulla cave temple (Sinhala: දඹුල්ල රජ මහා විහාරය, romanized: Dam̆būlla Raja Maha Vihāraya; Tamil: தம்புள்ளை பொற்கோவில், romanized: Tampuḷḷai Poṟkōvil), also known as the Golden Temple of Dambulla, is a World Heritage Site (1991) in Sri Lanka, situated in the central part of the country. This site is situated 148 kilometres (92 mi) east of Colombo, 72 kilometres (45 mi) north of Kandy and\n43 kilometres (27 mi) north of Matale.\nDambulla is the largest and best-preserved cave temple complex in Sri Lanka. The rock towers 160 m (520 ft) over the surrounding plains. There are more than eighty documented caves in the surrounding area. Major attractions are spread over five caves, which contain statues and paintings. These paintings and statues are related to Gautama Buddha and his life. There are a total of 153 Buddha statues, three statues of Sri Lankan kings and four statues of gods and goddesses. The latter include Vishnu and the Ganesha. The murals cover an area of 2,100 square metres (23,000 sq ft). Depictions on the walls of the caves include the temptation by the demon Mara, and Buddha's first sermon.\nPrehistoric Sri Lankans would have lived in these cave complexes before the arrival..."
+  },
+  "wd": {
+   "id": "Q45690",
+   "coord": [
+    7.856563,
+    80.6483403
+   ],
+   "commons": "Dambulla cave temple",
+   "image": "Dhambulla Cave Interior.JPG"
+  },
+  "osm": [
+   {
+    "name": "Dambulla Cave Temple, Kandy-Jaffna Road, Kapuwaththa, Moragollewa, Matale District, Central Province, 21100, Sri Lanka",
+    "lat": 7.8566286,
+    "lon": 80.6484958,
+    "type": "amenity/place_of_worship",
+    "district": "Matale District",
+    "province": "Central Province",
+    "id": "way/431489913"
+   }
+  ]
+ },
+ "temple-of-the-tooth": {
+  "wiki": {
+   "title": "Temple of the Tooth",
+   "coord": [
+    7.2936,
+    80.6414
+   ],
+   "image": "SL_Kandy_asv2020-01_img33_Sacred_Tooth_Temple.jpg",
+   "item": "Q289175",
+   "extract": "Sri Dalada Maligawa, commonly known in English as the Temple of the Sacred Tooth Relic, is a Buddhist temple in Kandy, Sri Lanka. It is located in the Royal Palace Complex of the former Kingdom of Kandy, which houses the relic of the tooth of the Buddha. Since ancient times, the relic has played an important role in local politics because it is believed that whoever holds the relic holds the governance of the country. The relic was historically held by Sinhalese kings. The Temple of the Tooth is a World Heritage Site mainly due to the temple and the relic.\nBhikkhus of two particular chapters, the Malwathu chapter and the Asgiri chapter, conduct daily worship in the inner chamber of the temple. Rituals are performed three times daily: at dawn, at noon and in the evenings. On Wednesdays, there is a symbolic bathing of the relic with a herbal preparation made from scented water and fragrant flowers called Nanumura Mangallaya; this holy water is believed to contain healing powers and is distributed among those present. The Kandy Esala Perahera is conducted annually to pay homage to the Sacred Tooth Relic.\n\n"
+  },
+  "wd": {
+   "id": "Q289175",
+   "coord": [
+    7.293611111111111,
+    80.64138888888888
+   ],
+   "commons": "Sri Dalada Maligawa",
+   "image": "SL Kandy asv2020-01 img33 Sacred Tooth Temple.jpg"
+  },
+  "osm": [
+   {
+    "name": "Sri Dalada Maligawa, Sri Dalada Veediya, Bogambara, Buwelikada, Kandy, Kandy District, Central Province, 20000, Sri Lanka",
+    "lat": 7.2936148,
+    "lon": 80.6413453,
+    "type": "amenity/place_of_worship",
+    "district": "Kandy District",
+    "province": "Central Province",
+    "id": "way/191377765"
+   }
+  ]
+ },
+ "galle-fort": {
+  "wiki": {
+   "title": "Galle Fort",
+   "coord": [
+    6.025833,
+    80.2175
+   ],
+   "image": "Galle_Fort.jpg",
+   "item": "Q2507050",
+   "extract": "Galle Fort (Sinhala: ගාලු කොටුව Galu Kotuwa; Tamil: காலிக் கோட்டை, romanized: Kālik Kōṭṭai), in the Bay of Galle on the southwest coast of Sri Lanka, was built first in 1588 by the Portuguese, then extensively fortified by the Dutch during the 17th century from 1649 onwards. It is a historical, archaeological and architectural heritage monument, which even after more than 437 years maintains a polished appearance, due to extensive reconstruction work done by the Archaeological Department of Sri Lanka.\nThe fort has a colourful history, and today has a multi-ethnic and multi-religious population. The heritage value of the fort has been recognized by UNESCO and the site has been inscribed as a cultural heritage UNESCO World Heritage Site under criteria iv, for its unique exposition of \"an urban ensemble which illustrates the interaction of European architecture and South Asian traditions from the 16th to the 19th centuries.\"\nThe Galle Fort, also known as the Dutch Fort or the \"Ramparts of Galle\", withstood the Boxing Day tsunami of 2004 which damaged part of the coastal Galle town. It has since been restored."
+  },
+  "wd": {
+   "id": "Q2507050",
+   "coord": [
+    6.02747,
+    80.21711
+   ],
+   "commons": "Galle Fort",
+   "image": "SL Galle Fort asv2020-01 img23.jpg"
+  },
+  "osm": [
+   {
+    "name": "Galle Fort, Baladaksha Mawatha, Talbot Town, Galle, Galle District, Southern Province, 80000, Sri Lanka",
+    "lat": 6.0304681,
+    "lon": 80.216919,
+    "type": "information/map",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "node/12600751302"
+   }
+  ]
+ },
+ "mihintale": {
+  "wiki": {
+   "title": "Mihintale",
+   "coord": [
+    8.35059444,
+    80.51694444
+   ],
+   "image": "Mihintale_Rock.jpg",
+   "item": "Q1478212",
+   "extract": "Mihintale is a mountain peak near Anuradhapura in Sri Lanka.  It is believed by Sri Lankans to be the site of a meeting between the Buddhist monk Mahinda and King Devanampiyatissa which inaugurated the presence of Buddhism in Sri Lanka.  It is now a pilgrimage site, and the site of several religious monuments and abandoned structures."
+  },
+  "wd": {
+   "id": "Q1478212",
+   "coord": [
+    8.350594,
+    80.516945
+   ],
+   "commons": "Mihintale",
+   "image": "Mihintale - Stupa Ambasthala i Buda.jpg"
+  },
+  "osm": [
+   {
+    "name": "Eth Vehara, Mihintale, Anuradhapura District, North Central Province, 40150, Sri Lanka",
+    "lat": 8.347538,
+    "lon": 80.5126963,
+    "type": "natural/peak",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "node/6953341663"
+   },
+   {
+    "name": "Mihintale, Anuradhapura District, North Central Province, 40150, Sri Lanka",
+    "lat": 8.3583002,
+    "lon": 80.5121579,
+    "type": "place/town",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "node/1880627994"
+   }
+  ]
+ },
+ "ritigala": {
+  "wiki": {
+   "title": "Ritigala",
+   "coord": null,
+   "image": "Ritigala.jpg",
+   "item": "Q19719626",
+   "extract": "Ritigala is a mountain in central Sri Lanka which is home to an ancient Buddhist monastery. The ruins and rock inscriptions of the monastery date back to 1st century BCE. It is located 43 km (27 mi) away from the ancient monastic city of Anuradhapura.\n\n"
+  },
+  "wd": {
+   "id": "Q19719626",
+   "coord": [
+    8.108611111111111,
+    80.65611111111112
+   ],
+   "commons": "Ritigala",
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Monastery Ruins, Ritigala Archaeological Site Road, Anuradhapura District, North Central Province, Sri Lanka",
+    "lat": 8.1186344,
+    "lon": 80.6607336,
+    "type": "tourism/attraction",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "node/5714845930"
+   },
+   {
+    "name": "Ritigala Ancient Buddhist Monastery, Ritigala Archaeological Site Road, Anuradhapura District, North Central Province, Sri Lanka",
+    "lat": 8.1183328,
+    "lon": 80.6646122,
+    "type": "historic/archaeological_site",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "node/3723220027"
+   }
+  ]
+ },
+ "yapahuwa": {
+  "wiki": {
+   "title": "Yapahuwa",
+   "coord": [
+    7.816784,
+    80.310746
+   ],
+   "image": null,
+   "item": "Q3522473",
+   "extract": "Yapahuwa (Sinhalese language : යාපහුව) was one of the ephemeral capitals of medieval Sri Lanka. The citadel of Yapahuwa lying midway between Kurunagala and Anuradhapura was built around a huge granite rock rising abruptly almost a hundred meters above the surrounding lowlands.\nIn 1272, King Bhuvenakabahu transferred the capital from Dambadeniya to Yapahuwa in the face of Dravidian invasions from South India, bringing the Sacred Tooth Relic with him. Following the death of King Bhuvenakabahu in 1284, the Pandyans of South India invaded Sri Lanka once again, and succeeded in capturing Sacred Tooth Relic. Following its capture, Yapahuwa was largely abandoned and inhabited by Buddhist monks and religious ascetics."
+  },
+  "wd": {
+   "id": "Q3522473",
+   "coord": [
+    7.8166666666667,
+    80.316666666667
+   ],
+   "commons": "Yapahuwa rock fortress",
+   "image": "Yapahuwa Lion.jpg"
+  },
+  "osm": [
+   {
+    "name": "Yapahuwa, Kurunǣgala, North Western Province, 60600, Sri Lanka",
+    "lat": 7.8185613,
+    "lon": 80.3131565,
+    "type": "place/village",
+    "district": "Kurunǣgala",
+    "province": "North Western Province",
+    "id": "node/5052793626"
+   },
+   {
+    "name": "Yapahuwa, Bund road, Yapahuwa, Kurunǣgala, North Western Province, 60600, Sri Lanka",
+    "lat": 7.8158881,
+    "lon": 80.3116853,
+    "type": "historic/archaeological_site",
+    "district": "Kurunǣgala",
+    "province": "North Western Province",
+    "id": "way/407467840"
+   },
+   {
+    "name": "Yapahuwa, Yapahuwa - Karambe - Galtemwewa Road, Pailigama, Kurunǣgala, North Western Province, 60600, Sri Lanka",
+    "lat": 7.8285669,
+    "lon": 80.3081629,
+    "type": "railway/station",
+    "district": "Kurunǣgala",
+    "province": "North Western Province",
+    "id": "way/1192251374"
+   },
+   {
+    "name": "Yapahuwa, Yapahuwa - Karambe - Galtemwewa Road, Pailigama, Kurunǣgala, North Western Province, 60600, Sri Lanka",
+    "lat": 7.815971,
+    "lon": 80.311474,
+    "type": "historic/archaeological_site",
+    "district": "Kurunǣgala",
+    "province": "North Western Province",
+    "id": "node/3093899453"
+   }
+  ]
+ },
+ "mulkirigala": {
+  "wiki": {
+   "title": "Mulkirigala Raja Maha Vihara",
+   "coord": [
+    6.12304722,
+    80.736375
+   ],
+   "image": "Mulkirigala.jpg",
+   "item": "Q20216036",
+   "extract": "Mulkirigala Raja Maha Vihara (also known as Mulgirigala Raja Maha Vihara) (Sinhala: මුල්කිරිගල රජමහා විහාරය) is an ancient Buddhist temple in Mulkirigala, Sri Lanka. It has been built on a 205 m (673 ft) high natural rock, surrounded with another four rocks known as Benagala, Kondagala, Bisogala and Seelawathiegala. The temple site is located about 2 km (1.2 mi) from the Mulkirigala junction and can be reached from either Dikwella or Tangalle towns. The temple has been formally recognised by the Government as an archaeological site in Sri Lanka. The designation was declared on 8 April 1988 under the government Gazette number 501."
+  },
+  "wd": {
+   "id": "Q20216036",
+   "coord": [
+    6.12305,
+    80.7364
+   ],
+   "commons": "Mulkirigala Rock Temple",
+   "image": "Mulkirigala.jpg"
+  },
+  "osm": [
+   {
+    "name": "Mulkirigala, Hambantota District, Southern Province, Sri Lanka",
+    "lat": 6.12722,
+    "lon": 80.7473295,
+    "type": "place/village",
+    "district": "Hambantota District",
+    "province": "Southern Province",
+    "id": "node/3634251624"
+   }
+  ]
+ },
+ "jaffna-fort": {
+  "wiki": {
+   "title": "Jaffna Fort",
+   "coord": [
+    9.66212444,
+    80.00830278
+   ],
+   "image": "Jaffna_Fort_(1).jpg",
+   "item": "Q2756663",
+   "extract": "Jaffna Fort (Tamil: யாழ்ப்பாணக் கோட்டை, romanized: Yāḻppāṇak Kōṭṭai; Sinhala: යාපනය බලකොටුව Yapanaya Balakotuwa) is a fort built by the Portuguese at Jaffna, Sri Lanka, in 1618 under Phillippe de Oliveira following the Portuguese invasion of Jaffna. The fort is located near the coastal village of Gurunagar. Owing to numerous miracles attributed to the statue of the Virgin Mary in the church nearby, the fort was named as Fortress of Our Lady of Miracles of Jafanapatão (Fortaleza de Nossa Senhora dos Milagres de Jafanapatão). It was captured by the Dutch under Rijcklof van Goens in 1658, who expanded the structure. In 1795, it was taken over by the British, and remained under the control of a British garrison until 1948. As the only large military fort in the country, because of the presence of only government and military buildings within its ramparts, it was garrisoned by a detachment of the Ceylon Army.\n\nWith the onset of the Sri Lankan Civil War, it came under siege on several occasions and was the scene of pitched battles. From 1985 to 1995 it was under the control of the Liberation Tigers of Tamil Eelam (LTTE); during this time the LTTE destroyed several key features of the fort..."
+  },
+  "wd": {
+   "id": "Q2756663",
+   "coord": [
+    9.66212444,
+    80.00830278
+   ],
+   "commons": "Jaffna fort",
+   "image": "Jaffna Fort (1).jpg"
+  },
+  "osm": [
+   {
+    "name": "Jaffna Fort, Jaffna-Ponnalai Road, Jaffna, Jaffna District, Northern Province, 40000, Sri Lanka",
+    "lat": 9.6623353,
+    "lon": 80.0081655,
+    "type": "historic/ruins",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "way/99282968"
+   }
+  ]
+ },
+ "nallur-kandaswamy-temple": {
+  "wiki": {
+   "title": "Nallur Kandaswamy temple",
+   "coord": [
+    9.6745,
+    80.0293
+   ],
+   "image": "Nallur_Kandasamy_front_entrance.jpg",
+   "item": "Q2607851",
+   "extract": "The Nallur Kandaswamy Kovil  (Tamil: நல்லூர் கந்தசுவாமி கோவில், romanized: Nallūr kantacuvāmi kōvil Sinhala: නල්ලුරුව ස්කන්ධ කුමාර කෝවිල, romanized: nalluruva skandha kumāra kōvila) is a Hindu temple, located in Nallur, Northern Province, Sri Lanka. The presiding deity is Murugan (Kartikeya) in the form of the divine spear vel in the sanctum, the primary shrine, and in other forms, namely, Shanmugar, Muthukumaraswami, Valli Kanthar with consorts Valli and Deivayanai, and Dandayuddhapani, sans consorts in secondary shrines in the temple.\n\n"
+  },
+  "wd": {
+   "id": "Q2607851",
+   "coord": [
+    9.6747222222222,
+    80.029722222222
+   ],
+   "commons": "Nallur Kandaswamy temple",
+   "image": "Nallur temple.jpg"
+  },
+  "osm": []
+ },
+ "kelaniya-temple": {
+  "wiki": {
+   "title": "Kelaniya Raja Maha Vihara",
+   "coord": [
+    6.95313889,
+    79.91852778
+   ],
+   "image": "Kelaniya_AS1.JPG",
+   "item": "Q3610575",
+   "extract": "The Kelaniya Raja Maha Vihara or Kelaniya Temple is a Buddhist temple in Kelaniya, Sri Lanka. It is located 11 km (6.8 mi) north-east of Colombo. The current chief incumbent (chief priest) is Venerable Professor Kollupitiye Mahinda Sangharakkhitha Thera.\nThe temple has often been associated with the rise and fall of Sri Lanka, with the popular saying that as the Kelaniya temple rose, Sri Lanka rose and as it fell, the country and its administration fell. It has thus had a deep association with the political powers of the country. As such, the temple is frequently visited by politicians  both government and opposition."
+  },
+  "wd": {
+   "id": "Q3610575",
+   "coord": [
+    6.95313889,
+    79.91852778
+   ],
+   "commons": "Kelaniya Raja Maha Vihara",
+   "image": "Kelaniya AS1.JPG"
+  },
+  "osm": []
+ },
+ "ruwanwelisaya": {
+  "wiki": {
+   "title": "Ruwanwelisaya",
+   "coord": [
+    8.35,
+    80.39638889
+   ],
+   "image": "SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg",
+   "item": "Q3534755",
+   "extract": "The Ruwanweli Maha Seya, also known as the Maha Thupa (lit. 'the Great Thupa'), is a stupa (a hemispherical structure containing relics) in Anuradhapura, Sri Lanka. Two quarts or one Dona of the Buddha's relics are enshrined in the stupa, making it the largest collection of his relics anywhere. It was built by Sinhalese King Dutugemunu in c. 140 B.C., who became king of Sri Lanka after a war in which the Chola King Elāra (Ellalan) was defeated. It is also known as Swarnamali Seya, Svaṇṇamāli Mahaceti (in Pali) and Rathnamali Seya.\nThis is one of the \"Solosmasthana\" (the 16 places of veneration) and the \"Atamasthana\" (the 8 places of veneration). The stupa is one of the world's tallest ancient monuments, standing at 103 m (338 ft) and with a circumference of 290 m (951 ft).\nThe original stupa had been about 55 m (180 ft) in height and was renovated by many kings. The Kaunghmudaw Pagoda in Sagaing, Myanmar is modelled after this stupa The Mahavamsa contains a detailed account on the construction and the opening ceremony of the stupa.\nThe stupa was covered by wilderness as of the 19th century. After fund raising efforts by a bhikkhu, it was renovated in the early 20th century. The Ruwanweli..."
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Ruwanwelisaya Dagoba, Abhayawewa Road, Thisawewa, Anuradhapura, Anuradhapura District, North Central Province, 50000, Sri Lanka",
+    "lat": 8.3500003,
+    "lon": 80.396397,
+    "type": "amenity/place_of_worship",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "way/247453300"
+   }
+  ]
+ },
+ "jetavanaramaya": {
+  "wiki": {
+   "title": "Jetavanaramaya",
+   "coord": null,
+   "image": "Jetavanaramaya_Stupa_profile.jpg",
+   "item": "Q1961579",
+   "extract": "The Jetavanarama stupa or Jetavanaramaya (Sinhala: ජේතවනාරාමය, romanized: jētavanārāmaya) is a stupa, or Buddhist reliquary monument, located in the ruins of Jetavana monastery in the UNESCO world heritage city of Anuradhapura, Sri Lanka. At 122 metres (400 ft), it is the world's tallest stupa, and the third tallest structure in the world (only behind the two great pyramids: Great Pyramid of Giza and Pyramid of Khafre) when it was built by King Mahasena of Anuradhapura (273–301). He initiated the construction of the stupa following the destruction of the Mahaviharaya of Anuradhapura. His son Kithsirimevan (Sirimeghawanna) completed the construction of the stupa, and it was renovated by Parakramabahu I of Polonnaruwa.  \nAccording to later 13th century literary works, a part of Buddha's girdle is believed to be the relic that is enshrined here. \nThe structure is significant in the island's history as it represents the tensions within the Theravada and Mahayana sects of Buddhism. \nWith the destruction and abandonment of Anuradhapura kingdom in the 11th century, the stupa with others was covered by jungle.  \nThe stupa was discovered and surveyed by British archaeologists in the 19th century..."
+  },
+  "wd": {
+   "id": "Q1961579",
+   "coord": [
+    8.351667,
+    80.403611
+   ],
+   "commons": "Jethawanaramaya Stupa",
+   "image": "SL Anuradhapura asv2020-01 img24 Jetavanaramaya Stupa.jpg"
+  },
+  "osm": []
+ },
+ "isurumuniya": {
+  "wiki": {
+   "title": "Isurumuniya",
+   "coord": [
+    8.3346,
+    80.3904
+   ],
+   "image": "ISURUMUNIYA_ROCK_TEMPLE.JPG",
+   "item": "Q3610571",
+   "extract": "Isurumuniya (Sinhala: ඉසුරුමුණිය) is a Buddhist temple situated near to the Tissa Wewa (Tisa tank) in Anuradhapura, Sri Lanka. There are four carvings of special interest in this Vihara. They are the Isurumuniya Lovers, Elephant Pond and The Royal Family."
+  },
+  "wd": {
+   "id": "Q3610571",
+   "coord": [
+    8.3346,
+    80.3904
+   ],
+   "commons": "Isurumuniya",
+   "image": "ISURUMUNIYA ROCK TEMPLE.JPG"
+  },
+  "osm": [
+   {
+    "name": "Isurumuniya Car Park, Kurunegala Road, Thisawewa, Anuradhapura, Anuradhapura District, North Central Province, 50000, Sri Lanka",
+    "lat": 8.3355732,
+    "lon": 80.3908857,
+    "type": "amenity/parking",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "way/127446278"
+   },
+   {
+    "name": "Isurumuniya Museum, Kurunegala Road, Thisawewa, Anuradhapura, Anuradhapura District, North Central Province, 50000, Sri Lanka",
+    "lat": 8.3343329,
+    "lon": 80.3903972,
+    "type": "tourism/museum",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "node/10811136105"
+   }
+  ]
+ },
+ "gal-vihara": {
+  "wiki": {
+   "title": "Gal Vihara",
+   "coord": [
+    7.96588,
+    81.00497
+   ],
+   "image": "උත්තරාරාමය_කළු_ගල_නෙලා.jpg",
+   "item": "Q5517744",
+   "extract": "The Gal Vihara (Sinhala: ගල් විහාරය, lit. 'rock monastery'), and known originally as the Uttararama (Sinhala: උත්තරාරාමය, lit. 'the great monastery'), is a rock temple of the Buddha situated in the ancient city Polonnaruwa, the capital of the ancient Kingdom of Polonnaruwa, now present-day Polonnaruwa, in North Central Province, Sri Lanka. It was fashioned in the 12th century by King Parakramabahu I. The central feature of the temple is four rock relief statues of the Buddha, which have been carved into the face of a large granite gneiss rock. The images consist of a large seated figure, another smaller seated figure inside an artificial cavern, a standing figure, and a reclining figure. These are considered to be some of the best examples of ancient Sinhalese sculpting and carving arts, and have made the Gal Vihara the most visited monument at Polonnaruwa.\nThe images of Uttararama follow a different style from the images of the previous Anuradhapura period, and show some significant differences. The identity of the standing image is subject to a certain amount of dispute among historians and archaeologists, some of whom argue that it depicts the monk Ananda rather than the Buddha...."
+  },
+  "wd": {
+   "id": "Q5517744",
+   "coord": [
+    7.96588,
+    81.00497
+   ],
+   "commons": "Gal Viharaya",
+   "image": "උත්තරාරාමය කළු ගල නෙලා.jpg"
+  },
+  "osm": [
+   {
+    "name": "Vihara Lane, Dangedara Junction, Galle, Galle District, Southern Province, 80000, Sri Lanka",
+    "lat": 6.0509891,
+    "lon": 80.2109724,
+    "type": "highway/residential",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "way/5914871"
+   },
+   {
+    "name": "Maha Vihara Road, Ambalangoda, Galle District, Southern Province, 80300, Sri Lanka",
+    "lat": 6.2339014,
+    "lon": 80.055536,
+    "type": "highway/residential",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "way/23153222"
+   },
+   {
+    "name": "Maha Vihara Road, Ahangama, Galle District, Southern Province, 80650, Sri Lanka",
+    "lat": 5.971388,
+    "lon": 80.3705673,
+    "type": "highway/residential",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "way/301201071"
+   },
+   {
+    "name": "VIHARA fresh fruit juice bar, Amarasena Mawatha, Hikkaduwa, Galle District, Southern Province, 80244, Sri Lanka",
+    "lat": 6.1395443,
+    "lon": 80.1007584,
+    "type": "amenity/restaurant",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "node/4511604091"
+   }
+  ]
+ },
+ "lankatilaka-temple": {
+  "wiki": {
+   "title": "Lankatilaka Vihara",
+   "coord": [
+    7.23384,
+    80.56503
+   ],
+   "image": "Lankathilaka_Vhihara_-_Le_temple.JPG",
+   "item": "Q3217592",
+   "extract": "Lankatilaka Vihara (Sinhala: ලංකාතිලක විහාරය, romanized: laṁkātilaka vihāraya, Tamil: இலங்காதிலக விகாரை, romanized: Ilaṅkātilaka vikārai) is a Buddhist temple with integrated Hindu shrines situated in Udunuwara of Kandy, Sri Lanka. It is located on Daulagala road approximately 4 km (2.5 mi) away from Pilimatalawa junction and a few kilometres from the temple, Gadaladeniya Vihara. It is considered the most magnificent architectural edifice created during the Gampola era."
+  },
+  "wd": {
+   "id": "Q3217592",
+   "coord": [
+    7.23388,
+    80.5647
+   ],
+   "commons": "Lankathilaka Viharaya",
+   "image": "Lankathilaka Vhihara - Le temple.JPG"
+  },
+  "osm": []
+ },
+ "gadaladeniya-temple": {
+  "wiki": {
+   "title": "Gadaladeniya Vihara",
+   "coord": [
+    7.25730556,
+    80.55608333
+   ],
+   "image": "Gadaladeniya_Viharaya_02.JPG",
+   "item": "Q25637940",
+   "extract": "Gadaladenyia Vihara (Sinhala: ගඩලාදෙණිය විහාරය) (also known as Saddharmatilaka Vihara or Dharma Kirthi Viharaya) is an ancient Buddhist temple situated in Pilimathalawa, Kandy, Sri Lanka. It is located on Gadaladenyia Road (B116), just up from the Gadaladeniya junction of the Colombo - Kandy Road (A1),  approximately 12.5 km (7.8 mi) to the west of Kandy and 3 km (1.9 mi) from the ancient buddhist temple, Lankatilaka Vihara. It is considered one of the largest rock temples in Sri Lanka."
+  },
+  "wd": {
+   "id": "Q25637940",
+   "coord": [
+    7.2573055555556,
+    80.556083333333
+   ],
+   "commons": "Gadaladeniya Viharaya",
+   "image": "Gadaladeniya Viharaya 02.JPG"
+  },
+  "osm": [
+   {
+    "name": "Gadaladeniya, Kandy District, Central Province, 20450, Sri Lanka",
+    "lat": 7.2582995,
+    "lon": 80.5560337,
+    "type": "place/village",
+    "district": "Kandy District",
+    "province": "Central Province",
+    "id": "node/3237441620"
+   },
+   {
+    "name": "Gadaladeniya, Gadaladeniya Road, Kiribathkumbura, Gadaladeniya, Kandy District, Central Province, 20450, Sri Lanka",
+    "lat": 7.2583424,
+    "lon": 80.5556644,
+    "type": "highway/bus_stop",
+    "district": "Kandy District",
+    "province": "Central Province",
+    "id": "node/2908660967"
+   }
+  ]
+ },
+ "aukana-buddha": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Aukana Buddha Statue, Kalawewa-Avukana Road, Walawegama, Anuradhapura District, North Central Province, 50170, Sri Lanka",
+    "lat": 8.0108914,
+    "lon": 80.5128161,
+    "type": "amenity/place_of_worship",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "node/4081329203"
+   }
+  ]
+ },
+ "dondra-head-lighthouse": {
+  "wiki": {
+   "title": "Dondra Head Lighthouse",
+   "coord": [
+    5.92130833,
+    80.59409167
+   ],
+   "image": "Dondra_Head_Lighthouse_-_ATennakoon.jpg",
+   "item": "Q5295579",
+   "extract": "Dondra Head Lighthouse is a lighthouse  located on Dondra Head, Dondra, the southernmost point in Sri Lanka and is Sri Lanka's tallest lighthouse, and also one of the tallest in South East Asia. Dondra Head lighthouse is operated and maintained by the Sri Lanka Ports Authority.\nThe lighthouse is near the village of Dondra, and is approximately six kilometres (3+1⁄2 miles) southeast of Matara. The name Dondra is a synonym for \"Devi-Nuwara\" in the local Sinhala language, \"Devi\" meaning \"Gods\" and \"Nuwara\" meaning \"City\". Dondra is therefore derived to mean \"City of the Gods\"."
+  },
+  "wd": {
+   "id": "Q5295579",
+   "coord": [
+    5.92111111,
+    80.59388889
+   ],
+   "commons": "Dondra Head Lighthouse",
+   "image": "Dondra Head lighthouse closeup.jpg"
+  },
+  "osm": []
+ },
+ "nuwara-eliya": {
+  "wiki": {
+   "title": "Nuwara Eliya",
+   "coord": [
+    6.96666667,
+    80.76666667
+   ],
+   "image": "NuwaraEliya_from_top.jpg",
+   "item": "Q1340579",
+   "extract": "Nuwara Eliya (Sinhala: නුවර එළිය [nuwərə ɛlijə]; Tamil: நுவரெலியா [nʉʋəɾɛlɪjɑː]) is a city in the hill country of the Central Province, Sri Lanka. Its name means \"city on the plain (table land)\" or \"city of light\". The city is the administrative capital of Nuwara Eliya District, with a picturesque landscape and temperate climate. It is at an altitude of 1,868 m (6,128 ft) and is considered to be the most important location for tea production in Sri Lanka. The city is overlooked by Pidurutalagala, the tallest mountain in Sri Lanka. Nuwara Eliya is known for its temperate, cool climate – the coolest area in Sri Lanka."
+  },
+  "wd": {
+   "id": "Q1340579",
+   "coord": [
+    6.9666666666667,
+    80.766666666667
+   ],
+   "commons": "Nuwara Eliya",
+   "image": "SL Nuwara Eliya asv2020-01 img12 racecourse.jpg"
+  },
+  "osm": [
+   {
+    "name": "Nuwara Eliya District, Central Province, Sri Lanka",
+    "lat": 7.012402,
+    "lon": 80.7571612,
+    "type": "boundary/administrative",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "relation/5351796"
+   },
+   {
+    "name": "Nuwara Eliya, Nuwara Eliya District, Central Province, 10000, Sri Lanka",
+    "lat": 6.9739741,
+    "lon": 80.7669855,
+    "type": "place/city",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/44240758"
+   }
+  ]
+ },
+ "hatton": {
+  "wiki": {
+   "title": "Hatton, Sri Lanka",
+   "coord": [
+    6.88972222,
+    80.59805556
+   ],
+   "image": "City_of_Srilanka,_Hatton.jpg",
+   "item": "Q390564",
+   "extract": "Hatton (Sinhala: හැටන්, Tamil: ஹட்டன்) is a major town in the Nuwara Eliya District of Central Province, Sri Lanka, governed by the Hatton-Dickoya Urban Council. Hatton is a major centre of the Sri Lankan tea industry.\nHatton is one of the busiest cities in the hill country of Sri Lanka and is colloquially known as the tea capital of the country, as it is the central point for most upcountry tea growing regions, such as Maskeliya, Talawakelle, Bogawantalawa and Dickoya.\nHatton is located approximately 112 km (70 mi) southeast of Colombo and 72 km (45 mi) south of Kandy, at an elevation of 1,271 m (4,170 ft) above sea level.\nHatton was founded during the British colonial times in order to serve the coffee plantations and latter tea estates. The name of the town refers to the village in Aberdeenshire, Scotland. A number of the surrounding tea estates are also named after Scottish villages.\nHatton serves as a gateway to Adam's Peak (Sri Pada) and Sinharaja Forest Reserve, but is better known for its Ceylon tea plantations.\n\n"
+  },
+  "wd": {
+   "id": "Q390564",
+   "coord": [
+    6.8897222222222,
+    80.598055555556
+   ],
+   "commons": "Hatton, Sri Lanka",
+   "image": "City of Srilanka, Hatton.jpg"
+  },
+  "osm": [
+   {
+    "name": "Hatton, Nuwara Eliya District, Central Province, 22080, Sri Lanka",
+    "lat": 6.8916333,
+    "lon": 80.5984591,
+    "type": "place/town",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/247205705"
+   }
+  ]
+ },
+ "bandarawela": {
+  "wiki": {
+   "title": "Bandarawela",
+   "coord": [
+    6.83333333,
+    80.98333333
+   ],
+   "image": "Countryside_around_Bandarawela_-_Hill_Country_-_Sri_Lanka_(14141957703).jpg",
+   "item": "Q4854443",
+   "extract": "Bandarawela (Sinhala: බණ්ඩාරවෙල, pronounced [banˈda:rawela]; Tamil: பண்டாரவளை) is the second largest town in the Badulla District which is 28 km (17 mi) away from Badulla. Bandarawela is 200 km (120 mi) away from Colombo and about 125 km (78 mi) away from Kandy, the two largest cities of Sri Lanka. Thanks to its higher altitude, compared to surrounding locations, Bandarawela has milder weather conditions throughout the year making it a tourist destination for locals. Bandarawela is within hours reach of surrounding towns and cities by both road and rail. The town is influenced by its colonial history and rests among dense, lush forestation occupying a niche among visitors as a base for tourism."
+  },
+  "wd": {
+   "id": "Q4854443",
+   "coord": [
+    6.8333333333333,
+    80.985277777778
+   ],
+   "commons": "Bandarawela",
+   "image": "Adisham banglow haputhale.jpg"
+  },
+  "osm": [
+   {
+    "name": "Bandarawela, Badulla District, Uva Province, 90100, Sri Lanka",
+    "lat": 6.8304821,
+    "lon": 80.9888204,
+    "type": "place/town",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/1819856065"
+   }
+  ]
+ },
+ "talawakele": {
+  "wiki": {
+   "title": "Talawakelle",
+   "coord": [
+    6.93333333,
+    80.65
+   ],
+   "image": "Nuwara_Eliya,_Sri_Lanka_-_panoramio_(5).jpg",
+   "item": "Q7678986",
+   "extract": "Talawakelle (Sinhala: තලවාකැලේ, Tamil: தலவாக்கலை) is a town in Nuwara Eliya District in the Central Province, Sri Lanka, governed by an Urban Council. It is the centre of the Dimbula tea planting district, the largest tea growing area in Sri Lanka. It is situated on A7 Colombo-Nuwara Eliya highway. The altitude of Talawakelle is 1,198 metres (3,930 ft). Talawakelle railway station is one of the major stops of Udarata (Sinhala \"Hill Country\") or Main railway line. The town is administered by Talawakelle-Lindula urban council.\nLocated in the Colombo-Badulla railway line, and Avissawella - Nuware Eliya main Road (A7) the town serves as a gateway to Tea Research Institute of Sri Lanka, Nuwara Eliya and tourists."
+  },
+  "wd": {
+   "id": "Q7678986",
+   "coord": [
+    6.93333,
+    80.65
+   ],
+   "commons": "Talawakelle",
+   "image": "Nuwara Eliya, Sri Lanka - panoramio (5).jpg"
+  },
+  "osm": [
+   {
+    "name": "Talawakele, Nuwara Eliya District, Central Province, 22000, Sri Lanka",
+    "lat": 6.9380776,
+    "lon": 80.661471,
+    "type": "place/town",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/247211381"
+   }
+  ]
+ },
+ "pedro-tea-estate": {
+  "wiki": null,
+  "wd": null,
+  "osm": []
+ },
+ "damro-labookellie": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Damro Labookellie Tea Centre, Nuwara Eliya Road, Labookelle Estate, Labukele, Nuwara Eliya District, Central Province, 20838, Sri Lanka",
+    "lat": 7.024134,
+    "lon": 80.7194198,
+    "type": "shop/gift",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/1886599268"
+   }
+  ]
+ },
+ "bluefield-tea-gardens": {
+  "wiki": null,
+  "wd": null,
+  "osm": []
+ },
+ "gregory-lake": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Gregory Lake SPB, Badulla Road, Bonavista Place, Nuwara Eliya, Nuwara Eliya District, Central Province, 10000, Sri Lanka",
+    "lat": 6.9560731,
+    "lon": 80.7795237,
+    "type": "aeroway/aerodrome",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/4629362263"
+   },
+   {
+    "name": "Gregory's Lake, Bonavista Place, Magasthota, Nuwara Eliya District, Central Province, Sri Lanka",
+    "lat": 6.9568735,
+    "lon": 80.7803333,
+    "type": "water/lake",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "relation/9326128"
+   }
+  ]
+ },
+ "castlereagh-reservoir": {
+  "wiki": {
+   "title": "Castlereigh Dam",
+   "coord": [
+    6.87333333,
+    80.56638889
+   ],
+   "image": "UG-LK_Photowalk_-_2018-03-24_-_Castlereigh_Dam_(2).jpg",
+   "item": "Q15830470",
+   "extract": "The Castlereigh Dam (also spelled Castlereagh) is a gravity dam built across the Kehelgamu Oya, a major tributary to the Kelani River, approximately 3 km (1.9 mi) south-west of Hatton, in the Central Province of Sri Lanka. The dam is a popular location for both locals and tourists.\nCastlereagh was named after Lord Castlereagh, 2nd Marquess of Londonderry (1769-1822), an Irish/British politician, who served as the British Foreign Secretary between 1812 and 1822."
+  },
+  "wd": {
+   "id": "Q15830470",
+   "coord": [
+    6.8733333333333,
+    80.566388888889
+   ],
+   "commons": "Castlereigh Dam",
+   "image": "CastlereighReservoir-SriLanka-1.jpg"
+  },
+  "osm": [
+   {
+    "name": "Castlereagh Reservoir viewpoint, Maskeliya-Upcot Road, Glennugie, Brunswick Estate, Nuwara Eliya District, Central Province, 22070, Sri Lanka",
+    "lat": 6.8462619,
+    "lon": 80.6017449,
+    "type": "tourism/viewpoint",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/4611290891"
+   }
+  ]
+ },
+ "st-clairs-tea-estate": {
+  "wiki": null,
+  "wd": null,
+  "osm": []
+ },
+ "ambewela": {
+  "wiki": {
+   "title": "Ambewela",
+   "coord": [
+    6.89805556,
+    80.80222222
+   ],
+   "image": "Ambewela_farm_(Cattle).jpg",
+   "item": "Q4741388",
+   "extract": "Ambewela (Sinhala: අඹේවෙල, romanized: Am̆bēvela; Tamil: அம்பேவளை, romanized: Ampēvaḷai) is a village, and a hill station, located in the Nuwara Eliya District of Sri Lanka. The area is also sometimes called \"Little New Zealand\". The town is approximately 17 km (11 mi) south-east of the district capital Nuwara Eliya. Ambewela is also a service centre for the New Galway tea planting district."
+  },
+  "wd": {
+   "id": "Q4741388",
+   "coord": [
+    6.8980555555556,
+    80.802222222222
+   ],
+   "commons": "Ambewela",
+   "image": "AmbewelaFarms-April2009.jpg"
+  },
+  "osm": [
+   {
+    "name": "Ambewela Farm, Nuwara Eliya, Nuwara Eliya District, Central Province, 90364, Sri Lanka",
+    "lat": 6.9037507,
+    "lon": 80.7957375,
+    "type": "place/farm",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/4447532668"
+   },
+   {
+    "name": "Ambewela Farm, Ambewela, Nuwara Eliya District, Central Province, Sri Lanka",
+    "lat": 6.8695539,
+    "lon": 80.7961684,
+    "type": "landuse/farmyard",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "way/387950706"
+   },
+   {
+    "name": "Ambewela Farm, Blackpool-Ambewela Road, Ambewela, Nuwara Eliya District, Central Province, 90364, Sri Lanka",
+    "lat": 6.9026787,
+    "lon": 80.8026214,
+    "type": "shop/farm",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/4556800321"
+   }
+  ]
+ },
+ "pattipola": {
+  "wiki": {
+   "title": "Pattipola railway station",
+   "coord": [
+    6.8559,
+    80.8306
+   ],
+   "image": "Pattipola_railway_station_2017.jpg",
+   "item": "Q19714127",
+   "extract": "Pattipola railway station is the 66th station on the Main Line, and is 226.8 km (140.9 mi) away from Colombo. It is the highest railway station in Sri Lanka with an elevation of 1,897.5 m (6,225 ft) high above mean sea level. The station has one platform with a second track as a siding loop. All the trains that run on the Main Line, including the Podi Menike and Udarata Menike express trains stop at the station.\n\n"
+  },
+  "wd": {
+   "id": "Q19714127",
+   "coord": [
+    6.8559,
+    80.8306
+   ],
+   "commons": "Pattipola railway station",
+   "image": "Pattipola railway station 05.JPG"
+  },
+  "osm": [
+   {
+    "name": "Pattipola, Ambewela-Pattipola Road, Glenshell, Pattipola, Badulla District, Uva Province, 90350, Sri Lanka",
+    "lat": 6.8558565,
+    "lon": 80.8306009,
+    "type": "railway/station",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/12662892465"
+   }
+  ]
+ },
+ "kitulgala": {
+  "wiki": {
+   "title": "Kitulgala",
+   "coord": [
+    6.99722222,
+    80.41111111
+   ],
+   "image": "SL01kitulgala.jpg",
+   "item": "Q12976928",
+   "extract": "Kitulgala is a small town in the west of Sri Lanka. The Academy Award-winning The Bridge on the River Kwai was filmed on the Kelani River near Kitulgala, although nothing remains now except the concrete foundations for the bridge. Kitulgala is also a base for white-water rafting, which starts a few kilometres upstream and also popular as a location for adventure based training programs."
+  },
+  "wd": {
+   "id": "Q12976928",
+   "coord": [
+    6.59,
+    80.25
+   ],
+   "commons": "Kitulgala",
+   "image": "SL01kitulgala.jpg"
+  },
+  "osm": [
+   {
+    "name": "Moksha@Kitulgala, Malwatte Road, Kithulgala, Kegalle District, Sabaragamuwa Province, 71720, Sri Lanka",
+    "lat": 7.017974,
+    "lon": 80.416575,
+    "type": "building/hotel",
+    "district": "Kegalle District",
+    "province": "Sabaragamuwa Province",
+    "id": "way/1304426485"
+   },
+   {
+    "name": "Wildfeat Adventure Kitulgala Camp, Gingathena Road, Kithulgala, Kegalle District, Sabaragamuwa Province, 71720, Sri Lanka",
+    "lat": 6.9922888,
+    "lon": 80.4188232,
+    "type": "tourism/camp_site",
+    "district": "Kegalle District",
+    "province": "Sabaragamuwa Province",
+    "id": "node/6711973765"
+   },
+   {
+    "name": "Kelaniriver Adventures Kitulgala, Gingathena Road, Kithulgala, Kegalle District, Sabaragamuwa Province, 71720, Sri Lanka",
+    "lat": 6.9899287,
+    "lon": 80.4322244,
+    "type": "tourism/hotel",
+    "district": "Kegalle District",
+    "province": "Sabaragamuwa Province",
+    "id": "node/5197675524"
+   }
+  ]
+ },
+ "trincomalee": {
+  "wiki": {
+   "title": "Trincomalee",
+   "coord": [
+    8.56666667,
+    81.23333333
+   ],
+   "image": "Bay_of_Trincomalee.jpg",
+   "item": "Q323873",
+   "extract": "Trincomalee (English: ; Tamil: திருக்கோணமலை, romanized: Tirukkōṇamalai, IPA: [t̪iɾukːoːɳɐmɐlɛi̯]; Sinhala: ත්‍රිකුණාමළය, romanized: Trikuṇāmaḷaya, IPA: [t̪rikunaːmələjə]), also known historically as Gokanna and Gokarna, is the main city of the Eastern Province of Sri Lanka. It stands on the east coast of the island, overlooking Trincomalee Harbour, and has a population of 99,135. A major port and a resort, it is the administrative centre of Trincomalee District. Trincomalee has been one of the main centres of Sri Lankan Tamil–speaking culture on the island for nearly a millennium. The city is built on a peninsula of the same name, which divides its inner and outer harbours. It is home to the famous Koneswaram temple from where it developed and earned its historic Tamil name Thirukonamalai. The town is home to other historical monuments such as the Bhadrakali Amman Temple, Trincomalee, the Trincomalee Hindu Cultural Hall and, opened in 1897, the Trincomalee Hindu College. Trincomalee is also the site of the Trincomalee railway station and an ancient ferry service to Jaffna and the south side of the harbour at Muttur. The city's architecture shows some of the best examples of interaction..."
+  },
+  "wd": {
+   "id": "Q323873",
+   "coord": [
+    8.5666666666667,
+    81.233333333333
+   ],
+   "commons": "Trincomalee",
+   "image": "Spiritual 16.jpg"
+  },
+  "osm": [
+   {
+    "name": "Trincomalee, Trincomalee District, Eastern Province, 32100, Sri Lanka",
+    "lat": 8.576425,
+    "lon": 81.2344952,
+    "type": "place/city",
+    "district": "Trincomalee District",
+    "province": "Eastern Province",
+    "id": "node/335253618"
+   }
+  ]
+ },
+ "flying-ravana": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Flying Ravana, Hiking trail to Little Adam's Peak, Southerland, Ella, Badulla District, Uva Province, 90900, Sri Lanka",
+    "lat": 6.8659669,
+    "lon": 81.062026,
+    "type": "amenity/cafe",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/12589761702"
+   },
+   {
+    "name": "Flying Ravana, Hiking trail to Little Adam's Peak, Southerland, Ella, Badulla District, Uva Province, 90900, Sri Lanka",
+    "lat": 6.8659794,
+    "lon": 81.0620664,
+    "type": "office/travel_agent",
+    "district": "Badulla District",
+    "province": "Uva Province",
+    "id": "node/7089343916"
+   }
+  ]
+ },
+ "bolgoda-lake": {
+  "wiki": {
+   "title": "Bolgoda Lake",
+   "coord": [
+    6.77111111,
+    79.9075
+   ],
+   "image": "Bolgoda_lake.JPG",
+   "item": "Q104865977",
+   "extract": "Bolgoda Lake or Bolgoda River (Sinhala: බොල්ගොඩ වැව, Tamil: போல்கோடா ஏரி) is a freshwater lake in the Western Province of Sri Lanka, straddling the border between Colombo District and Kalutara District. It consists of two main bodies of water, a northern portion and a southern portion, connected by a waterway called Bolgoda River. The lake drains into the sea at the estuary in Panadura.\nBolgoda Lake is part of Bolgoda Environmental Protection Area, gazetted in December 2009 and consisting of 5 subdivisions:\n\nBolgoda Ganga\nBolgoda North Lake\nBolgoda South Lake\nPanadura Ganga\nWeras Ganga\nThe lake is a popular location for watersports with the Ceylon Motor Yacht Club located on the shores of the lake since 1936. The waterfront properties around the lake are owned by wealthy and notable individuals such as Mangala Samaraweera and Susanthika Jayasinghe."
+  },
+  "wd": {
+   "id": "Q104865977",
+   "coord": [
+    6.771111111111111,
+    79.9075
+   ],
+   "commons": null,
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "South Bolgoda Lake (Dikwella Lake), Wadduwa, Panadura DS Division, Kalutara District, Western Province, Sri Lanka",
+    "lat": 6.687105,
+    "lon": 79.9519588,
+    "type": "natural/water",
+    "district": "Kalutara District",
+    "province": "Western Province",
+    "id": "way/30621291"
+   },
+   {
+    "name": "Bolgoda Lake Villa, Dampe Road, Dampe, Madapatha, Colombo District, Western Province, 10306, Sri Lanka",
+    "lat": 6.7658188,
+    "lon": 79.9217556,
+    "type": "tourism/hotel",
+    "district": "Colombo District",
+    "province": "Western Province",
+    "id": "node/1794054441"
+   },
+   {
+    "name": "Fishing at Bolgoda Lake, Diggala Road, Sarikkamulla, Panadura DS Division, Kalutara District, Western Province, 12550, Sri Lanka",
+    "lat": 6.7543681,
+    "lon": 79.9219593,
+    "type": "tourism/attraction",
+    "district": "Kalutara District",
+    "province": "Western Province",
+    "id": "node/4732044624"
+   },
+   {
+    "name": "The Cabin, Lake Bolgoda, Paratta Road, Sarikkamulla, Panadura DS Division, Kalutara District, Western Province, 12550, Sri Lanka",
+    "lat": 6.7601816,
+    "lon": 79.9145727,
+    "type": "tourism/hotel",
+    "district": "Kalutara District",
+    "province": "Western Province",
+    "id": "node/6615707652"
+   }
+  ]
+ },
+ "koggala-lake": {
+  "wiki": {
+   "title": "Koggala Lagoon",
+   "coord": [
+    6,
+    80.33333333
+   ],
+   "image": "Koggala_Map.jpg",
+   "item": "Q30625142",
+   "extract": "Koggala Lagoon (Sinhala: කොග්ගල කලපුව Koggala Kalapuwa) is a coastal body of water located in Galle District, Southern Sri Lanka. It is situated near the town of Koggala and adjacent to the southern coast, about 110 km (68 mi) south of Colombo. The lagoon is embellished with eight ecologically rich small islands."
+  },
+  "wd": {
+   "id": "Q30625142",
+   "coord": [
+    6,
+    80.33333333
+   ],
+   "commons": null,
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Koggala Lake, Habaraduwa, Galle District, Southern Province, Sri Lanka",
+    "lat": 6.0023673,
+    "lon": 80.3319389,
+    "type": "water/lake",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "relation/1412092"
+   }
+  ]
+ },
+ "madu-river": {
+  "wiki": {
+   "title": "Madu Ganga",
+   "coord": [
+    6.27361111,
+    80.03472222
+   ],
+   "image": "Standup_Paddle_-_Madu_Ganga_Estuary_-_Srilanka_-_Kumaran.jpg",
+   "item": "Q6728765",
+   "extract": "The Madu Ganga is a minor watercourse which originates near Uragasmanhandiya in the Galle District of Sri Lanka, before widening into the Madu Ganga Lake at Balapitiya. The river then flows for a further a 4.4 km (2.7 mi) before draining into the Indian Ocean. It is located 88 km (55 mi) south of Colombo and 35 km (22 mi) north of Galle.\nThe Buddhist Amarapura Nikaya sect had its first upasampada (higher ordination ceremony) on a fleet of boats anchored upon the Madu Ganga in 1803. The Buddhist Kothduwa temple is situated on an isolated island in the lake.\nMadu Ganga Lake, together with the smaller Randombe Lake, to which it is connected by two narrow channels, forms the Madu Ganga wetland. It's estuary and the many mangrove islets on it constitute a complex coastal wetland ecosystem. It has a high ecological, biological and aesthetic significance, being home to approximately 303 species of plants belonging to 95 families and to 248 species of vertebrate animals. The inhabitants of its islets produce peeled cinnamon and cinnamon oil.\nThe Madu Ganga Wetland was formally declared in 2003, in terms of the Ramsar Convention.\n\n"
+  },
+  "wd": {
+   "id": "Q6728765",
+   "coord": [
+    6.27361111,
+    80.03472222
+   ],
+   "commons": "Madu Ganga",
+   "image": "Standup Paddle - Madu Ganga Estuary - Srilanka - Kumaran.jpg"
+  },
+  "osm": [
+   {
+    "name": "Madu Ganga, Balapitiya, Galle District, Southern Province, Sri Lanka",
+    "lat": 6.2828673,
+    "lon": 80.0580314,
+    "type": "water/lake",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "relation/2034083"
+   }
+  ]
+ },
+ "delft-island": {
+  "wiki": {
+   "title": "Neduntheevu",
+   "coord": [
+    9.51666667,
+    79.68333333
+   ],
+   "image": null,
+   "item": "Q580763",
+   "extract": "Neduntheevu or Neduntivu (Tamil: நெடுந்தீவு, romanized: Neṭuntīvu; Sinhala: ඩෙල්ෆ්ට්, romanized: Ḍelfṭ) (also known by its Dutch name Delft) is an island in the Palk Strait, northern Sri Lanka. This island is named as Delft in the Admiralty Chart unlike the other islands, whose names are Tamil."
+  },
+  "wd": {
+   "id": "Q580763",
+   "coord": [
+    9.51666667,
+    79.68333333
+   ],
+   "commons": "Neduntivu",
+   "image": "Jaffna Trip.jpg"
+  },
+  "osm": [
+   {
+    "name": "Nedunthivu, Jaffna District, Northern Province, Sri Lanka",
+    "lat": 9.5154405,
+    "lon": 79.6903466,
+    "type": "place/island",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "way/11846972"
+   }
+  ]
+ },
+ "nainativu": {
+  "wiki": {
+   "title": "Nainativu",
+   "coord": [
+    9.6,
+    79.76666667
+   ],
+   "image": "Nainativu_Gopuram.jpg",
+   "item": "Q920529",
+   "extract": "Nainativu (Tamil: நயினாதீவு Nainatheevu, Sinhala: නාගදීපය Nagadeepa) is a small but notable island off the coast of the Jaffna Peninsula in the Northern Province, Sri Lanka. The name of the island alludes to the folklore inhabitants, the Naga people.\nIt is home to the Hindu Nagapooshani Amman Temple, one of the prominent 64 Shakta pithas, and the Buddhist shrine Nagadeepa Purana Viharaya.\nHistorians note the island is mentioned in the ancient Tamil Sangam literature of nearby Tamil Nadu such as Manimekalai where it was mentioned as Manipallavam (Tamil: மணிபல்லவம்), and ancient Buddhist legends of Sri Lanka such as Mahavamsa. Ptolemy, a Greek cartographer, described the islands around the Jaffna Peninsula Nagadiba (Greek: Ναγάδιβα) in the first century CE.\n\n"
+  },
+  "wd": {
+   "id": "Q920529",
+   "coord": [
+    9.6,
+    79.766666666667
+   ],
+   "commons": "Nainativu",
+   "image": "Nainativu Gopuram.jpg"
+  },
+  "osm": [
+   {
+    "name": "Nainativu, Malaiyadi, Jaffna District, Northern Province, Sri Lanka",
+    "lat": 9.6033588,
+    "lon": 79.7679056,
+    "type": "place/island",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "relation/10088706"
+   }
+  ]
+ },
+ "mannar-island": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Mannar Dutch Fort, Medawachchiya-Mannar-Talaimannar Road, Mannar, Mannar District, Northern Province, Sri Lanka",
+    "lat": 8.9759934,
+    "lon": 79.9174255,
+    "type": "historic/castle",
+    "district": "Mannar District",
+    "province": "Northern Province",
+    "id": "way/588803641"
+   },
+   {
+    "name": "Mannar Dutch Fort, Medawachchiya-Mannar-Talaimannar Road, Mannar, Mannar District, Northern Province, Sri Lanka",
+    "lat": 8.9758832,
+    "lon": 79.9170635,
+    "type": "tourism/attraction",
+    "district": "Mannar District",
+    "province": "Northern Province",
+    "id": "node/4289829989"
+   }
+  ]
+ },
+ "baththalangunduwa": {
+  "wiki": {
+   "title": "Baththalangunduwa",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Baththalangunduwa, Puttalam District, North Western Province, Sri Lanka",
+    "lat": 8.4940692,
+    "lon": 79.7794166,
+    "type": "place/island",
+    "district": "Puttalam District",
+    "province": "North Western Province",
+    "id": "way/30731667"
+   },
+   {
+    "name": "Baththalangunduwa, Puttalam District, North Western Province, Sri Lanka",
+    "lat": 8.5044584,
+    "lon": 79.7834256,
+    "type": "place/village",
+    "district": "Puttalam District",
+    "province": "North Western Province",
+    "id": "node/3561109617"
+   }
+  ]
+ },
+ "taprobane-island": {
+  "wiki": {
+   "title": "Taprobana",
+   "coord": null,
+   "image": "Ptolemy's_Map_of_Taprobane.jpg",
+   "item": "Q2002951",
+   "extract": "Taprobana (Latin: Taprobana; Ancient Greek: Ταπροβανᾶ;Tamil: Thamirabharani;), Taprobana, and Taprobané (Ταπροβανῆ, Ταπροβάνη) was the name by which the Indian Ocean island of Sri Lanka was known to the ancient Greeks.\nTabrobane is suggested to be derived from Prakrit and Pali \"Tambapanni\"., where the Sanskrit form of it is \"Tamraparni\". This name could be a reference to the \"copper coloured\" shores of Sri Lanka, connected to its civilisational origin story of Prince Vijaya and his followers, later forming the Sinhalese Kingdoms. The Ashokan edicts of his missionary activities also refers to the island by the name \"Tambapanni\"."
+  },
+  "wd": {
+   "id": "Q2002951",
+   "coord": null,
+   "commons": "Taprobana",
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Taprobane Island, New Matara Road, Weligama, Matara District, Southern Province, 81700, Sri Lanka",
+    "lat": 5.9679335,
+    "lon": 80.4257835,
+    "type": "tourism/hotel",
+    "district": "Matara District",
+    "province": "Southern Province",
+    "id": "way/392614558"
+   }
+  ]
+ },
+ "madol-duwa": {
+  "wiki": {
+   "title": "Madol Doova",
+   "coord": null,
+   "image": null,
+   "item": "Q6728349",
+   "extract": "Madol Doova (Sinhala: මඩොල් දූව) is a children's novel and coming-of-age story written by Sri Lankan writer Martin Wickramasinghe and first published in 1947. The book recounts the misadventures of Upali Giniwella and his friends on the Southern coast of Sri Lanka during the 1890s. It later describes the efforts of Upali and his friend Jinna to lead their lives in a small deserted island. The novel has been translated into several languages, and was made into a film of the same name in 1976.\n\n"
+  },
+  "wd": {
+   "id": "Q6728349",
+   "coord": null,
+   "commons": null,
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Madol Duwa, Kathaluwa, Galle District, Southern Province, Sri Lanka",
+    "lat": 5.9873781,
+    "lon": 80.3365572,
+    "type": "place/islet",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "way/98468213"
+   }
+  ]
+ },
+ "sembuwatta-lake": {
+  "wiki": {
+   "title": "Sembuwatta Lake",
+   "coord": [
+    7.43694444,
+    80.69972222
+   ],
+   "image": "Sembuwatte_Lake,_Matale.jpg",
+   "item": "Q18915186",
+   "extract": "Sembuwatta Lake (Sinhala: සෙම්ඹුවත්ත වැව) is a tourist attraction situated at Elkaduwa tea plantation in the Matale District of Sri Lanka, adjacent to the Campbell's Lane Forest Reserve. Situated approximately 25 km (16 mi) from the main road, the lake is a man-made lake noted for its scenic surroundings and unique integration with the natural landscape. It is estimated to be 9–12 m (30–39 ft) deep and is fed by a natural spring, which forms a nearby swimming pool.\nThe lake offers visitors opportunities for leisure walking and nature observation. While swimming in the lake itself is not permitted, the nearby spring pool allows recreational swimming. The site offers panoramic views, the Loolecondera and Elkaduwa tea estates, and the Hanthana and Ambuluwawa mountain ranges. Birdwatching is possible, though not formally developed as an activity.\nThe lake area includes other features such as the Hunnas waterfall, adding to its attraction. Visitors can also visit nearby tea plantations, such as Loolecondera and Elkaduwa estates, and the Hanthana mountain range."
+  },
+  "wd": {
+   "id": "Q18915186",
+   "coord": [
+    7.43694,
+    80.6997
+   ],
+   "commons": null,
+   "image": "Sembuwatte Lake, Matale.jpg"
+  },
+  "osm": [
+   {
+    "name": "Sembuwatta Lake, Kelebokka, Kandy District, Central Province, Sri Lanka",
+    "lat": 7.4402341,
+    "lon": 80.7171018,
+    "type": "water/lake",
+    "district": "Kandy District",
+    "province": "Central Province",
+    "id": "node/9776317122"
+   }
+  ]
+ },
+ "parakrama-samudraya": {
+  "wiki": {
+   "title": "Parakrama Samudra",
+   "coord": [
+    7.9,
+    80.96666667
+   ],
+   "image": "Reflection_of_the_sky_in_Parakrama_Samudraya.jpg",
+   "item": "Q7134855",
+   "extract": "Parakrama Samudra (or King Parakrama's sea or the Sea of King Parakrama) is a shallow reservoir (wewa), consisting of five separate wewa (reservoirs) (thopa, dumbutulu, erabadu, bhu, kalahagala tanks) connected by narrow channels in Polonnaruwa, Sri Lanka.\nThe northernmost reservoir is the oldest and referred to as Topa wewa (Sinhalese \"wewa\" is almost equal to English word lake or reservoir, but used unique Sri Lankan technology) built around 386 AD.\nThe middle section Eramudu wewa and the southernmost portion, at the highest elevation, is Dumbutula wewa, both sections were added and the reservoir expanded during the reign of King Parâkramabâhu I. This wewa (reservoir) was built under the quote \"do not let even a drop of rainwater in this country go to the sea without being made useful to man.\". (in sinhala අහසින් වැටෙන එක් දිය බිඳක් හෝ මිනිසාගේ ප්‍රයෝජනයට නොගෙන මහ මුහුදට ගලා යාමට ඉඩ නොදිය යුතුයි ) The wewa (reservoir) was so large it was called Samudhraya, which means \"the ocean\".\n\n"
+  },
+  "wd": {
+   "id": "Q7134855",
+   "coord": [
+    7.9,
+    80.966666666667
+   ],
+   "commons": "Parakrama Samudra",
+   "image": "Polonnaruwa-panta.jpg"
+  },
+  "osm": []
+ },
+ "kala-wewa": {
+  "wiki": {
+   "title": "Kala Wewa",
+   "coord": [
+    8.01666667,
+    80.51666667
+   ],
+   "image": "General_View_of_Kala_Wewa.jpg",
+   "item": "Q7354820",
+   "extract": "Kala Wewa (Sinhala:කලා වැව), built by King Datusena in 460 CE, is a reservoir complex consisting of two reservoirs, Kala Wewa and Balalu Wewa. It has the capacity to store 123 million cubic meters of water. The reservoir complex includes a stone made spillway and three main sluices. The main central sluice, 40 feet wide, supplies water to thousands of acres of paddy fields and ends at Tissa Wewa, in the ancient city of Anuradhapura, having meandered over 87 km (54 mi) at a slope of 6 inches per mile. The hydraulic engineering reflects the advanced technology that existed in ancient Sri Lanka.\n\n"
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Kala Wewa, Vijithapura, Anuradhapura District, North Central Province, Sri Lanka",
+    "lat": 8.0106742,
+    "lon": 80.5606417,
+    "type": "water/reservoir",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "relation/6182306"
+   }
+  ]
+ },
+ "tissa-wewa": {
+  "wiki": {
+   "title": "Tissa Wewa (Anuradhapura)",
+   "coord": [
+    8.335,
+    80.38
+   ],
+   "image": "Tissa_Wewa,_Anuradhapura_089.jpg",
+   "item": "Q20823336",
+   "extract": "Tissa Wewa, an artificial reservoir, was built by Devanampiya Tissa (3rd century BC) in order to increase the water supply to his capital city of Anuradhapura. Only Panda Wewa (5th century BC) and Abhaya Wewa (5th-4th century BC) are older. The embankment of Tissa Wewa is 2 miles (3.2 km) long and 25 feet (7.6 m) high.\nAmong other uses, the reservoir supplied water to Tissa's Royal Gardens. In later centuries, Tissa Wewa and the other lakes were enlarged and integrated into a regional network of irrigation canals."
+  },
+  "wd": {
+   "id": "Q20823336",
+   "coord": [
+    8.335,
+    80.38
+   ],
+   "commons": "Tissa Wewa (Anuradhapura)",
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Tissa Wewa, Dewanampiyatissapura, Anuradhapura District, North Central Province, Sri Lanka",
+    "lat": 8.3352548,
+    "lon": 80.3794343,
+    "type": "water/reservoir",
+    "district": "Anuradhapura District",
+    "province": "North Central Province",
+    "id": "way/30738007"
+   }
+  ]
+ },
+ "kandalama-lake": {
+  "wiki": {
+   "title": "Kandalama Reservoir",
+   "coord": [
+    7.87722222,
+    80.7
+   ],
+   "image": "KandalamaReservoir-June2008-2.jpg",
+   "item": "Q16893092",
+   "extract": "The Kandalama Reservoir (also erroneously known as the Kandalama Lake) is a reservoir in Kandalama, Sri Lanka. The reservoir is created by the 21 m (69 ft) high and 1,600 m (5,200 ft) wide Kandalama Dam. Water from the dam is used for irrigation purposes in the region, extending up to Kekirawa. The tank was created by constructing a dam across one of the main tributaries of Kala Wewa - the Mirisgoniya River. During 1952 to 1957, the tank was rehabilitated by the Department of Irrigation of Sri Lanka. The reservoir and hotel is situated with the Kaludiya Pokuna Forest archeological site.\nThe reservoir measures 4.8 km (3.0 mi) and 2.3 km (1.4 mi) at its longest length and width respectively, with a catchment area of 102 km2 (39.4 mi2) and a volume of 33,300,000 m3 (1.18×109 cu ft). Due to its scenic surroundings, and year-round water availability, the reservoir is a very popular tourist destination in Sri Lanka."
+  },
+  "wd": {
+   "id": "Q16893092",
+   "coord": [
+    7.87722,
+    80.7
+   ],
+   "commons": "Kandalama Reservoir",
+   "image": "KandalamaReservoir-June2008-2.jpg"
+  },
+  "osm": []
+ },
+ "negombo-lagoon": {
+  "wiki": {
+   "title": "Negombo Lagoon",
+   "coord": [
+    7.15,
+    79.85
+   ],
+   "image": "Negombo,_Lagoon,_2025-08_CN-07.jpg",
+   "item": "Q4315972",
+   "extract": "Negombo Lagoon is a large estuarine lagoon in Negombo, south-west Sri Lanka.\nThe lagoon is fed by a number of small rivers and the Hamilton Canal (also known as the Dutch canal). It is linked to the sea by a narrow channel to the north, near Negombo city. It is surrounded by a densely populated region containing rice paddies, coconut plantations and grassland. The land is used for fishing and agriculture. The lagoon has extensive mangrove swamps and attracts a wide variety of water birds including cormorants, herons, egrets, gulls, terns and other waders. Negombo, Katunayake, Seeduwa are some nearby towns. Lagoon fishing is popular among the fishing community in Negombo. Lagoon crabs and lagoon prawns are in high taste and demand."
+  },
+  "wd": {
+   "id": "Q4315972",
+   "coord": [
+    7.15,
+    79.85
+   ],
+   "commons": "Negombo Lagoon",
+   "image": "Boats Anchored in Negambo Lagoon.jpg"
+  },
+  "osm": [
+   {
+    "name": "Jetwing Lagoon, Pamunugama Road, Taladuwa, Negombo, Gampaha District, Western Province, Sri Lanka",
+    "lat": 7.168514,
+    "lon": 79.8265918,
+    "type": "tourism/hotel",
+    "district": "Gampaha District",
+    "province": "Western Province",
+    "id": "way/943770390"
+   },
+   {
+    "name": "Lagoon Rest House, 2nd Cross Street, Taladuwa, Negombo, Gampaha District, Western Province, 11500, Sri Lanka",
+    "lat": 7.2087809,
+    "lon": 79.8344977,
+    "type": "tourism/guest_house",
+    "district": "Gampaha District",
+    "province": "Western Province",
+    "id": "node/2064194452"
+   },
+   {
+    "name": "Iwura Lagoon Guest House, Pamunugama Road, Taladuwa, Negombo, Gampaha District, Western Province, 11500, Sri Lanka",
+    "lat": 7.1955174,
+    "lon": 79.8276173,
+    "type": "tourism/guest_house",
+    "district": "Gampaha District",
+    "province": "Western Province",
+    "id": "node/3141298864"
+   },
+   {
+    "name": "Lagoon Paradise, Pamunugama Road, Taladuwa, Negombo, Gampaha District, Western Province, 11410, Sri Lanka",
+    "lat": 7.1353023,
+    "lon": 79.8387041,
+    "type": "tourism/hotel",
+    "district": "Gampaha District",
+    "province": "Western Province",
+    "id": "node/1269983083"
+   }
+  ]
+ },
+ "puttalam-lagoon": {
+  "wiki": {
+   "title": "Puttalam Lagoon",
+   "coord": [
+    8.1,
+    79.76666667
+   ],
+   "image": "KalpitiyaPeninsula-January2012-01.JPG",
+   "item": "Q4384393",
+   "extract": "The Puttalam Lagoon is a large 327 km2 (126 mi2) lagoon in the Puttalam District, western Sri Lanka.\nThe lagoon is fed by two rivers, namely the Kala Oya and Mi Oya, discharging at 2.2 m3/s (77.7 cu ft/s) and 8.1 m3/s (286.0 cu ft/s) respectively. It is linked to Mundal Lagoon 15 km (9.3 mi) to the south by a channel. The lagoon's water is brackish to saline.\nThe lagoon is surrounded by a region containing coconuts, open forests, grasslands and shrublands. The land is used for prawn fishing, salt production, and rice cultivation. The lagoon has extensive mangroves, seagrasses and some salt marshes, attracting a wide variety of anatidae."
+  },
+  "wd": {
+   "id": "Q4384393",
+   "coord": [
+    8.1,
+    79.7667
+   ],
+   "commons": "Puttalam Lagoon",
+   "image": "SL Puttalam asv2020-01 img4 Lagoon.jpg"
+  },
+  "osm": [
+   {
+    "name": "Mundel Lagoon, Mundalama, Puttalam District, North Western Province, Sri Lanka",
+    "lat": 7.8033032,
+    "lon": 79.8050936,
+    "type": "natural/water",
+    "district": "Puttalam District",
+    "province": "North Western Province",
+    "id": "way/531320793"
+   },
+   {
+    "name": "Kalpitiya Lagoon Kitesurfing Area, Vellaimanai, Puttalam District, North Western Province, Sri Lanka",
+    "lat": 8.2402133,
+    "lon": 79.7411773,
+    "type": "boundary/maritime",
+    "district": "Puttalam District",
+    "province": "North Western Province",
+    "id": "way/1181982742"
+   },
+   {
+    "name": "Lagoon Palm Bay Restaurant, Beach Road, Marawila, Koswadiya, Puttalam District, North Western Province, 61210, Sri Lanka",
+    "lat": 7.4311539,
+    "lon": 79.8128554,
+    "type": "amenity/restaurant",
+    "district": "Puttalam District",
+    "province": "North Western Province",
+    "id": "node/3659712092"
+   },
+   {
+    "name": "Divyaa Lagoon Resort, Sand route, Vellaimanai, Kandakuli, Puttalam District, North Western Province, 61360, Sri Lanka",
+    "lat": 8.2281718,
+    "lon": 79.7361191,
+    "type": "tourism/hotel",
+    "district": "Puttalam District",
+    "province": "North Western Province",
+    "id": "way/399162208"
+   }
+  ]
+ },
+ "batticaloa-lagoon": {
+  "wiki": {
+   "title": "Batticaloa Lagoon",
+   "coord": [
+    7.56666667,
+    81.68333333
+   ],
+   "image": "Batticaloa_Lagoon.jpg",
+   "item": "Q3569056",
+   "extract": "Batticaloa Lagoon is a very large estuarine lagoon in Batticaloa District, eastern Sri Lanka. The city of Batticaloa is located on land between the lagoon and the Indian Ocean. Batticaloa district is flourished with three lagoons: Batticaloa lagoon, Valaichchenai lagoon and Vakari lagoon. Among them, Batticaloa lagoon is the largest lagoon in Batticaloa District. Batticaloa lagoon is a long and narrow lagoon situated in the east coast of Sri Lanka with the total area of approximately 11,500 ha (28,000 acres) of water. \n\nThe lagoon is 56 km (35 mi) long. This lagoon extends from Eravur (Batticaloa district) in the north to Kalmunai (Ampara district) in the south. This lagoon opens into the sea at two points. One in the southern end of the lagoon at Kallar and the other is midway of the lagoon at Palameenmadu which is close to the Batticaloa town. Both are narrow and approximately 200 m (660 ft) wide. The width of the water flow at their openings varies with the seasons. During the dry season the width of the bar mouth of the lagoon decreases and gradually it gets closed with the onset of the northeast monsoon which piles up the sand bar by the end of dry season. Later with the rains..."
+  },
+  "wd": {
+   "id": "Q3569056",
+   "coord": [
+    7.5666666666667,
+    81.683333333333
+   ],
+   "commons": "Batticaloa Lagoon",
+   "image": "Batticaloa lagoon, sunset.jpg"
+  },
+  "osm": [
+   {
+    "name": "Kallady Bridge, Kalmunai Road, Batticaloa, Manmunai North DS Division, Batticaloa District, Eastern Province, 30100, Sri Lanka",
+    "lat": 7.7191523,
+    "lon": 81.7074581,
+    "type": "man_made/bridge",
+    "district": "Batticaloa District",
+    "province": "Eastern Province",
+    "id": "way/496351114"
+   }
+  ]
+ },
+ "diyasaru-park": {
+  "wiki": {
+   "title": "Diyasaru Park",
+   "coord": [
+    6.886826,
+    79.91868
+   ],
+   "image": "Diyasaru.jpg",
+   "item": "Q85757208",
+   "extract": "Diyasaru Park (formerly known as Thalawathugoda Wetland Park or Thalawathugoda Biodiversity Study Park), is 60 acre urban wetland park located in Thalawathugoda area of Sri Jayawardanapura, Colombo District, Sri Lanka. It comprises a range of wetland habitats such as marshes, flooded woodlands, lakes, and ponds. It is governed by Sri Lanka Land Reclamation and Development Corporation.\nThe park was officially opened and relaunched to the public on 3 October 2017. It is open 6 days of the week from Monday to Saturday from 6am-6pm."
+  },
+  "wd": {
+   "id": "Q85757208",
+   "coord": [
+    6.88029,
+    79.93061
+   ],
+   "commons": "Diyasaru Park",
+   "image": "Diyasaru.jpg"
+  },
+  "osm": [
+   {
+    "name": "Diyasaru Park, Thalangama South, Sri Jayewardenepura Kotte, Colombo District, Western Province, Sri Lanka",
+    "lat": 6.8799949,
+    "lon": 79.9290664,
+    "type": "leisure/park",
+    "district": "Colombo District",
+    "province": "Western Province",
+    "id": "way/963176277"
+   }
+  ]
+ },
+ "peradeniya-botanical-gardens": {
+  "wiki": {
+   "title": "Royal Botanic Gardens, Peradeniya",
+   "coord": [
+    7.27111111,
+    80.59555556
+   ],
+   "image": "Botanical_Garden_of_Peradeniya_03.jpg",
+   "item": "Q3119056",
+   "extract": "Royal Botanic Gardens, Peradeniya are about 5.5 km to the west of the city of Kandy in the Central Province of Sri Lanka. In 2016, the garden was visited by 1.2 million locals and 400,000 foreign visitors. It is near the Mahaweli River (the longest river\nin Sri Lanka). It is renowned for its collection of orchids. The garden includes more than 4000 species of plants, including orchids, spices, medicinal plants and palm trees. Attached to it is the \"National Herbarium of Sri Lanka\". The total area of the botanical garden is 147 acres (0.59 km2), at 460 meters above sea level, and with a 200-day annual rainfall. It is managed by the Department of national botanic gardens."
+  },
+  "wd": {
+   "id": "Q3119056",
+   "coord": [
+    7.27111,
+    80.5956
+   ],
+   "commons": "Botanical Garden of Peradeniya",
+   "image": "Botanical Garden of Peradeniya 03.jpg"
+  },
+  "osm": [
+   {
+    "name": "Royal Botanical Gardens, Kendakaduwa, Gannoruwa, Kandy District, Central Province, Sri Lanka",
+    "lat": 7.2706509,
+    "lon": 80.5963395,
+    "type": "leisure/garden",
+    "district": "Kandy District",
+    "province": "Central Province",
+    "id": "relation/6776379"
+   }
+  ]
+ },
+ "hakgala-botanical-garden": {
+  "wiki": {
+   "title": "Hakgala Botanical Garden",
+   "coord": [
+    6.92736111,
+    80.82005556
+   ],
+   "image": "Hakgala_Botanical_Garden.jpg",
+   "item": "Q5640444",
+   "extract": "Hakgala Botanical Garden is one of the five botanical gardens in Sri Lanka. The other four are Peradeniya Botanical Garden, Henarathgoda Botanical Garden, Mirijjawila Botanical Garden and Seetawaka Botanical Garden. It is the second largest botanical garden in Sri Lanka. The garden is contiguous to Hakgala Strict Nature Reserve."
+  },
+  "wd": {
+   "id": "Q5640444",
+   "coord": [
+    6.91667,
+    80.7667
+   ],
+   "commons": "Hakgala Botanical Garden",
+   "image": "Hakgala Botanical Garden.jpg"
+  },
+  "osm": [
+   {
+    "name": "Hakgala Botanical Garden, Seetha Eliya, Nuwara Eliya District, Central Province, Sri Lanka",
+    "lat": 6.9255595,
+    "lon": 80.8214514,
+    "type": "leisure/garden",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "way/493088634"
+   },
+   {
+    "name": "Hakgala Botanical Garden, Nuwara Eliya-Badulla Road, Katumana, Seetha Eliya, Nuwara Eliya District, Central Province, 90364, Sri Lanka",
+    "lat": 6.9270754,
+    "lon": 80.8224067,
+    "type": "amenity/parking",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/10570913580"
+   }
+  ]
+ },
+ "seethawaka-botanical-garden": {
+  "wiki": {
+   "title": "Seethawaka Botanical Garden",
+   "coord": [
+    6.95305556,
+    80.21833333
+   ],
+   "image": "Seethawaka_Botanical_Garden,_July_2016.jpg",
+   "item": "Q19689337",
+   "extract": "Seethawaka Botanical Garden, or Seethawaka Wet Zone Botanic Garden is a botanical garden located in Sri Lanka which mainly serves as a research area and a conservation area for threatened and vulnerable endemic plant species in the Sinharaja Rain Forest region. Improving export floriculture, ex situ conservation of wet lowland plants, and bamboo cultivation are also promoted in this garden. The garden was opened to the public in late October 2014 and it is the most recently constructed botanical garden in Sri Lanka."
+  },
+  "wd": {
+   "id": "Q19689337",
+   "coord": [
+    6.95306,
+    80.2183
+   ],
+   "commons": "Seethawaka Botanical Garden",
+   "image": "Seethawaka Botanical Garden, July 2016.jpg"
+  },
+  "osm": []
+ },
+ "brief-garden": {
+  "wiki": null,
+  "wd": null,
+  "osm": []
+ },
+ "lunuganga": {
+  "wiki": {
+   "title": "Lunuganga",
+   "coord": null,
+   "image": "Lunuganga_-_Bungalow_Back.jpg",
+   "item": "Q28403376",
+   "extract": "The Lunuganga Estate is the former country house of renowned Sri Lankan architect Geoffrey Bawa."
+  },
+  "wd": {
+   "id": "Q28403376",
+   "coord": null,
+   "commons": null,
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Lunuganga Estate, Elpitiya Road, Bentota, Galle District, Southern Province, 80500, Sri Lanka",
+    "lat": 6.4039123,
+    "lon": 80.0217425,
+    "type": "building/house",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "node/4703361032"
+   }
+  ]
+ },
+ "victoria-park-nuwara-eliya": {
+  "wiki": {
+   "title": "Victoria Park, Nuwara Eliya",
+   "coord": [
+    6.96916667,
+    80.76805556
+   ],
+   "image": "Victoria_Park,_by_Sandunruki.jpg",
+   "item": "Q15941030",
+   "extract": "Victoria Park is a public park located in Nuwara Eliya, next to the Nuwara Eliya Post Office in Sri Lanka. \nOriginally the park was the research field of Hakgala Botanical Garden. The park was formally named in 1897 to commemorate the Diamond Jubilee of Queen Victoria. The park was established with the planting of its first tree, an Oak, by a visiting German Princess. The Nanu Oya runs through the park, creating a number of small lakes. A number of rare bird species can be found in the park. At the far end of the park is a small children's playground and miniature ridable railway."
+  },
+  "wd": {
+   "id": "Q15941030",
+   "coord": [
+    6.96916667,
+    80.76805556
+   ],
+   "commons": "Victoria Park (Nuwara Eliya)",
+   "image": "Victoria Park, by Sandunruki.jpg"
+  },
+  "osm": [
+   {
+    "name": "Victoria Park, City Junction, Nuwara Eliya, Nuwara Eliya District, Central Province, Sri Lanka",
+    "lat": 6.9694837,
+    "lon": 80.7683193,
+    "type": "leisure/park",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "relation/16186319"
+   },
+   {
+    "name": "Victoria Park, Badulla Road, Bonavista Place, Nuwara Eliya, Nuwara Eliya District, Central Province, 10000, Sri Lanka",
+    "lat": 6.9589526,
+    "lon": 80.773256,
+    "type": "shop/ticket",
+    "district": "Nuwara Eliya District",
+    "province": "Central Province",
+    "id": "node/13666688494"
+   }
+  ]
+ },
+ "viharamahadevi-park": {
+  "wiki": {
+   "title": "Viharamahadevi Park",
+   "coord": [
+    6.91388889,
+    79.86055556
+   ],
+   "image": "Viharamahadevi_Park_incl._Town_Hall.jpg",
+   "item": "Q4251312",
+   "extract": "Viharamahadevi Park (Sinhala: විහාරමහාදේවී උද්‍යානය; formerly Victoria Park, Sinhala: වික්ටෝරියා පාක්) is a 45 acre public park located in Cinnamon Gardens, in Colombo, situated in front of the colonial-era Town Hall in Sri Lanka. It was built by the British colonial administration and is the oldest and largest park of Colombo. The park was originally named \"Victoria Park\" after Queen Victoria but was renamed after Queen Viharamahadevi, the mother of King Dutugamunu on July 18, 1958.\nDuring World War II it was occupied by the British Army with Australian 17th Brigade based at Victoria Park. After the war the park was restored and open to the public in 1951.\nThere used to be a cricket ground in the park, which was used for first-class cricket between 1927 and 1995. Ceylon played against a touring English team there in 1927 and against an Australian team in 1935.\n\nThe park features include a huge Buddha statue which replaced the statue of Queen Victoria which originally stood there, and a series of water fountains. It also includes a mini zoo, a children's play area and a BAC Jet Provost. There are Muscovy ducks in the park. They swim in the artificial lake and walk on the grass beside..."
+  },
+  "wd": {
+   "id": "Q4251312",
+   "coord": [
+    6.91389,
+    79.8606
+   ],
+   "commons": "Viharamahadevi Park",
+   "image": "SL Colombo asv2020-01 img11 Viharamahadevi Park.jpg"
+  },
+  "osm": [
+   {
+    "name": "Viharamahadevi Park Aquarium, Srimath Anagarika Dharmapala Mawatha, Cinnamon Gardens, Slave Island, Colombo, Colombo District, Western Province, 00010, Sri Lanka",
+    "lat": 6.9148992,
+    "lon": 79.8613636,
+    "type": "tourism/aquarium",
+    "district": "Colombo District",
+    "province": "Western Province",
+    "id": "node/10107520123"
+   }
+  ]
+ },
+ "pinnawala-elephant-orphanage": {
+  "wiki": {
+   "title": "Pinnawala Elephant Orphanage",
+   "coord": [
+    7.30055556,
+    80.38833333
+   ],
+   "image": "Pinnawala_01.jpg",
+   "item": "Q2672104",
+   "extract": "Pinnawala Elephant Orphanage (Sinhala: පින්නවල අලි අනාථාගාරය), is a captive breeding and conservation institute for wild Asian elephants located at Pinnawala village, 13 km (8.1 mi) northeast of Kegalle town in Sabaragamuwa Province of Sri Lanka. Pinnawala has the largest herd of captive elephants in the world. In 2023, there were 71 elephants, including 30 males and 41 females from 3 generations, living in Pinnawala.\nThe orphanage was founded to care and protect the many orphaned unweaned wild elephants found wandering in and near the forests of Sri Lanka. It was established in 1975 by the Sri Lanka Department of Wildlife Conservation (DWC).\nOn 31 August 2021, a 25 year old elephant named Surangi gave birth to twin male baby elephants at the orphanage. It also marked the first instance of the birth of twin elephants in Sri Lanka after a gap of 80 years since 1941."
+  },
+  "wd": {
+   "id": "Q2672104",
+   "coord": [
+    7.30055556,
+    80.38833333
+   ],
+   "commons": "Pinnawala Elephant Orphanage",
+   "image": "Pinnawala 01.jpg"
+  },
+  "osm": [
+   {
+    "name": "Pinnawala Elephant Orphanage, Karandupana-Rambukkana Road, Pinnawala, Kegalle District, Sabaragamuwa Province, 71100, Sri Lanka",
+    "lat": 7.300512,
+    "lon": 80.3871935,
+    "type": "tourism/zoo",
+    "district": "Kegalle District",
+    "province": "Sabaragamuwa Province",
+    "id": "node/1105822183"
+   }
+  ]
+ },
+ "millennium-elephant-foundation": {
+  "wiki": {
+   "title": "Millennium Elephant Foundation",
+   "coord": [
+    7.275,
+    80.38333333
+   ],
+   "image": null,
+   "item": "Q16895151",
+   "extract": "Millennium Elephant Foundation (MEF) is an organization and charity set up to rescue and care for captive Asian elephants in Sri Lanka. The foundation is situated on a 15-acre estate by the name of Samaragiri, which is located 10 km (6.2 mi) northwest of Kegalle, within the Sabaragamuwa Province of Sri Lanka. As of 2019 there are 10 elephants that either permanently or temporarily reside at the sanctuary. These elephants are taken care of by 13 local mahouts and a number of foreign volunteers.\nThe foundation is funded predominantly by tourists and volunteer fees. This money is used to develop and improve conditions for the elephants at MEF, as well as run an education program for farmers and their families in Habarana."
+  },
+  "wd": {
+   "id": "Q16895151",
+   "coord": [
+    7.275,
+    80.3833
+   ],
+   "commons": null,
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Millennium Elephant Foundation, Colombo-Kandy Road, Molagoda, Kegalle District, Sabaragamuwa Province, 71014, Sri Lanka",
+    "lat": 7.2750643,
+    "lon": 80.3837969,
+    "type": "tourism/attraction",
+    "district": "Kegalle District",
+    "province": "Sabaragamuwa Province",
+    "id": "node/5404930955"
+   }
+  ]
+ },
+ "elephant-transit-home": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Elephant Transit Home, C.P De Silva Road, Udawalawe, Ratnapura District, Sabaragamuwa Province, 70190, Sri Lanka",
+    "lat": 6.4268769,
+    "lon": 80.8171104,
+    "type": "tourism/zoo",
+    "district": "Ratnapura District",
+    "province": "Sabaragamuwa Province",
+    "id": "way/710421256"
+   }
+  ]
+ },
+ "kosgoda-turtle": {
+  "wiki": {
+   "title": "Kosgoda",
+   "coord": [
+    6.34888889,
+    80.02166667
+   ],
+   "image": null,
+   "item": "Q15239801",
+   "extract": "Kosgoda is a small town in the Galle District, Southern Province, Sri Lanka. It is situated on the southwestern coast of Sri Lanka, approximately 50 km (31 mi) north of Galle and 76 km (47 mi) south of Colombo.\nThe town is known for its turtle nesting areas, where five (green, olive ridley, loggerhead, hawksbill and leatherback turtles) of the seven species of marine turtles' nest on the local beaches. In 1981 a turtle hatchery was established to protect the eggs of sea turtles that lay their eggs on the nearby beaches. The hatchery collects the eggs and incubates them in a controlled environment, before releasing the hatchlings back into the ocean once they are ready. The hatchery is run by the Wild Life and Nature Protection Society.\nIn addition to its turtle hatcheries, Kosgoda is also known for its beaches, Kosgoda River and traditional fishing industry. The town is home to a number of hotels, villas and small guesthouses.\nThe local economy is largely dependent on fishing, tourism, and the production of coconut and cinnamon based products. The town is home to several small-scale factories that produce coconut oil, coconut fibre, and other products made from coconut.\nKosgoda has..."
+  },
+  "wd": {
+   "id": "Q15239801",
+   "coord": [
+    6.336,
+    80.034
+   ],
+   "commons": "Kosgoda",
+   "image": "Turtle Sanctuary, Kosgoda (9824634943).jpg"
+  },
+  "osm": [
+   {
+    "name": "Kosgoda Sea Turtle Conservation Project, Galle Road, Induruwa, Galle District, Southern Province, 80510, Sri Lanka",
+    "lat": 6.354556,
+    "lon": 80.0182057,
+    "type": "tourism/attraction",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "node/5386154922"
+   },
+   {
+    "name": "Kosgoda Sea Turtle Conservation Project, Galle Road, Kosgoda, Galle District, Southern Province, 80562, Sri Lanka",
+    "lat": 6.3274734,
+    "lon": 80.0318424,
+    "type": "tourism/attraction",
+    "district": "Galle District",
+    "province": "Southern Province",
+    "id": "node/2788326672"
+   }
+  ]
+ },
+ "jaffna": {
+  "wiki": {
+   "title": "Jaffna",
+   "coord": [
+    9.66472222,
+    80.01666667
+   ],
+   "image": "Jaffna_montage.jpg",
+   "item": "Q215277",
+   "extract": "Jaffna (Tamil: யாழ்ப்பாணம், romanised: Yāḻppāṇam, IPA: [jaːɻpːaːɳɐm]; Sinhala: යාපනය, romanised: Yāpanaya, IPA: [jaːpənəjə]) is the capital city of the Northern Province of Sri Lanka. It is the administrative headquarters of the Jaffna District located on a peninsula of the same name. With a population of 88,138 in 2012, Jaffna is Sri Lanka's 12th most populous city. Jaffna is approximately ten kilometres (six miles) from Kandarodai which served as an emporium in the Jaffna peninsula from classical antiquity. Jaffna's suburb Nallur served as the capital of the four-century-long medieval Tamil Jaffna Kingdom.\nPrior to the Sri Lankan Civil War, it was Sri Lanka's second most populous city after Colombo. The 1980s insurgent uprising led to extensive damage, expulsion of part of the population, and military occupation. Since the end of civil war in 2009, refugees and internally displaced people began returning to homes, while government and private sector reconstruction started taking place. Historically, Jaffna has been a contested city. It was made into a colonial port town during the Portuguese occupation of the Jaffna peninsula in 1619 who lost it to the Dutch, who would lose it to..."
+  },
+  "wd": {
+   "id": "Q215277",
+   "coord": [
+    9.6647222222222,
+    80.016666666667
+   ],
+   "commons": "Jaffna",
+   "image": "Jaffna montage.jpg"
+  },
+  "osm": [
+   {
+    "name": "Jaffna Public Library, Jaffna-Kankesanturai Road, Jaffna, Jaffna District, Northern Province, 40000, Sri Lanka",
+    "lat": 9.6621715,
+    "lon": 80.0118084,
+    "type": "amenity/library",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "node/1148495533"
+   }
+  ]
+ },
+ "keerimalai-springs": {
+  "wiki": {
+   "title": "Keerimalai",
+   "coord": [
+    9.81666667,
+    80
+   ],
+   "image": null,
+   "item": "Q6383301",
+   "extract": "Keerimalai (Tamil: கீரிமலை kīrimalai) is a town in Jaffna District, Sri Lanka. Naguleswaram temple is located in this suburb. The mineral water spring called Keerimalai Springs here is reputed for its curative properties. In Tamil, Keerimalai means \"mongoose-hill\"; see Naguleswaram temple. Keerimalai is situated 25 km north of Jaffna."
+  },
+  "wd": {
+   "id": "Q6383301",
+   "coord": [
+    9.81666667,
+    80
+   ],
+   "commons": "Keerimalai",
+   "image": "Spring Waters And Ocean.jpg"
+  },
+  "osm": [
+   {
+    "name": "Keerimalai Holy Springs, Keerimalai, Jaffna District, Northern Province, Sri Lanka",
+    "lat": 9.8148018,
+    "lon": 80.0111483,
+    "type": "water/pond",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "relation/11143621"
+   },
+   {
+    "name": "Kīrimalai Sacred Water Springs, Ponnalai-Point Pedro Road, Keerimalai, Jaffna District, Northern Province, Sri Lanka",
+    "lat": 9.8149165,
+    "lon": 80.011241,
+    "type": "natural/hot_spring",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "node/1642992389"
+   }
+  ]
+ },
+ "nagadeepa-temple": {
+  "wiki": {
+   "title": "Nagadeepa Purana Vihara",
+   "coord": [
+    9.61275,
+    79.77397222
+   ],
+   "image": "Nainathivunakaviharai_2.jpg",
+   "item": "Q6958314",
+   "extract": "Nagadipa Purana Vihara (Sinhala: නාගදීප පුරාණ විහාරය, Tamil: நயினாதீவு நாக விகாரை) is an ancient Buddhist temple situated in Jaffna district of Northern Province, Sri Lanka. It is among the country's sixteen holiest Buddhist shrines (Solosmasthana). According to contemporary history, the Gautama Buddha visited the site after five years of attaining Enlightenment to settle the dispute between two warring Naga kings, Chulodara and Mahodara.\nAncient history according to the Mahavamsa chronicles and the Tamil Buddhist epic Manimekalai mentions a gem-studded throne and a stone with the Buddha's footprint at the island Nainativu, (also known as Nagadipa) which pilgrims from India visited.\n\n"
+  },
+  "wd": {
+   "id": "Q6958314",
+   "coord": [
+    9.61275,
+    79.77397222
+   ],
+   "commons": "Nagadeepa Purana Vihara",
+   "image": "Nainathivunakaviharai 2.jpg"
+  },
+  "osm": [
+   {
+    "name": "Nagapeepa Purana Rajamaha Viharaya, Kurikadduwan Jetty, Malaiyadi, Jaffna District, Northern Province, Sri Lanka",
+    "lat": 9.6125195,
+    "lon": 79.7741026,
+    "type": "amenity/place_of_worship",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "way/1570437711"
+   }
+  ]
+ },
+ "point-pedro": {
+  "wiki": {
+   "title": "Point Pedro",
+   "coord": [
+    9.81666667,
+    80.23333333
+   ],
+   "image": "Kottuvasal.jpg",
+   "item": "Q2307889",
+   "extract": "Point Pedro, also known as Paruthithurai (Tamil: பருத்தித்துறை, romanized: Paruttittuṟai; Sinhala: පේදුරු තුඩුව, romanized: Pēduru Tuḍuva) is a town, located in Jaffna District, Sri Lanka, at the northernmost point of the island.\nCotton is produced around Point Pedro in the fertile calcic red latosol soils. The eastern coast of Point Pedro forms a 3 mile wide, 20 mile long beach with sand dunes up to 100 feet high, extending to Thalayady. The porous soil has a water table deep underground with an estimated one billion litres of fresh water. The Boxing Day tsunami of 2004 raised the salt content of the ground water. The tsunami destroyed parts of the town and submerged some parts with seawater up to 4 feet deep.\nThe town came briefly under the control of the Tamil Tigers (LTTE) during the early 1990s, until the Sri Lankan Army recaptured it in 1995."
+  },
+  "wd": {
+   "id": "Q2307889",
+   "coord": [
+    9.81666667,
+    80.23333333
+   ],
+   "commons": "Point Pedro",
+   "image": "Kottuvasal.jpg"
+  },
+  "osm": [
+   {
+    "name": "Point Pedro Lighthouse, East Coast Road, Nellandai, Jaffna District, Northern Province, 40600, Sri Lanka",
+    "lat": 9.8268927,
+    "lon": 80.2496968,
+    "type": "man_made/lighthouse",
+    "district": "Jaffna District",
+    "province": "Northern Province",
+    "id": "way/1557278433"
+   }
+  ]
+ },
+ "charty-beach": {
+  "wiki": null,
+  "wd": null,
+  "osm": []
+ },
+ "manalkadu-sand-dunes": {
+  "wiki": {
+   "title": "Manalkadu",
+   "coord": [
+    9.58333333,
+    80.3
+   ],
+   "image": null,
+   "item": "Q6746841",
+   "extract": "Manalkadu or Manalkaadu is a village in Kilinochchi District, Sri Lanka. In Tamil it translates to sand-bush, referring the small desert in the area."
+  },
+  "wd": {
+   "id": "Q6746841",
+   "coord": [
+    9.58333333,
+    80.3
+   ],
+   "commons": "Manalkadu",
+   "image": null
+  },
+  "osm": []
+ },
+ "kankesanthurai-beach": {
+  "wiki": {
+   "title": "Kankesanthurai",
+   "coord": [
+    9.81527778,
+    80.04444444
+   ],
+   "image": null,
+   "item": "Q531494",
+   "extract": "Kankesanthurai (Tamil: காங்கேசன்துறை, romanized: kāṅgēsanduṟai, Sinhala: කන්කසන්තුරේ, lit. Port Kankesan), colloquially known as KKS, is a port suburb, fishing division and resort hub of the Jaffna District, Northern Province, Sri Lanka. Formerly an electoral district, Kankesanthurai is home to the Kankesanthurai beach, Keerimalai Naguleswaram temple (a Pancha Ishwaram) and the Maviddapuram Kandaswamy Temple. The port's harbour has served as an arrival and departure point for pilgrims since classical antiquity and is named after the Sri Lankan Tamil god Murukan. Kankesanthurai suburb has many fishing villages and Grama Niladhari (village officers) and is a northern part of Valikamam, one of the three regions of ancient habitation on the Jaffna Peninsula, located on the peninsula's northern coast, 12 miles from Jaffna city, 85 miles from Mannar and 155 miles from Trincomalee.\nA popular tourist destination for its temples, its sandy, palm tree filled coastal stretch of beach and the Keerimalai Springs, other prominent landmarks in Kankesanthurai include the suburb's natural harbour, its fort and lighthouse."
+  },
+  "wd": {
+   "id": "Q531494",
+   "coord": [
+    9.81666667,
+    80.03333333
+   ],
+   "commons": null,
+   "image": null
+  },
+  "osm": []
+ },
+ "adams-bridge": {
+  "wiki": {
+   "title": "Adam's Bridge",
+   "coord": [
+    9.121,
+    79.5217
+   ],
+   "image": "Adams_Bridge_aerial.jpg",
+   "item": "Q201743",
+   "extract": "Adam's Bridge, also known as Rama Setu, is a chain of natural limestone shoals between Pamban Island, also known as Rameswaram Island, off the southeastern coast of Tamil Nadu, India, and Mannar Island, off the northwestern coast of Sri Lanka. Geological evidence suggests that the bridge was formerly a land connection between India and Sri Lanka.\nThe feature is 48 km (30 mi) long and separates the Gulf of Mannar (southwest) from the Palk Strait (northeast). Some regions of the bridge are dry, and the sea in the area rarely exceeds 1 metre (3 ft) in depth, making it quite difficult for boats to pass over it."
+  },
+  "wd": {
+   "id": "Q201743",
+   "coord": [
+    9.121,
+    79.5217
+   ],
+   "commons": "Adam's Bridge",
+   "image": "Adams Bridge aerial.jpg"
+  },
+  "osm": []
+ },
+ "talaimannar-lighthouse": {
+  "wiki": {
+   "title": "Talaimannar Lighthouse",
+   "coord": null,
+   "image": null,
+   "item": null,
+   "extract": ""
+  },
+  "wd": null,
+  "osm": [
+   {
+    "name": "Thalaimannar Lighthouse, Medawachchiya-Mannar-Talaimannar Road, Talaimannar, Mannar District, Northern Province, Sri Lanka",
+    "lat": 9.1074228,
+    "lon": 79.7311409,
+    "type": "man_made/lighthouse",
+    "district": "Mannar District",
+    "province": "Northern Province",
+    "id": "way/1557800161"
+   }
+  ]
+ },
+ "pottuvil": {
+  "wiki": {
+   "title": "Pottuvil",
+   "coord": [
+    6.86666667,
+    81.81666667
+   ],
+   "image": "Fishing_in_pottuvil,_Sri_lanka.jpg",
+   "item": "Q3533398",
+   "extract": "Pottuvil (Tamil: பொத்துவில், romanized: Pottuvil; Sinhala: පොතුවිල, romanized: Potuvil) is a town in the Ampara District of Sri Lanka, located in the Eastern Province on the eastern coast of the Island. It is situated 4 km (2.5 mi) north of the popular tourist destination Arugam Bay."
+  },
+  "wd": {
+   "id": "Q3533398",
+   "coord": [
+    6.8666666666667,
+    81.816666666667
+   ],
+   "commons": "Pottuvil",
+   "image": "Fishing in pottuvil, Sri lanka.jpg"
+  },
+  "osm": [
+   {
+    "name": "Pottuvil, Ampara District, Eastern Province, 32506, Sri Lanka",
+    "lat": 6.8732418,
+    "lon": 81.8300476,
+    "type": "place/town",
+    "district": "Ampara District",
+    "province": "Eastern Province",
+    "id": "node/1874239303"
+   }
+  ]
+ },
+ "panama": {
+  "wiki": {
+   "title": "Panama, Sri Lanka",
+   "coord": null,
+   "image": null,
+   "item": "Q25351771",
+   "extract": "Panama (Sinhala: පාණම, pāṇama, Tamil: பாணமை, pāṇamai) is a coastal village in the Eastern Province of Sri Lanka, located 126 kilometres (78 mi) south of Batticaloa and 12 km (7.5 mi) south of Arugam Bay. It is the last populated settlement in the southernmost part of the province, within the Ampara District. Kumana Bird Sanctuary and Heritage park starts southwards from Panama.\nPanama was the capital of the Colonial Panamapattu of Mattakkalappu Desam. This ancient village can be seen in the historical maps of the Portuguese and the Dutch as Panao, Panova, and Paneme. Panama's inhabitants are predominantly Sinhalese, with a significant minority Sri Lankan Tamil population. Panama is known for its Pattini Cult.\nThe village's name has been a cause for mix-up by Sri Lanka Post resulting in local mail being wrongly redirected to the Central American nation of Panama and vice versa for international mail."
+  },
+  "wd": {
+   "id": "Q25351771",
+   "coord": null,
+   "commons": null,
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Panama, Ampara District, Eastern Province, Sri Lanka",
+    "lat": 6.7556593,
+    "lon": 81.8048928,
+    "type": "place/town",
+    "district": "Ampara District",
+    "province": "Eastern Province",
+    "id": "node/1874159258"
+   }
+  ]
+ },
+ "batticaloa": {
+  "wiki": null,
+  "wd": null,
+  "osm": [
+   {
+    "name": "Batticaloa Fort, Fort Road, Puliyanthivu East, Manmunai North DS Division, Batticaloa District, Eastern Province, 30100, Sri Lanka",
+    "lat": 7.7117713,
+    "lon": 81.7019369,
+    "type": "historic/fort",
+    "district": "Batticaloa District",
+    "province": "Eastern Province",
+    "id": "way/219872503"
+   }
+  ]
+ },
+ "fort-frederick": {
+  "wiki": {
+   "title": "Fort Fredrick",
+   "coord": [
+    8.57527778,
+    81.24138889
+   ],
+   "image": "Fort_Fredrick,_entrance.JPG",
+   "item": "Q3070381",
+   "extract": "Fort Fredrick (Tamil: திருகோணமலை கோட்டை, romanized: Tirukōṇamalai Kōṭṭai; Sinhala: ත්‍රිකුණාමලය බලකොටුව, romanized: Thrinkunamalaya Balakotuwa), also known as Trincomalee Fort or Fort of Triquillimale, is a fort built by the Portuguese at Trincomalee, Eastern Province, Sri Lanka, completed in 1624 CE, built on Swami Rock-Konamamalai from the debris of the world-famous ancient Hindu Koneswaram temple (Temple of a Thousand Pillars). The temple was destroyed by the Portuguese colonial Constantino de Sá de Noronha under Phillip III, occupier of the Jaffna kingdom and Malabar country on the island. On the Konamalai cape was also built a new village of Portuguese and Tamil people, 50 Portuguese soldiers and inside the fort, a church named after \"Nossa Senhora de Guadalupe\". The Fort of Triquillimale was dismantled and rebuilt by the Dutch in 1665, renamed Fort Fredrick."
+  },
+  "wd": {
+   "id": "Q3070381",
+   "coord": [
+    8.57527778,
+    81.24138889
+   ],
+   "commons": "Fort Fredrick",
+   "image": "Fort Fredrick, entrance.JPG"
+  },
+  "osm": [
+   {
+    "name": "Fort Frederick, Fort Fredrick Road, Trincomalee, Trincomalee District, Eastern Province, 32100, Sri Lanka",
+    "lat": 8.5789567,
+    "lon": 81.2437556,
+    "type": "historic/fort",
+    "district": "Trincomalee District",
+    "province": "Eastern Province",
+    "id": "way/439563994"
+   }
+  ]
+ },
+ "swami-rock": {
+  "wiki": {
+   "title": "Koneswaram Temple",
+   "coord": [
+    8.5825,
+    81.24555556
+   ],
+   "image": "Spiritual_16.jpg",
+   "item": "Q840346",
+   "extract": "Koneswaram Temple of Trincomalee (Tamil: திருக்கோணேச்சரம் கோயில்) or Thirukonamalai Konesar Temple – The Temple of the Thousand Pillars and Dakshina-Then Kailasam (Southern / Ancient Kailash)  is a classical-medieval Hindu temple complex in Trincomalee, a Hindu religious pilgrimage centre in Eastern Province, Sri Lanka. The most sacred of the Pancha Ishwarams of Sri Lanka, it was built significantly during the ancient period on top of Konesar Malai, a promontory overlooking Trincomalee District, Gokarna bay and the Indian Ocean. The monument contains its main shrine to Shiva in the form Kona-Ishvara, shortened to Konesar.\nThe original kovil combined key features to form its basic Dravidian temple plan, such as its thousand pillared hall – \"Aayiram Kaal Mandapam\" – and the Jagati. Regarded as the greatest building of its age for its architecture, elaborate sculptural bas-relief ornamentation adorned a black granite megalith while its multiple gold plated gopuram towers were expanded in the medieval period. One of three major Hindu shrines on the promontory with a colossal gopuram tower, it stood distinctly on the cape's highest eminence.\nThe journey for pilgrims in the town begins at..."
+  },
+  "wd": {
+   "id": "Q840346",
+   "coord": [
+    8.5825,
+    81.24555556
+   ],
+   "commons": "Koneswaram temple",
+   "image": "Sri Lanka-Trincomalee-Tempel.JPG"
+  },
+  "osm": []
+ },
+ "kuchchaveli": {
+  "wiki": {
+   "title": "Kuchchaveli Divisional Secretariat",
+   "coord": null,
+   "image": "Kuchchaveli_DS_Division.jpg",
+   "item": "Q6441445",
+   "extract": "Kuchchaveli Divisional Secretariat is a  Divisional Secretariat  of Trincomalee District, of Eastern Province, Sri Lanka."
+  },
+  "wd": {
+   "id": "Q6441445",
+   "coord": [
+    8.8011111111111,
+    81.058333333333
+   ],
+   "commons": null,
+   "image": null
+  },
+  "osm": [
+   {
+    "name": "Kuchchaveli, Trincomalee District, Eastern Province, Sri Lanka",
+    "lat": 8.818264,
+    "lon": 81.0996219,
+    "type": "place/village",
+    "district": "Trincomalee District",
+    "province": "Eastern Province",
+    "id": "node/1882011315"
+   }
+  ]
+ }
+}

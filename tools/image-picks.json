@@ -1,0 +1,964 @@
+{
+ "madu-river": [
+  {
+   "local": "img/madu-river-w1.jpg",
+   "file": "Madu_Ganga.jpg",
+   "artist": "Kalaiarasy",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Madu_Ganga.jpg"
+  },
+  {
+   "local": "img/madu-river-w2.jpg",
+   "file": "Kothduwa_Island_in_Madu_Ganga.jpg",
+   "artist": "Knthabrew",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kothduwa_Island_in_Madu_Ganga.jpg"
+  },
+  {
+   "local": "img/madu-river-w3.jpg",
+   "file": "Maduganga_Mangrove.jpg",
+   "artist": "Kalaiarasy",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maduganga_Mangrove.jpg"
+  }
+ ],
+ "weligama": [
+  {
+   "local": "img/weligama-w1.jpg",
+   "file": "Weligama_Beach_in_Sri_Lanka.jpg",
+   "artist": "Honeplus",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Weligama_Beach_in_Sri_Lanka.jpg"
+  },
+  {
+   "local": "img/weligama-w2.jpg",
+   "file": "Weligama_beach_(6).jpg",
+   "artist": "PIERRE ANDRE LECLERCQ",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Weligama_beach_(6).jpg"
+  },
+  {
+   "local": "img/weligama-w3.jpg",
+   "file": "Weligama_beach_(3).jpg",
+   "artist": "PIERRE ANDRE LECLERCQ",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Weligama_beach_(3).jpg"
+  }
+ ],
+ "negombo": [
+  {
+   "local": "img/negombo-w1.jpg",
+   "file": "Negombo,_Beach,_2025-08_CN-01.jpg",
+   "artist": "Steffen Schmitz",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Negombo,_Beach,_2025-08_CN-01.jpg"
+  },
+  {
+   "local": "img/negombo-w2.jpg",
+   "file": "Negombo,_Lagoon,_2025-08_CN-01.jpg",
+   "artist": "Steffen Schmitz",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Negombo,_Lagoon,_2025-08_CN-01.jpg"
+  }
+ ],
+ "tangalle": [
+  {
+   "local": "img/tangalle-w1.jpg",
+   "file": "Goyambokka_Beach,_Tangalle,_Sri_Lanka.jpg",
+   "artist": "Satdeep Gill",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Goyambokka_Beach,_Tangalle,_Sri_Lanka.jpg"
+  },
+  {
+   "local": "img/tangalle-w2.jpg",
+   "file": "Tangalle_beach_scenery_-_panoramio.jpg",
+   "artist": "Tuderna",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tangalle_beach_scenery_-_panoramio.jpg"
+  },
+  {
+   "local": "img/tangalle-w3.jpg",
+   "file": "Tangalle_Beach_Sri_Lanka_(50439798).jpeg",
+   "artist": "Anjitha Senarath",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tangalle_Beach_Sri_Lanka_(50439798).jpeg"
+  }
+ ],
+ "mirissa": [
+  {
+   "local": "img/mirissa-w1.jpg",
+   "file": "Mirissa-Plage_(3).jpg",
+   "artist": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mirissa-Plage_(3).jpg"
+  },
+  {
+   "local": "img/mirissa-w2.jpg",
+   "file": "Mirissa_beach,_Srilanka.jpg",
+   "artist": "Abishek Palraj",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mirissa_beach,_Srilanka.jpg"
+  },
+  {
+   "local": "img/mirissa-w3.jpg",
+   "file": "Mirissa_sea_1.jpg",
+   "artist": "Thedani Karasnagoda",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mirissa_sea_1.jpg"
+  }
+ ],
+ "unawatuna": [
+  {
+   "local": "img/unawatuna-w1.jpg",
+   "file": "Unawatuna.jpg",
+   "artist": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Unawatuna.jpg"
+  },
+  {
+   "local": "img/unawatuna-w2.jpg",
+   "file": "Unawatuna_Beach.jpg",
+   "artist": "Kondephy",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Unawatuna_Beach.jpg"
+  },
+  {
+   "local": "img/unawatuna-w3.jpg",
+   "file": "Jungle_Beach,_Unawatuna,_Sri_Lanka.jpg",
+   "artist": "Hirushini Dematagoda",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jungle_Beach,_Unawatuna,_Sri_Lanka.jpg"
+  }
+ ],
+ "hikkaduwa": [
+  {
+   "local": "img/hikkaduwa-w1.jpg",
+   "file": "Hikkaduwa_beach_beauty.jpg",
+   "artist": "Dinusha Chathuranga",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hikkaduwa_beach_beauty.jpg"
+  },
+  {
+   "local": "img/hikkaduwa-w2.jpg",
+   "file": "Hikkaduwa_Beach_Waves.jpg",
+   "artist": "Rovin Shanila",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hikkaduwa_Beach_Waves.jpg"
+  }
+ ],
+ "yala": [
+  {
+   "local": "img/yala-w1.jpg",
+   "file": "Patanangala_Rock_Yala_National_Park.jpg",
+   "artist": "Adbar",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Patanangala_Rock_Yala_National_Park.jpg"
+  },
+  {
+   "local": "img/yala-w2.jpg",
+   "file": "Buffalo_in_dirt_in_Yala_National_Park.jpg",
+   "artist": "Byrdyak",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Buffalo_in_dirt_in_Yala_National_Park.jpg"
+  }
+ ],
+ "wilpattu": [
+  {
+   "local": "img/wilpattu-w1.jpg",
+   "file": "Sambar_Deer_at_Wilpattu_National_Park.jpg",
+   "artist": "Manelka Jayasundara",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sambar_Deer_at_Wilpattu_National_Park.jpg"
+  },
+  {
+   "local": "img/wilpattu-w2.jpg",
+   "file": "Flying_Stork_Wilpattu_National_Park.jpg",
+   "artist": "Mithila Madawa",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flying_Stork_Wilpattu_National_Park.jpg"
+  },
+  {
+   "local": "img/wilpattu-w3.jpg",
+   "file": "Unique_Soil_in_Wilpattu_National_Park_-_Sri_Lanka.jpg",
+   "artist": "Jayani Jayasinghe",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Unique_Soil_in_Wilpattu_National_Park_-_Sri_Lanka.jpg"
+  }
+ ],
+ "minneriya": [
+  {
+   "local": "img/minneriya-w1.jpg",
+   "file": "Elephants_at_Minneriya_National_Park,_Sri_Lanka.jpg",
+   "artist": "Eli Solidum",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Elephants_at_Minneriya_National_Park,_Sri_Lanka.jpg"
+  },
+  {
+   "local": "img/minneriya-w2.jpg",
+   "file": "Elephants_of_Minneriya_National_Park,_Sri_Lanka.jpg",
+   "artist": "Eli Solidum",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Elephants_of_Minneriya_National_Park,_Sri_Lanka.jpg"
+  },
+  {
+   "local": "img/minneriya-w3.jpg",
+   "file": "Skyline_in_the_Minneriya_national_park.jpg",
+   "artist": "Asith costa",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_in_the_Minneriya_national_park.jpg"
+  }
+ ],
+ "kaudulla": [
+  {
+   "local": "img/kaudulla-w1.jpg",
+   "file": "Water_hole_at_Kaudulla_national_park,_Sri_Lanka.jpg",
+   "artist": "KR Chrutti",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_hole_at_Kaudulla_national_park,_Sri_Lanka.jpg"
+  },
+  {
+   "local": "img/kaudulla-w2.jpg",
+   "file": "Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(39).jpg",
+   "artist": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(39).jpg"
+  },
+  {
+   "local": "img/kaudulla-w3.jpg",
+   "file": "Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(20).jpg",
+   "artist": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(20).jpg"
+  }
+ ],
+ "udawalawe": [
+  {
+   "local": "img/udawalawe-w1.jpg",
+   "file": "Landscape_in_Udawalawe_National_Park,_Sri_Lanka.jpg",
+   "artist": "M.S Dulan De Silva",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Landscape_in_Udawalawe_National_Park,_Sri_Lanka.jpg"
+  },
+  {
+   "local": "img/udawalawe-w2.jpg",
+   "file": "Dead_Wood_in_the_Udawalawe_National_Park.jpg",
+   "artist": "Peter Addor",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dead_Wood_in_the_Udawalawe_National_Park.jpg"
+  },
+  {
+   "local": "img/udawalawe-w3.jpg",
+   "file": "Udawalawe_National_park_Srilanka.jpg",
+   "artist": "Ganiarachchi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Udawalawe_National_park_Srilanka.jpg"
+  }
+ ],
+ "sigiriya": [
+  {
+   "local": "img/sigiriya-w1.jpg",
+   "file": "Sigiriya_Rock_Fortress_View_from_Pidurangala_Rock.jpg",
+   "artist": "Gayomiw",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sigiriya_Rock_Fortress_View_from_Pidurangala_Rock.jpg"
+  },
+  {
+   "local": "img/sigiriya-w2.jpg",
+   "file": "Sigiriya_'lion_paws'_(7567477194).jpg",
+   "artist": "shankar s.",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sigiriya_%27lion_paws%27_(7567477194).jpg"
+  },
+  {
+   "local": "img/sigiriya-w3.jpg",
+   "file": "LionPawStairs_Sigiriya.jpg",
+   "artist": "Santhoshj",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LionPawStairs_Sigiriya.jpg"
+  }
+ ],
+ "ambuluwawa": [
+  {
+   "local": "img/ambuluwawa-w1.jpg",
+   "file": "Ambuluwawa_View.jpg",
+   "artist": "Iamciaby",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ambuluwawa_View.jpg"
+  },
+  {
+   "local": "img/ambuluwawa-w2.jpg",
+   "file": "Ambuluwawa_tower.jpg",
+   "artist": "Kaushiru90",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ambuluwawa_tower.jpg"
+  },
+  {
+   "local": "img/ambuluwawa-w3.jpg",
+   "file": "Ambuluwawa_Multi_Religion_Center.jpg",
+   "artist": "KingAlawaka",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ambuluwawa_Multi_Religion_Center.jpg"
+  }
+ ],
+ "nine-arch": [
+  {
+   "local": "img/nine-arch-w1.jpg",
+   "file": "A_Train_Crosses_The_Nine_Arches_Bridge_(243270425).jpeg",
+   "artist": "Angshuman Chatterjee",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Train_Crosses_The_Nine_Arches_Bridge_(243270425).jpeg"
+  },
+  {
+   "local": "img/nine-arch-w2.jpg",
+   "file": "Nine-Arch_Bridge_in_Sri_Lanka.jpg",
+   "artist": "Ravindu Thaksara",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nine-Arch_Bridge_in_Sri_Lanka.jpg"
+  },
+  {
+   "local": "img/nine-arch-w3.jpg",
+   "file": "Nine_Arches_Bridge,_Demodara_2023-04-29-3.jpg",
+   "artist": "Alexey Komarov",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nine_Arches_Bridge,_Demodara_2023-04-29-3.jpg"
+  }
+ ],
+ "kumana": [
+  7,
+  2,
+  5
+ ],
+ "bundala": [
+  4,
+  0,
+  2
+ ],
+ "gal-oya": [
+  0,
+  3,
+  6
+ ],
+ "wasgamuwa": [
+  0,
+  3,
+  4
+ ],
+ "maduru-oya": [
+  4,
+  0,
+  7
+ ],
+ "horton-plains": [
+  4,
+  3,
+  1
+ ],
+ "sinharaja": [
+  5,
+  2,
+  0
+ ],
+ "kanneliya": [
+  0,
+  5,
+  4
+ ],
+ "pigeon-island": [
+  0,
+  1,
+  6
+ ],
+ "pidurangala": [
+  4,
+  7,
+  0
+ ],
+ "ella-rock": [
+  0,
+  2,
+  4
+ ],
+ "little-adams-peak": [
+  2,
+  4,
+  3
+ ],
+ "adams-peak": [
+  0,
+  2,
+  4
+ ],
+ "knuckles": [
+  0,
+  3,
+  7
+ ],
+ "riverston": [
+  3,
+  7,
+  1
+ ],
+ "meemure": [
+  2,
+  1,
+  7
+ ],
+ "worlds-end": [
+  2,
+  0,
+  4
+ ],
+ "liptons-seat": [
+  6,
+  1,
+  7
+ ],
+ "ella": [
+  5,
+  0,
+  4
+ ],
+ "ohiya": [
+  3,
+  2,
+  0
+ ],
+ "haputale": [
+  5,
+  1,
+  2
+ ],
+ "belihuloya": [
+  0,
+  1,
+  2
+ ],
+ "namunukula": [
+  1,
+  0,
+  7
+ ],
+ "bible-rock": [
+  0,
+  3,
+  2
+ ],
+ "diyaluma-upper-falls": [
+  1,
+  3,
+  0
+ ],
+ "diyaluma-falls": [
+  3,
+  7,
+  1
+ ],
+ "ravana-falls": [
+  11,
+  12
+ ],
+ "bambarakanda-falls": [
+  0,
+  2,
+  4
+ ],
+ "dunhinda-falls": [
+  0,
+  7,
+  5
+ ],
+ "bakers-falls": [
+  4,
+  3,
+  0
+ ],
+ "st-clairs-falls": [
+  2,
+  0,
+  7
+ ],
+ "devon-falls": [
+  3,
+  2,
+  4
+ ],
+ "lovers-leap-falls": [
+  2,
+  1
+ ],
+ "bopath-ella": [
+  0,
+  1,
+  2
+ ],
+ "laxapana-falls": [
+  0,
+  1,
+  3
+ ],
+ "sera-ella": [
+  0,
+  1,
+  3
+ ],
+ "aberdeen-falls": [
+  1,
+  2
+ ],
+ "gartmore-falls": [],
+ "bomburu-ella": [
+  0,
+  2,
+  5
+ ],
+ "kirindi-ella": [
+  6,
+  4,
+  0
+ ],
+ "hunnas-falls": [
+  0
+ ],
+ "dunsinane-falls": [
+  2,
+  3
+ ],
+ "hiriketiya": [],
+ "arugam-bay": [
+  1,
+  0,
+  4
+ ],
+ "nilaveli": [
+  0,
+  2,
+  3
+ ],
+ "uppuveli": [
+  0
+ ],
+ "pasikudah": [
+  1,
+  0,
+  6
+ ],
+ "kalkudah": [
+  0,
+  1,
+  2
+ ],
+ "kalpitiya": [
+  3,
+  2,
+  7
+ ],
+ "bentota": [
+  0,
+  1,
+  6
+ ],
+ "dickwella-beach": [
+  0,
+  1
+ ],
+ "kudawella-beach": [
+  1,
+  0
+ ],
+ "rekawa-beach": [],
+ "polhena-beach": [],
+ "dalawella-beach": [
+  4,
+  1,
+  0
+ ],
+ "jungle-beach": [
+  5,
+  3,
+  7
+ ],
+ "secret-beach-mirissa": [
+  6,
+  1,
+  3
+ ],
+ "peanut-farm-beach": [],
+ "marble-beach": [
+  5,
+  2,
+  1
+ ],
+ "casuarina-beach": [
+  3,
+  1,
+  0
+ ],
+ "koggala-beach": [
+  2,
+  0,
+  1
+ ],
+ "anuradhapura": [
+  1,
+  2,
+  7
+ ],
+ "polonnaruwa": [
+  0,
+  1,
+  5
+ ],
+ "dambulla-cave-temple": [
+  7,
+  1,
+  6
+ ],
+ "temple-of-the-tooth": [
+  3,
+  2,
+  5
+ ],
+ "galle-fort": [
+  0,
+  3,
+  6
+ ],
+ "mihintale": [
+  0,
+  5,
+  4
+ ],
+ "ritigala": [
+  0,
+  13,
+  9
+ ],
+ "yapahuwa": [
+  4,
+  5,
+  0
+ ],
+ "mulkirigala": [
+  0,
+  1,
+  3
+ ],
+ "jaffna-fort": [
+  4,
+  0,
+  2
+ ],
+ "nallur-kandaswamy-temple": [
+  4,
+  1,
+  3
+ ],
+ "kelaniya-temple": [
+  3,
+  4,
+  1
+ ],
+ "ruwanwelisaya": [
+  0,
+  2,
+  4
+ ],
+ "jetavanaramaya": [
+  0,
+  2,
+  1
+ ],
+ "isurumuniya": [
+  0,
+  2,
+  5
+ ],
+ "gal-vihara": [
+  5,
+  0,
+  6
+ ],
+ "lankatilaka-temple": [
+  1,
+  0,
+  4
+ ],
+ "gadaladeniya-temple": [
+  0,
+  2,
+  3
+ ],
+ "aukana-buddha": [
+  2,
+  1,
+  9
+ ],
+ "dondra-head-lighthouse": [
+  1,
+  0,
+  3
+ ],
+ "nuwara-eliya": [
+  4,
+  0,
+  6
+ ],
+ "hatton": [
+  0,
+  1,
+  5
+ ],
+ "bandarawela": [
+  0,
+  1,
+  5
+ ],
+ "talawakele": [
+  1,
+  0,
+  6
+ ],
+ "pedro-tea-estate": [
+  0
+ ],
+ "damro-labookellie": [
+  4,
+  3,
+  1
+ ],
+ "bluefield-tea-gardens": [
+  7,
+  6,
+  4
+ ],
+ "gregory-lake": [
+  3,
+  0,
+  7
+ ],
+ "castlereagh-reservoir": [
+  0,
+  2,
+  1
+ ],
+ "st-clairs-tea-estate": [
+  0
+ ],
+ "ambewela": [
+  0,
+  3,
+  4
+ ],
+ "pattipola": [
+  0,
+  1,
+  2
+ ],
+ "kitulgala": [
+  1,
+  2,
+  7
+ ],
+ "trincomalee": [
+  0,
+  3,
+  7
+ ],
+ "flying-ravana": [],
+ "bolgoda-lake": [
+  3,
+  2,
+  4
+ ],
+ "koggala-lake": [
+  0,
+  1,
+  3
+ ],
+ "delft-island": [
+  1,
+  4,
+  5
+ ],
+ "nainativu": [
+  5,
+  4,
+  2
+ ],
+ "mannar-island": [
+  3,
+  2,
+  0
+ ],
+ "baththalangunduwa": [
+  4,
+  1,
+  0
+ ],
+ "taprobane-island": [
+  4,
+  3
+ ],
+ "madol-duwa": [],
+ "sembuwatta-lake": [
+  0,
+  5,
+  3
+ ],
+ "parakrama-samudraya": [
+  0,
+  4,
+  2
+ ],
+ "kala-wewa": [
+  3,
+  4,
+  5
+ ],
+ "tissa-wewa": [
+  1,
+  7,
+  0
+ ],
+ "kandalama-lake": [
+  3,
+  1,
+  0
+ ],
+ "negombo-lagoon": [
+  0,
+  5,
+  3
+ ],
+ "puttalam-lagoon": [
+  7,
+  6,
+  1
+ ],
+ "batticaloa-lagoon": [
+  2,
+  0,
+  4
+ ],
+ "diyasaru-park": [
+  0,
+  6
+ ],
+ "peradeniya-botanical-gardens": [
+  0,
+  4,
+  6
+ ],
+ "hakgala-botanical-garden": [
+  3,
+  6,
+  7
+ ],
+ "seethawaka-botanical-garden": [
+  0,
+  2,
+  5
+ ],
+ "brief-garden": [],
+ "lunuganga": [
+  0,
+  2,
+  1
+ ],
+ "victoria-park-nuwara-eliya": [
+  1,
+  0,
+  2
+ ],
+ "viharamahadevi-park": [
+  0,
+  7,
+  1
+ ],
+ "pinnawala-elephant-orphanage": [
+  0,
+  1,
+  7
+ ],
+ "millennium-elephant-foundation": [
+  0
+ ],
+ "elephant-transit-home": [
+  7,
+  0,
+  5
+ ],
+ "kosgoda-turtle": [
+  1,
+  0,
+  2
+ ],
+ "jaffna": [
+  0,
+  3,
+  2
+ ],
+ "keerimalai-springs": [
+  0,
+  1,
+  2
+ ],
+ "nagadeepa-temple": [
+  4,
+  2
+ ],
+ "point-pedro": [
+  8,
+  11,
+  9
+ ],
+ "charty-beach": [
+  1,
+  0
+ ],
+ "manalkadu-sand-dunes": [
+  1,
+  3,
+  4
+ ],
+ "kankesanthurai-beach": [
+  2,
+  3
+ ],
+ "adams-bridge": [
+  4,
+  3,
+  5
+ ],
+ "talaimannar-lighthouse": [
+  2,
+  0,
+  4
+ ],
+ "pottuvil": [
+  0,
+  7,
+  1
+ ],
+ "panama": [
+  1,
+  7,
+  4
+ ],
+ "batticaloa": [
+  2,
+  7,
+  4
+ ],
+ "fort-frederick": [
+  0,
+  1,
+  4
+ ],
+ "swami-rock": [
+  0,
+  3,
+  7
+ ],
+ "kuchchaveli": []
+}

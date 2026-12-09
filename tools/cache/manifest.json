@@ -1,0 +1,4411 @@
+{
+ "yala": [
+  {
+   "file": "yala-1",
+   "w": 960,
+   "h": 646,
+   "credit": "Adbar",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Patanangala_Rock_Yala_National_Park.jpg",
+   "title": "Patanangala_Rock_Yala_National_Park.jpg",
+   "desc": ""
+  },
+  {
+   "file": "yala-2",
+   "w": 960,
+   "h": 640,
+   "credit": "Byrdyak",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Buffalo_in_dirt_in_Yala_National_Park.jpg",
+   "title": "Buffalo_in_dirt_in_Yala_National_Park.jpg",
+   "desc": ""
+  }
+ ],
+ "wilpattu": [
+  {
+   "file": "wilpattu-1",
+   "w": 960,
+   "h": 638,
+   "credit": "Manelka Jayasundara",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sambar_Deer_at_Wilpattu_National_Park.jpg",
+   "title": "Sambar_Deer_at_Wilpattu_National_Park.jpg",
+   "desc": ""
+  },
+  {
+   "file": "wilpattu-2",
+   "w": 960,
+   "h": 546,
+   "credit": "Mithila Madawa",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Flying_Stork_Wilpattu_National_Park.jpg",
+   "title": "Flying_Stork_Wilpattu_National_Park.jpg",
+   "desc": ""
+  },
+  {
+   "file": "wilpattu-3",
+   "w": 960,
+   "h": 640,
+   "credit": "Jayani Jayasinghe",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Unique_Soil_in_Wilpattu_National_Park_-_Sri_Lanka.jpg",
+   "title": "Unique_Soil_in_Wilpattu_National_Park_-_Sri_Lanka.jpg",
+   "desc": ""
+  }
+ ],
+ "minneriya": [
+  {
+   "file": "minneriya-1",
+   "w": 960,
+   "h": 640,
+   "credit": "Eli Solidum",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elephants_at_Minneriya_National_Park,_Sri_Lanka.jpg",
+   "title": "Elephants_at_Minneriya_National_Park,_Sri_Lanka.jpg",
+   "desc": ""
+  },
+  {
+   "file": "minneriya-2",
+   "w": 960,
+   "h": 640,
+   "credit": "Eli Solidum",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elephants_of_Minneriya_National_Park,_Sri_Lanka.jpg",
+   "title": "Elephants_of_Minneriya_National_Park,_Sri_Lanka.jpg",
+   "desc": ""
+  },
+  {
+   "file": "minneriya-3",
+   "w": 960,
+   "h": 540,
+   "credit": "Asith costa",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Skyline_in_the_Minneriya_national_park.jpg",
+   "title": "Skyline_in_the_Minneriya_national_park.jpg",
+   "desc": ""
+  }
+ ],
+ "kaudulla": [
+  {
+   "file": "kaudulla-1",
+   "w": 960,
+   "h": 720,
+   "credit": "KR Chrutti",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_hole_at_Kaudulla_national_park,_Sri_Lanka.jpg",
+   "title": "Water_hole_at_Kaudulla_national_park,_Sri_Lanka.jpg",
+   "desc": ""
+  },
+  {
+   "file": "kaudulla-2",
+   "w": 960,
+   "h": 720,
+   "credit": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(39).jpg",
+   "title": "Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(39).jpg",
+   "desc": ""
+  },
+  {
+   "file": "kaudulla-3",
+   "w": 960,
+   "h": 720,
+   "credit": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(20).jpg",
+   "title": "Elefantenfamilie_kaudulla_nationalpark_2017-10-17_(20).jpg",
+   "desc": ""
+  }
+ ],
+ "udawalawe": [
+  {
+   "file": "udawalawe-1",
+   "w": 960,
+   "h": 640,
+   "credit": "M.S Dulan De Silva",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Landscape_in_Udawalawe_National_Park,_Sri_Lanka.jpg",
+   "title": "Landscape_in_Udawalawe_National_Park,_Sri_Lanka.jpg",
+   "desc": ""
+  },
+  {
+   "file": "udawalawe-2",
+   "w": 960,
+   "h": 720,
+   "credit": "Peter Addor",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dead_Wood_in_the_Udawalawe_National_Park.jpg",
+   "title": "Dead_Wood_in_the_Udawalawe_National_Park.jpg",
+   "desc": ""
+  },
+  {
+   "file": "udawalawe-3",
+   "w": 960,
+   "h": 640,
+   "credit": "Ganiarachchi",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Udawalawe_National_park_Srilanka.jpg",
+   "title": "Udawalawe_National_park_Srilanka.jpg",
+   "desc": ""
+  }
+ ],
+ "kumana": [
+  {
+   "file": "kumana-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Wenuri",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bird_paradise_lake_in_Kumana_National_Park.jpg",
+   "title": "Bird paradise lake in Kumana National Park.jpg",
+   "desc": "This lake is the nesting ground for many endemic and migratory birds such as pelicans, painted storks and even flamingos"
+  },
+  {
+   "file": "kumana-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "R.M.S. Ratnayake",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lesser_Adjutant_flying,_a_large_stork_found_in_Kumana_National_Park.jpg",
+   "title": "Lesser Adjutant flying, a large stork found in Kumana National Park.jpg",
+   "desc": "This large stork was found in Kumana National Park, Sri Lanka."
+  },
+  {
+   "file": "kumana-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Senaka Silva",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lesser_Adjutant_(Leptoptilos_javanicus)_@_Kumana_National_Park.jpg",
+   "title": "Lesser Adjutant (Leptoptilos javanicus) @ Kumana National Park.jpg",
+   "desc": "I have spotted a few at Yala, Wilpaththu, Kumana National parks."
+  }
+ ],
+ "bundala": [
+  {
+   "file": "bundala-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Asian_water_buffalo_(Bubalus_bubalis)_with_cattle_egret.jpg",
+   "title": "Asian water buffalo (Bubalus bubalis) with cattle egret.jpg",
+   "desc": "Asian water buffalo (Bubalus bubalis) with cattle egret, Bundala National Park, Sri Lanka. Wild, but likely imported several hundred years ago from India."
+  },
+  {
+   "file": "bundala-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Colby Otero from Brooklyn, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wildlife_Preserve_Near_Kirinda,_Sri_Lanka.jpg",
+   "title": "Wildlife Preserve Near Kirinda, Sri Lanka.jpg",
+   "desc": "Wildlife Preserve Near Kirinda, Sri Lanka"
+  },
+  {
+   "file": "bundala-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Sadini Upeka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pied_Kingfishers_in_Bundala.jpg",
+   "title": "Pied Kingfishers in Bundala.jpg",
+   "desc": "The Pied Kingfisher (Ceryle rudis) is a water kingfisher species widespread in Africa and Asia, living near freshwater and brackish water. It is distinguished b"
+  }
+ ],
+ "gal-oya": [
+  {
+   "file": "gal-oya-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gal_Oya_National_Park_(Senanayake_Samudhraya).JPG",
+   "title": "Gal Oya National Park (Senanayake Samudhraya).JPG",
+   "desc": "Gal Oya National Park near Senanayake Samudhraya"
+  },
+  {
+   "file": "gal-oya-2",
+   "w": 1280,
+   "h": 828,
+   "credit": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_elephant_(Elephas_maximus_maximus)_family.jpg",
+   "title": "Sri Lankan elephant (Elephas maximus maximus) family.jpg",
+   "desc": "Sri Lankan elephant (Elephas maximus maximus), Gal Oya Reservoir, Sri Lanka"
+  },
+  {
+   "file": "gal-oya-3",
+   "w": 1280,
+   "h": 720,
+   "credit": "G.Kiruthikan",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Road_on_dam_of_Senanayake_Samudra.jpg",
+   "title": "Road on dam of Senanayake Samudra.jpg",
+   "desc": "Gal Oya national park is a protected forest area around Senanayake Samudra. It provides catchment area for the resevoir and protects fauna and flora."
+  }
+ ],
+ "wasgamuwa": [
+  {
+   "file": "wasgamuwa-1",
+   "w": 1280,
+   "h": 719,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:WasgamuwaNationalPark-September2014_(1).JPG",
+   "title": "WasgamuwaNationalPark-September2014 (1).JPG",
+   "desc": "Wasgamuwa National Park, Sri Lanka."
+  },
+  {
+   "file": "wasgamuwa-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Chamrith",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elepahant_at_Wasgamuwa_National_Park,_SriLanka.jpg",
+   "title": "Elepahant at Wasgamuwa National Park, SriLanka.jpg",
+   "desc": "Elepahant at Wasgamuwa National Park, SriLanka"
+  },
+  {
+   "file": "wasgamuwa-3",
+   "w": 1280,
+   "h": 720,
+   "credit": "Nethupa Lekamge",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Mahaweli_River_at_Wasgamuwa_National_Park.jpg",
+   "title": "The Mahaweli River at Wasgamuwa National Park.jpg",
+   "desc": "The Mahaweli River is the Longest River in Sri Lanka,starts from Horton Plains National Park and Flows into the sea at Koddiyar bay in Trincomalee. This photo s"
+  }
+ ],
+ "maduru-oya": [
+  {
+   "file": "maduru-oya-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Anton Croos",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maduru_Oya_a_view_near_dam.jpg",
+   "title": "Maduru Oya a view near dam.jpg",
+   "desc": "A view from Maduru Oya dam"
+  },
+  {
+   "file": "maduru-oya-2",
+   "w": 1280,
+   "h": 814,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Hill_in_Maduru_Oya.jpg",
+   "title": "A Hill in Maduru Oya.jpg",
+   "desc": "A Hill in Maduru Oya, near Maduru Oya Dam."
+  },
+  {
+   "file": "maduru-oya-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Indrajithwick",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_lankan_wild_elephant.jpg",
+   "title": "Sri lankan wild elephant.jpg",
+   "desc": "Taken @ sri lanka maduruoya tank"
+  }
+ ],
+ "horton-plains": [
+  {
+   "file": "horton-plains-1",
+   "w": 1280,
+   "h": 849,
+   "credit": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fog_bow_in_Horton_Plains_National_Park,_Sir_Lanka,_20260204_0744_8663.jpg",
+   "title": "Fog bow in Horton Plains National Park, Sir Lanka, 20260204 0744 8663.jpg",
+   "desc": "Fog bow (white rainbow) in Horton Plains National Park, Sri Lanka"
+  },
+  {
+   "file": "horton-plains-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Cherubino",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sambar_in_Horton_Plains_National_Park_11.JPG",
+   "title": "Sambar in Horton Plains National Park 11.JPG",
+   "desc": "Sambar in Horton Plains National Park"
+  },
+  {
+   "file": "horton-plains-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Horton_Plains,_Rhododendron_trees.jpg",
+   "title": "Sri Lanka, Horton Plains, Rhododendron trees.jpg",
+   "desc": "These forests, where the land rises to 2200 metres above sea level, are home to an extraordinary range of flora and fauna. The region is considered a super biod"
+  }
+ ],
+ "sinharaja": [
+  {
+   "file": "sinharaja-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Amal Balasooriya",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Veins_-_Sinharaja_Forest_Reserve.jpg",
+   "title": "Veins - Sinharaja Forest Reserve.jpg",
+   "desc": "Veins - Sinharaja Forest Reserve"
+  },
+  {
+   "file": "sinharaja-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Shamique",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_Jungle_fowl_as_scene_from_Sinharaja_rain_forest.jpg",
+   "title": "Sri Lankan Jungle fowl as scene from Sinharaja rain forest.jpg",
+   "desc": "Sri Lankan Jungle fowl as scene from Sinharaja rain forest"
+  },
+  {
+   "file": "sinharaja-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Dan Lundberg",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:20160128_Sri_Lanka_4132_Sinharaja_Forest_Preserve_sRGB_(25674474901).jpg",
+   "title": "20160128 Sri Lanka 4132 Sinharaja Forest Preserve sRGB (25674474901).jpg",
+   "desc": "An African tulip tree (Spathodea campanulata) is blooming. It is an invasive species introduced to Sri Lanka by the British. In the tea field stretching downhil"
+  }
+ ],
+ "kanneliya": [
+  {
+   "file": "kanneliya-1",
+   "w": 1280,
+   "h": 857,
+   "credit": "Asith costa",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anagimala_waterfall.jpg",
+   "title": "Anagimala waterfall.jpg",
+   "desc": "beautiful waterfall in the middle pf the kanneliya rain forest"
+  },
+  {
+   "file": "kanneliya-2",
+   "w": 1280,
+   "h": 783,
+   "credit": "Sameera Madusanka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Raining_in_kanneliya_forest.jpg",
+   "title": "Raining in kanneliya forest.jpg",
+   "desc": "කන්නෙලිය රක්ෂිත වනාන්තරයට වර්ෂාව ඇදහැලෙන මොහොතක්"
+  },
+  {
+   "file": "kanneliya-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Nisalsl",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kanneliya_Rain_Forest.jpg",
+   "title": "Kanneliya Rain Forest.jpg",
+   "desc": "Kanneliya Rain Forest - Sri Lanka"
+  }
+ ],
+ "pigeon-island": [
+  {
+   "file": "pigeon-island-1",
+   "w": 1280,
+   "h": 768,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pigeon_Island_National_Park,_Trincomalee.jpg",
+   "title": "Pigeon Island National Park, Trincomalee.jpg",
+   "desc": "Pigeon Island National Park, main rock in northwest"
+  },
+  {
+   "file": "pigeon-island-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Dschen Reinecke",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka-Trincomalee-Pigeon_Island.JPG",
+   "title": "Sri Lanka-Trincomalee-Pigeon Island.JPG",
+   "desc": "Pigeon Island near Trincomalee in Sri Lanka"
+  },
+  {
+   "file": "pigeon-island-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Kalana Weeramuni",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dive_in_pigeon_island.jpg",
+   "title": "Dive in pigeon island.jpg",
+   "desc": "This island is a national park very close to the nilaveli beach.There are lots of corals and fish species even sharks.this picture was taken during a research."
+  }
+ ],
+ "sigiriya": [
+  {
+   "file": "sigiriya-1",
+   "w": 960,
+   "h": 640,
+   "credit": "Gayomiw",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_Rock_Fortress_View_from_Pidurangala_Rock.jpg",
+   "title": "Sigiriya_Rock_Fortress_View_from_Pidurangala_Rock.jpg",
+   "desc": ""
+  },
+  {
+   "file": "sigiriya-2",
+   "w": 960,
+   "h": 720,
+   "credit": "shankar s.",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_%27lion_paws%27_(7567477194).jpg",
+   "title": "Sigiriya_'lion_paws'_(7567477194).jpg",
+   "desc": ""
+  },
+  {
+   "file": "sigiriya-3",
+   "w": 960,
+   "h": 539,
+   "credit": "Santhoshj",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LionPawStairs_Sigiriya.jpg",
+   "title": "LionPawStairs_Sigiriya.jpg",
+   "desc": ""
+  }
+ ],
+ "pidurangala": [
+  {
+   "file": "pidurangala-1",
+   "w": 1280,
+   "h": 854,
+   "credit": "C.J.Hatton",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sigiriya,_taken_from_Pidurangala_Rock.jpg",
+   "title": "Sigiriya, taken from Pidurangala Rock.jpg",
+   "desc": "Sigiriya, taken from Pidurangala Rock"
+  },
+  {
+   "file": "pidurangala-2",
+   "w": 1280,
+   "h": 800,
+   "credit": "Manoj Samarakoon",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_view_from_pidurangala.jpg",
+   "title": "Sigiriya view from pidurangala.jpg",
+   "desc": "Sigiriya view from pidurangala rock top"
+  },
+  {
+   "file": "pidurangala-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pidurangala_Buddha_(1).jpg",
+   "title": "Pidurangala Buddha (1).jpg",
+   "desc": "Statue de Bouddha au rocher de Pidurangala, près de Sigiriya (Sri Lanka)"
+  }
+ ],
+ "ambuluwawa": [
+  {
+   "file": "ambuluwawa-1",
+   "w": 960,
+   "h": 720,
+   "credit": "Iamciaby",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ambuluwawa_View.jpg",
+   "title": "Ambuluwawa_View.jpg",
+   "desc": ""
+  },
+  {
+   "file": "ambuluwawa-2",
+   "w": 960,
+   "h": 640,
+   "credit": "Kaushiru90",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ambuluwawa_tower.jpg",
+   "title": "Ambuluwawa_tower.jpg",
+   "desc": ""
+  },
+  {
+   "file": "ambuluwawa-3",
+   "w": 960,
+   "h": 719,
+   "credit": "KingAlawaka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ambuluwawa_Multi_Religion_Center.jpg",
+   "title": "Ambuluwawa_Multi_Religion_Center.jpg",
+   "desc": ""
+  }
+ ],
+ "ella-rock": [
+  {
+   "file": "ella-rock-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Udara nayanajith",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ella_rock_sri_lanka.jpg",
+   "title": "Ella rock sri lanka.jpg",
+   "desc": "The natural beauty of our country is indescribable"
+  },
+  {
+   "file": "ella-rock-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Leeno2001",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Top_of_Ella_Rock.jpg",
+   "title": "Top of Ella Rock.jpg",
+   "desc": "Top of the Ella Rock"
+  },
+  {
+   "file": "ella-rock-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Madhawa Dunuwila",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ella_Rock,_Sri_Lanka.jpg",
+   "title": "Ella Rock, Sri Lanka.jpg",
+   "desc": "Ella, a sleepy little town ringed by verdant mountains has become a sensation among travelers. Ella Rock is located in Ella, a town high in the mountainous regi"
+  }
+ ],
+ "little-adams-peak": [
+  {
+   "file": "little-adams-peak-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Bcd4e6",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Little_Adam%27s_Peak,_Ella,_Sri_Lanka.jpg",
+   "title": "Little Adam's Peak, Ella, Sri Lanka.jpg",
+   "desc": "Little Adam's Peak & Ella, Sri Lanka"
+  },
+  {
+   "file": "little-adams-peak-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "MikeWilli",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Little_Adam%27s_Peak_in_Ella.jpg",
+   "title": "Little Adam's Peak in Ella.jpg",
+   "desc": "A must to do when visiting Ella, Little Adam's Peak offers a stunning view on mountains, rice fields and forests after few hours of hiking."
+  },
+  {
+   "file": "little-adams-peak-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Gayan Perera",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Little_adams_peak,_Ella_Sri_Lanka.jpg",
+   "title": "Little adams peak, Ella Sri Lanka.jpg",
+   "desc": "Beautiful view from Ella Little Adams Peak top"
+  }
+ ],
+ "adams-peak": [
+  {
+   "file": "adams-peak-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Adam%27s_Peak_-_February_2020_(4).jpg",
+   "title": "Adam's Peak - February 2020 (4).jpg",
+   "desc": "Adam's Peak (Sri Pada), Sri Lanka."
+  },
+  {
+   "file": "adams-peak-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Sameera Madusanka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shadow_of_the_peak_when_sun_rising.jpg",
+   "title": "Shadow of the peak when sun rising.jpg",
+   "desc": "Shadow of Adam's Peak (Sri Lanka) at sunrise (6:34 am)."
+  },
+  {
+   "file": "adams-peak-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_2018-03-24_-_Maskeliya_Reservoir_(3).jpg",
+   "title": "UG-LK Photowalk - 2018-03-24 - Maskeliya Reservoir (3).jpg",
+   "desc": "This photo was taken as part of a photo project by Wikimedia Community User Group Sri Lanka, covering current/future hydroelectric dams (and its surroundings) i"
+  }
+ ],
+ "knuckles": [
+  {
+   "file": "knuckles-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Astronomyinertia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Knuckles_Range.JPG",
+   "title": "Knuckles Range.JPG",
+   "desc": "A view of the Knuckles mountain range, Sri Lanka"
+  },
+  {
+   "file": "knuckles-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Dhananjaya Bulathwatte",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Knuckles_mountain_range_3.jpg",
+   "title": "Knuckles mountain range 3.jpg",
+   "desc": "Unknown"
+  },
+  {
+   "file": "knuckles-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Nethupa Lekamge",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:An_elegant_view_of_Knuckles_Mountain_Range.jpg",
+   "title": "An elegant view of Knuckles Mountain Range.jpg",
+   "desc": "The Knuckles Mountain Range is a forest reserve as well as a hill country mountain Range in Sri Lanka which is home to a Large Variety of plants and Animals and"
+  }
+ ],
+ "riverston": [
+  {
+   "file": "riverston-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Donasue97",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Misty_hills_-_Riverston_Sri_Lanka.jpg",
+   "title": "Misty hills - Riverston Sri Lanka.jpg",
+   "desc": "Taken overlooking the beautiful hillside in Riverston Matale, Sri Lanka."
+  },
+  {
+   "file": "riverston-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "SasiND",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Riverston_Srilanka.jpg",
+   "title": "Riverston Srilanka.jpg",
+   "desc": "Nature beauty 😍"
+  },
+  {
+   "file": "riverston-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Tharukan",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Riverston_Matale.jpg",
+   "title": "Riverston Matale.jpg",
+   "desc": "The Riverston Peak in Matale, Sri Lanka is misty sudden climate changing site and very windy area. This has been very popular among the local travelers. You can"
+  }
+ ],
+ "meemure": [
+  {
+   "file": "meemure-1",
+   "w": 1280,
+   "h": 816,
+   "credit": "Kalindu Kasun",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Meemure.jpg",
+   "title": "Meemure.jpg",
+   "desc": "https://en.wikipedia.org/wiki/Meemure"
+  },
+  {
+   "file": "meemure-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Astronomyinertia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Meemure_Paddy_Fields.JPG",
+   "title": "Meemure Paddy Fields.JPG",
+   "desc": "Paddy fields in the Meemure Village"
+  },
+  {
+   "file": "meemure-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Manisha Kumarasinghe",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lakegala_02.jpg",
+   "title": "Lakegala 02.jpg",
+   "desc": "Meemure is a traditional village located in the central province, Sri Lanka .Lakegala located in Meemure and it belongs to knuckles Mountain range"
+  }
+ ],
+ "worlds-end": [
+  {
+   "file": "worlds-end-1",
+   "w": 1280,
+   "h": 855,
+   "credit": "Schnobby",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:World%27s_End_2.jpg",
+   "title": "World's End 2.jpg",
+   "desc": "World's End im Nationalpark Horton Plains auf Sri Lanka"
+  },
+  {
+   "file": "worlds-end-2",
+   "w": 1280,
+   "h": 850,
+   "credit": "gωen",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:World%27s_End_precipice.jpg",
+   "title": "World's End precipice.jpg",
+   "desc": "A view from the World's End precipice in the Horton Plains National Park, Sri Lanka. The view looks across the boundary between the Central and Sabaragamuwa Pro"
+  },
+  {
+   "file": "worlds-end-3",
+   "w": 1280,
+   "h": 855,
+   "credit": "Schnobby",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:World%27s_End_1.jpg",
+   "title": "World's End 1.jpg",
+   "desc": "World's End im Nationalpark Horton Plains auf Sri Lanka"
+  }
+ ],
+ "liptons-seat": [
+  {
+   "file": "liptons-seat-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Nisal Senanayaka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lipton%27s_Seat_tea_corp.jpg",
+   "title": "Lipton's Seat tea corp.jpg",
+   "desc": "Lipton's Seat tea corp"
+  },
+  {
+   "file": "liptons-seat-2",
+   "w": 1280,
+   "h": 857,
+   "credit": "Adbar",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lipton%27s_seat.jpg",
+   "title": "Lipton's seat.jpg",
+   "desc": "The so-called Lipton's seat, a place in Haputale surrounded by tea fields, 1,905 metres (6,250 ft) above sea level."
+  },
+  {
+   "file": "liptons-seat-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Manjultiwari",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lipton%27s_Seat_Tea_Estate.jpg",
+   "title": "Lipton's Seat Tea Estate.jpg",
+   "desc": "Sri Lanka See More Do More"
+  }
+ ],
+ "ella": [
+  {
+   "file": "ella-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Gayan Perera",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ella,_Sri_Lanka_View.jpg",
+   "title": "Ella, Sri Lanka View.jpg",
+   "desc": "View from Little adams peak, Ella Sri Lanka"
+  },
+  {
+   "file": "ella-2",
+   "w": 1280,
+   "h": 852,
+   "credit": "Dan arndt",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ella_railway_station.jpg",
+   "title": "Ella railway station.jpg",
+   "desc": "Ella railway station platform"
+  },
+  {
+   "file": "ella-3",
+   "w": 1280,
+   "h": 848,
+   "credit": "Deshanktd",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Railway_track_from_Kandy_to_Ella,_Sri_Lanka.jpg",
+   "title": "Railway track from Kandy to Ella, Sri Lanka.jpg",
+   "desc": "The spectacular scenic views on the way to Ella from Kandy, Sri Lanka"
+  }
+ ],
+ "ohiya": [
+  {
+   "file": "ohiya-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gare_d%27Ohiya-Sri_Lanka_02.jpg",
+   "title": "Gare d'Ohiya-Sri Lanka 02.jpg",
+   "desc": "Sri Lanka, Province d'Uva : gare d'Ohiya"
+  },
+  {
+   "file": "ohiya-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gare_d%27Ohiya-Sri_Lanka_08.jpg",
+   "title": "Gare d'Ohiya-Sri Lanka 08.jpg",
+   "desc": "Sri Lanka, Province d'Uva : gare d'Ohiya"
+  },
+  {
+   "file": "ohiya-3",
+   "w": 1280,
+   "h": 720,
+   "credit": "Mafasdeen7",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohiya_Railway_Station.jpg",
+   "title": "Ohiya Railway Station.jpg",
+   "desc": "Ohiya Railway Station, Hatton, Sri Lanka. One of the Best Railway Station at the top of the up country."
+  }
+ ],
+ "haputale": [
+  {
+   "file": "haputale-1",
+   "w": 1280,
+   "h": 819,
+   "credit": "Pamuditha2000",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mountain_view_from_Haputale_View_point.jpg",
+   "title": "Mountain view from Haputale View point.jpg",
+   "desc": "Mountain view from Haputale"
+  },
+  {
+   "file": "haputale-2",
+   "w": 1280,
+   "h": 857,
+   "credit": "Adbar",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tea_plantation_Haputale.jpg",
+   "title": "Tea plantation Haputale.jpg",
+   "desc": "A tea plantation (Dambatenne estates) at about 1800 m above sea level in Haputale, Hill Country, Sri Lanka."
+  },
+  {
+   "file": "haputale-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Kapidis (talk)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:HaputaleGoodshed.JPG",
+   "title": "HaputaleGoodshed.JPG",
+   "desc": "A Goods shed used by the plantations near Haputale"
+  }
+ ],
+ "belihuloya": [
+  {
+   "file": "belihuloya-1",
+   "w": 1280,
+   "h": 815,
+   "credit": "Chamrith",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lanka_ella,_Belihuloya,_SriLanka.jpg",
+   "title": "Lanka ella, Belihuloya, SriLanka.jpg",
+   "desc": "A waterfall called 'Lanka ella' in Belihuloya, SriLanka"
+  },
+  {
+   "file": "belihuloya-2",
+   "w": 1280,
+   "h": 815,
+   "credit": "Chamrith",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Belihuloya_Waterfall,_SriLanka.jpg",
+   "title": "Belihuloya Waterfall, SriLanka.jpg",
+   "desc": "Waterfall in Belihuloya , SriLanka"
+  },
+  {
+   "file": "belihuloya-3",
+   "w": 1280,
+   "h": 720,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_2018-03-25_-_Views_from_Belihuloya_(1).jpg",
+   "title": "UG-LK Photowalk - 2018-03-25 - Views from Belihuloya (1).jpg",
+   "desc": "This photo was taken as part of a photo project by Wikimedia Community User Group Sri Lanka, covering current/future hydroelectric dams (and its surroundings) i"
+  }
+ ],
+ "namunukula": [
+  {
+   "file": "namunukula-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Oshan7",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Namunukula_mountain.jpg",
+   "title": "Namunukula mountain.jpg",
+   "desc": "Nunukula mountain its wonderful"
+  },
+  {
+   "file": "namunukula-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Source/Author: Chamara Ratnaweera",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Namunukula.jpg",
+   "title": "Namunukula.jpg",
+   "desc": "Namunukula"
+  },
+  {
+   "file": "namunukula-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Divigalpitiya",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_of_namunukula_sri_lanka.jpg",
+   "title": "Sunset of namunukula sri lanka.jpg",
+   "desc": "sunset of early morning in namunukula mountain range Sri lanka"
+  }
+ ],
+ "bible-rock": [
+  {
+   "file": "bible-rock-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ireshwikis",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bathalegala.jpg",
+   "title": "Bathalegala.jpg",
+   "desc": "Bathalegala as seen from Ambadeniya State"
+  },
+  {
+   "file": "bible-rock-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Dinuka Makevitage",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Batalegala.jpg",
+   "title": "Batalegala.jpg",
+   "desc": "This is the rock situated middle of the country called \"Bathalegala- bible rock\""
+  },
+  {
+   "file": "bible-rock-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Chamila2628",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beauty_of_Sri_Lanks.jpg",
+   "title": "Beauty of Sri Lanks.jpg",
+   "desc": "Early morning sky and bible rock seen from a distance"
+  }
+ ],
+ "diyaluma-upper-falls": [
+  {
+   "file": "diyaluma-upper-falls-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Venushka Fonseka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Upper_diyaluma_fall.jpg",
+   "title": "Upper diyaluma fall.jpg",
+   "desc": "On top of diyaluma falls"
+  },
+  {
+   "file": "diyaluma-upper-falls-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Venushka Fonseka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Upper_diyaluma.jpg",
+   "title": "Upper diyaluma.jpg",
+   "desc": "On top of diyaluma falls"
+  },
+  {
+   "file": "diyaluma-upper-falls-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "SarangaRodrigo",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ihala_Diyaluma.jpg",
+   "title": "Ihala Diyaluma.jpg",
+   "desc": "Height : 30 meters (approx) District : Badulla This is a small waterfall lying above the famous Diyaluma Waterfall in on the Beragala – Wellawaya Road. This fal"
+  }
+ ],
+ "nine-arch": [
+  {
+   "file": "nine-arch-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Angshuman Chatterjee",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Train_Crosses_The_Nine_Arches_Bridge_(243270425).jpeg",
+   "title": "A_Train_Crosses_The_Nine_Arches_Bridge_(243270425).jpeg",
+   "desc": ""
+  },
+  {
+   "file": "nine-arch-2",
+   "w": 960,
+   "h": 720,
+   "credit": "Ravindu Thaksara",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nine-Arch_Bridge_in_Sri_Lanka.jpg",
+   "title": "Nine-Arch_Bridge_in_Sri_Lanka.jpg",
+   "desc": ""
+  },
+  {
+   "file": "nine-arch-3",
+   "w": 960,
+   "h": 640,
+   "credit": "Alexey Komarov",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nine_Arches_Bridge,_Demodara_2023-04-29-3.jpg",
+   "title": "Nine_Arches_Bridge,_Demodara_2023-04-29-3.jpg",
+   "desc": ""
+  }
+ ],
+ "diyaluma-falls": [
+  {
+   "file": "diyaluma-falls-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Mahesh Malaka Udawatta",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diyaluma_Waterfall.jpg",
+   "title": "Diyaluma Waterfall.jpg",
+   "desc": "Diyaluma Waterfall"
+  },
+  {
+   "file": "diyaluma-falls-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Oshan7",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diyaluma_waterfall.jpg",
+   "title": "Diyaluma waterfall.jpg",
+   "desc": "Diyaluma waterfall"
+  },
+  {
+   "file": "diyaluma-falls-3",
+   "w": 1280,
+   "h": 848,
+   "credit": "Raiyans",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Uda_Diyaluma_Fall_Hike.jpg",
+   "title": "Uda Diyaluma Fall Hike.jpg",
+   "desc": "Diyaluma Falls (Uda Diyaluma Hike) in Sri Lanka. Diyaluma water fall is the second highest waterfall in Sri Lanka with a 220 m (720 ft) high, located in Badulla"
+  }
+ ],
+ "ravana-falls": [
+  {
+   "file": "ravana-falls-1",
+   "w": 1280,
+   "h": 720,
+   "credit": "Ankur Panchbudhe from Pune, India",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rawana_Ella_Falls_(23343682506).jpg",
+   "title": "Rawana Ella Falls (23343682506).jpg",
+   "desc": "Rawana Ella Falls"
+  },
+  {
+   "file": "ravana-falls-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Kaleelnisfa",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ravana_Water_Falls_Bandarawela.jpg",
+   "title": "Ravana Water Falls Bandarawela.jpg",
+   "desc": "Ravana Water Falls, Elle Wellawaya Road, Bandarawela"
+  }
+ ],
+ "bambarakanda-falls": [
+  {
+   "file": "bambarakanda-falls-1",
+   "w": 1280,
+   "h": 722,
+   "credit": "Kiriwattuduwa",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bambarakanda_Waterfall.jpg",
+   "title": "Bambarakanda Waterfall.jpg",
+   "desc": "This is the highest waterfall in Sri Lanka (863 ft)."
+  },
+  {
+   "file": "bambarakanda-falls-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Venushka Fonseka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bambarakanda_falls.jpg",
+   "title": "Bambarakanda falls.jpg",
+   "desc": "The tallest waterfall in srilanka located in Kalupahana"
+  },
+  {
+   "file": "bambarakanda-falls-3",
+   "w": 998,
+   "h": 683,
+   "credit": "Sanjaya Ratnaweera from Sri Lanka",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bambarakanda.jpg",
+   "title": "Bambarakanda.jpg",
+   "desc": "zee-guys-trip-2008"
+  }
+ ],
+ "dunhinda-falls": [
+  {
+   "file": "dunhinda-falls-1",
+   "w": 1024,
+   "h": 768,
+   "credit": "CeylonChingu",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dunhinda_waterfall_Sri_Lanka_2018.jpg",
+   "title": "Dunhinda waterfall Sri Lanka 2018.jpg",
+   "desc": "Dunhinda waterfall Sri Lanka"
+  },
+  {
+   "file": "dunhinda-falls-2",
+   "w": 1280,
+   "h": 859,
+   "credit": "Nimmi Solomon",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_2010_Road_Trip_-_Dunhinda_Falls_(5311540822).jpg",
+   "title": "Sri Lanka 2010 Road Trip - Dunhinda Falls (5311540822).jpg",
+   "desc": "Sri Lanka 2010 Road Trip - Dunhinda Falls"
+  },
+  {
+   "file": "dunhinda-falls-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Dinushan w77",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dunhinda_waterfall_Sri_Lanka.jpg",
+   "title": "Dunhinda waterfall Sri Lanka.jpg",
+   "desc": "This Photo was captured Dunhinda waterfall in Sri Lanka"
+  }
+ ],
+ "bakers-falls": [
+  {
+   "file": "bakers-falls-1",
+   "w": 1280,
+   "h": 720,
+   "credit": "Sameera Madusanka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Baker%27s_Falls_Horton_Plains.jpg",
+   "title": "Baker's Falls Horton Plains.jpg",
+   "desc": "ස්වස් බාගයේ බේකර්ස් දිය ඇල්ලෙහි ජායාරුපයක්"
+  },
+  {
+   "file": "bakers-falls-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Pravana Wijayawardana",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bakers_falls.jpg",
+   "title": "Bakers falls.jpg",
+   "desc": "Bakers falls waterfall on the Belihul Oya river situated inside the Horton Plains national park."
+  },
+  {
+   "file": "bakers-falls-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "CeylonChingu",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Baker%27s_Falls_view_from_a_distance.jpg",
+   "title": "Baker's Falls view from a distance.jpg",
+   "desc": "Baker's Falls view from a distance"
+  }
+ ],
+ "st-clairs-falls": [
+  {
+   "file": "st-clairs-falls-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Satheesha J.",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Clair%E2%80%99s_fall.jpg",
+   "title": "St. Clair’s fall.jpg",
+   "desc": "St. Clair’s fall seen from the Hatton-Talawakele road. This fall is formed by the river known as Kotmale Oya, the journey of which begins a top of the Adam’s pe"
+  },
+  {
+   "file": "st-clairs-falls-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_2018-03-25_-_St_Clairs_Falls_(1).jpg",
+   "title": "UG-LK Photowalk - 2018-03-25 - St Clairs Falls (1).jpg",
+   "desc": "This photo was taken as part of a photo project by Wikimedia Community User Group Sri Lanka, covering current/future hydroelectric dams (and its surroundings) i"
+  },
+  {
+   "file": "st-clairs-falls-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Sampathbandaraliyanage",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Clair%27s_Waterfall.jpg",
+   "title": "St. Clair's Waterfall.jpg",
+   "desc": "St. Clair's Waterfall, Nuwara Eliya District, Sri Lanka"
+  }
+ ],
+ "devon-falls": [
+  {
+   "file": "devon-falls-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Charles R. Benedict",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Devon_water_fall.jpg",
+   "title": "Devon water fall.jpg",
+   "desc": "Devon Falls, known as the 'Veil of the Valley', is a waterfall in Sri Lanka. This falls situated in Talawakele, Sri Lanka. The falls is named after a pioneer En"
+  },
+  {
+   "file": "devon-falls-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Niroshan Madhushanka Rajapaksha",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Devon_falls_in_sri_lanka.jpg",
+   "title": "Devon falls in sri lanka.jpg",
+   "desc": "Devon falls in sri lanka"
+  },
+  {
+   "file": "devon-falls-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Devon_Falls_2017-10-22_(1).jpg",
+   "title": "Devon Falls 2017-10-22 (1).jpg",
+   "desc": "Devon Falls in Sri Lanka"
+  }
+ ],
+ "lovers-leap-falls": [
+  {
+   "file": "lovers-leap-falls-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Avishka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lovers_Leap_Water_Fall_9BF3BE26-6D51-4F59-B470-1A037105B743.jpg",
+   "title": "Lovers Leap Water Fall 9BF3BE26-6D51-4F59-B470-1A037105B743.jpg",
+   "desc": "This is a little water fall from lovers Leap Water Fall"
+  },
+  {
+   "file": "lovers-leap-falls-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Thishvish1997",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:On_the_way_to_Lovers_Leap.jpg",
+   "title": "On the way to Lovers Leap.jpg",
+   "desc": "This was taken when going to lover’s leap waterfall"
+  }
+ ],
+ "bopath-ella": [
+  {
+   "file": "bopath-ella-1",
+   "w": 1280,
+   "h": 857,
+   "credit": "Chathura Deepal Sumanasekara",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bopath_Ella_Falls.jpg",
+   "title": "Bopath Ella Falls.jpg",
+   "desc": "Bopath Ella is a waterfall situated in the Ratnapura District of Sri Lanka. It has a shape very similar to the leaf of the Sacred fig or \"Bo\" tree, which has ea"
+  },
+  {
+   "file": "bopath-ella-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "C.Tennakoon",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bopath_Ella_Waterfall.jpg",
+   "title": "Bopath Ella Waterfall.jpg",
+   "desc": "A scenic waterfall"
+  },
+  {
+   "file": "bopath-ella-3",
+   "w": 800,
+   "h": 600,
+   "credit": "Frans-Banja Mulder",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bopath_Ella_Falls_-_panoramio.jpg",
+   "title": "Bopath Ella Falls - panoramio.jpg",
+   "desc": "Bopath Ella Falls, Sri Lanka"
+  }
+ ],
+ "laxapana-falls": [
+  {
+   "file": "laxapana-falls-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Astronomyinertia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Laxapana_falls_1.JPG",
+   "title": "Laxapana falls 1.JPG",
+   "desc": "Laxapana Falls, Sri Lanka."
+  },
+  {
+   "file": "laxapana-falls-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Vidurshan96",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Laxapana_Falls_2019.jpg",
+   "title": "Laxapana Falls 2019.jpg",
+   "desc": "Laxapana Falls in 2019 september"
+  },
+  {
+   "file": "laxapana-falls-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Hemaka Pathiranage",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Laxapana_(1_of_1).jpg",
+   "title": "Laxapana (1 of 1).jpg",
+   "desc": "Lovely place for your family and friends to go for a nice and relax walk through some other Waterfall near Laxapana. Not far from one of the highest tourist des"
+  }
+ ],
+ "sera-ella": [
+  {
+   "file": "sera-ella-1",
+   "w": 1280,
+   "h": 663,
+   "credit": "Varuna Harshana",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sera_Ella_Falls.jpg",
+   "title": "Sera Ella Falls.jpg",
+   "desc": "Sera Ella Falls, Matale, Sri Lanka"
+  },
+  {
+   "file": "sera-ella-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Abishek Palraj",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sera_Ella_waterfalls.jpg",
+   "title": "Sera Ella waterfalls.jpg",
+   "desc": "Sera Ella waterfalls"
+  },
+  {
+   "file": "sera-ella-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Abishek Palraj",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Long_exposure_on_Sera_Ella_waterfalls.jpg",
+   "title": "Long exposure on Sera Ella waterfalls.jpg",
+   "desc": "This photo was taken uring evenig time of Riverstone."
+  }
+ ],
+ "aberdeen-falls": [
+  {
+   "file": "aberdeen-falls-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Aquinas Silva",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aberdeen_Falls.jpg",
+   "title": "Aberdeen Falls.jpg",
+   "desc": "Aberdeen Falls is a 98 m high waterfall on the Kehelgamu Oya near Ginigathena, in the Nuwara Eliya District of Sri Lanka. Aberdeen is named after Aberdeen, the "
+  },
+  {
+   "file": "aberdeen-falls-2",
+   "w": 1080,
+   "h": 633,
+   "credit": "Janithapraneeth",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Abardeen_Ella.jpg",
+   "title": "Abardeen Ella.jpg",
+   "desc": "Hatton Sri Lanka"
+  }
+ ],
+ "gartmore-falls": [],
+ "bomburu-ella": [
+  {
+   "file": "bomburu-ella-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Buddhika Mawella",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bomburu_ella_falls.jpg",
+   "title": "Bomburu ella falls.jpg",
+   "desc": "Own work of Buddhika Mawella"
+  },
+  {
+   "file": "bomburu-ella-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Nishan Silva",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bomburu_Ella_-_Sri_Lanka.jpg",
+   "title": "Bomburu Ella - Sri Lanka.jpg",
+   "desc": "Bomburu Ella - Sri Lanka"
+  },
+  {
+   "file": "bomburu-ella-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Nandun Narayana",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bomburu_Ella_3.jpg",
+   "title": "Bomburu Ella 3.jpg",
+   "desc": "Bomburu ella fall"
+  }
+ ],
+ "kirindi-ella": [
+  {
+   "file": "kirindi-ella-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "WMKKalhara",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kirindi_Ella_Water_fall-_Rathnapura_District,_Sri_Lanka_08.jpg",
+   "title": "Kirindi Ella Water fall- Rathnapura District, Sri Lanka 08.jpg",
+   "desc": "The source of this breath-taking, 116m-high fall is the Kirindi Ella (stream), which flows from its starting point 940m up the Kuttapitiya Mountain. The stream "
+  },
+  {
+   "file": "kirindi-ella-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "WMKKalhara",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kirindi_Ella_Water_fall-_Rathnapura_District,_Sri_Lanka_07.jpg",
+   "title": "Kirindi Ella Water fall- Rathnapura District, Sri Lanka 07.jpg",
+   "desc": "The source of this breath-taking, 116m-high fall is the Kirindi Ella (stream), which flows from its starting point 940m up the Kuttapitiya Mountain. The stream "
+  },
+  {
+   "file": "kirindi-ella-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "WMKKalhara",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kirindi_Ella_Water_fall-_Rathnapura_District,_Sri_Lanka_05.jpg",
+   "title": "Kirindi Ella Water fall- Rathnapura District, Sri Lanka 05.jpg",
+   "desc": "The source of this breath-taking, 116m-high fall is the Kirindi Ella (stream), which flows from its starting point 940m up the Kuttapitiya Mountain. The stream "
+  }
+ ],
+ "hunnas-falls": [
+  {
+   "file": "hunnas-falls-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Shaminda.samaratunge",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_from_Hunnas-falls_Sri_Lanka.jpg",
+   "title": "View from Hunnas-falls Sri Lanka.jpg",
+   "desc": "An unedited no filter picture taken with my iPhone"
+  }
+ ],
+ "dunsinane-falls": [
+  {
+   "file": "dunsinane-falls-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Prasangatharaka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dunsinane_fall.jpg",
+   "title": "Dunsinane fall.jpg",
+   "desc": "ශ්‍රී ලංකාවේ අත්ශය සුන්දර දියඇලි අතරින් ඉදිරියෙන්ම ඇති මේ ඇල්ල පූඬලුඔය නුවරඑලිය මාර්ගයේ පිහිටා ඇත.."
+  },
+  {
+   "file": "dunsinane-falls-2",
+   "w": 1024,
+   "h": 768,
+   "credit": "Anuradha Ratnaweera from Sri Lanka",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dunsiane_waterfall,_Pundaluoya,_near_Nuwara-Eliya,_Sri_Lanka.jpg",
+   "title": "Dunsiane waterfall, Pundaluoya, near Nuwara-Eliya, Sri Lanka.jpg",
+   "desc": "Dunsiane waterfall, Pundaluoya, near Nuwara-Eliya, Sri Lanka."
+  }
+ ],
+ "negombo": [
+  {
+   "file": "negombo-1",
+   "w": 960,
+   "h": 625,
+   "credit": "Steffen Schmitz",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Negombo,_Beach,_2025-08_CN-01.jpg",
+   "title": "Negombo,_Beach,_2025-08_CN-01.jpg",
+   "desc": ""
+  },
+  {
+   "file": "negombo-2",
+   "w": 960,
+   "h": 643,
+   "credit": "Steffen Schmitz",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Negombo,_Lagoon,_2025-08_CN-01.jpg",
+   "title": "Negombo,_Lagoon,_2025-08_CN-01.jpg",
+   "desc": ""
+  }
+ ],
+ "tangalle": [
+  {
+   "file": "tangalle-1",
+   "w": 960,
+   "h": 540,
+   "credit": "Satdeep Gill",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Goyambokka_Beach,_Tangalle,_Sri_Lanka.jpg",
+   "title": "Goyambokka_Beach,_Tangalle,_Sri_Lanka.jpg",
+   "desc": ""
+  },
+  {
+   "file": "tangalle-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Tuderna",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tangalle_beach_scenery_-_panoramio.jpg",
+   "title": "Tangalle_beach_scenery_-_panoramio.jpg",
+   "desc": ""
+  },
+  {
+   "file": "tangalle-3",
+   "w": 960,
+   "h": 636,
+   "credit": "Anjitha Senarath",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tangalle_Beach_Sri_Lanka_(50439798).jpeg",
+   "title": "Tangalle_Beach_Sri_Lanka_(50439798).jpeg",
+   "desc": ""
+  }
+ ],
+ "hiriketiya": [],
+ "mirissa": [
+  {
+   "file": "mirissa-1",
+   "w": 960,
+   "h": 720,
+   "credit": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mirissa-Plage_(3).jpg",
+   "title": "Mirissa-Plage_(3).jpg",
+   "desc": ""
+  },
+  {
+   "file": "mirissa-2",
+   "w": 960,
+   "h": 640,
+   "credit": "Abishek Palraj",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mirissa_beach,_Srilanka.jpg",
+   "title": "Mirissa_beach,_Srilanka.jpg",
+   "desc": ""
+  },
+  {
+   "file": "mirissa-3",
+   "w": 960,
+   "h": 760,
+   "credit": "Thedani Karasnagoda",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mirissa_sea_1.jpg",
+   "title": "Mirissa_sea_1.jpg",
+   "desc": ""
+  }
+ ],
+ "weligama": [
+  {
+   "file": "weligama-1",
+   "w": 960,
+   "h": 720,
+   "credit": "Honeplus",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Weligama_Beach_in_Sri_Lanka.jpg",
+   "title": "Weligama_Beach_in_Sri_Lanka.jpg",
+   "desc": ""
+  },
+  {
+   "file": "weligama-2",
+   "w": 960,
+   "h": 638,
+   "credit": "PIERRE ANDRE LECLERCQ",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Weligama_beach_(6).jpg",
+   "title": "Weligama_beach_(6).jpg",
+   "desc": ""
+  },
+  {
+   "file": "weligama-3",
+   "w": 960,
+   "h": 662,
+   "credit": "PIERRE ANDRE LECLERCQ",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Weligama_beach_(3).jpg",
+   "title": "Weligama_beach_(3).jpg",
+   "desc": ""
+  }
+ ],
+ "unawatuna": [
+  {
+   "file": "unawatuna-1",
+   "w": 960,
+   "h": 656,
+   "credit": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Unawatuna.jpg",
+   "title": "Unawatuna.jpg",
+   "desc": ""
+  },
+  {
+   "file": "unawatuna-2",
+   "w": 960,
+   "h": 639,
+   "credit": "Kondephy",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Unawatuna_Beach.jpg",
+   "title": "Unawatuna_Beach.jpg",
+   "desc": ""
+  },
+  {
+   "file": "unawatuna-3",
+   "w": 960,
+   "h": 719,
+   "credit": "Hirushini Dematagoda",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jungle_Beach,_Unawatuna,_Sri_Lanka.jpg",
+   "title": "Jungle_Beach,_Unawatuna,_Sri_Lanka.jpg",
+   "desc": ""
+  }
+ ],
+ "hikkaduwa": [
+  {
+   "file": "hikkaduwa-1",
+   "w": 960,
+   "h": 720,
+   "credit": "Dinusha Chathuranga",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hikkaduwa_beach_beauty.jpg",
+   "title": "Hikkaduwa_beach_beauty.jpg",
+   "desc": ""
+  },
+  {
+   "file": "hikkaduwa-2",
+   "w": 960,
+   "h": 719,
+   "credit": "Rovin Shanila",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hikkaduwa_Beach_Waves.jpg",
+   "title": "Hikkaduwa_Beach_Waves.jpg",
+   "desc": ""
+  }
+ ],
+ "arugam-bay": [
+  {
+   "file": "arugam-bay-1",
+   "w": 1280,
+   "h": 720,
+   "credit": "Dennis Sylvester Hurd",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_of_Arugam_Bay.jpg",
+   "title": "Beach of Arugam Bay.jpg",
+   "desc": "Arugam Bay Beach"
+  },
+  {
+   "file": "arugam-bay-2",
+   "w": 1280,
+   "h": 852,
+   "credit": "Kondephy",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arugam_bay_beach.jpg",
+   "title": "Arugam bay beach.jpg",
+   "desc": "Beach of Arugam Bay (view from north to south)"
+  },
+  {
+   "file": "arugam-bay-3",
+   "w": 1280,
+   "h": 852,
+   "credit": "Vishmitha Hewamarambage",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arugam_Bay_Beach.jpg",
+   "title": "Arugam Bay Beach.jpg",
+   "desc": "This is a picture of Arugam Bay Beach"
+  }
+ ],
+ "nilaveli": [
+  {
+   "file": "nilaveli-1",
+   "w": 1280,
+   "h": 854,
+   "credit": "Anton 17",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nillaveli_Beach.JPG",
+   "title": "Nillaveli Beach.JPG",
+   "desc": "Nillaveli Beach location near the Pigeon Island National Park, Trincomalee, Sri Lanka"
+  },
+  {
+   "file": "nilaveli-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Dulakshi",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nilaveli_Beach.jpg",
+   "title": "Nilaveli Beach.jpg",
+   "desc": "Nilaveli Beach"
+  },
+  {
+   "file": "nilaveli-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Nandun Narayana",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nilaveli.jpg",
+   "title": "Nilaveli.jpg",
+   "desc": "Beach Sunset"
+  }
+ ],
+ "uppuveli": [
+  {
+   "file": "uppuveli-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Honeplus",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Uppveli_Beach_in_Trincomalee,_Sri_Lanka.jpg",
+   "title": "Uppveli Beach in Trincomalee, Sri Lanka.jpg",
+   "desc": "Uppveli Beach in Trincomalee, Sri Lanka."
+  }
+ ],
+ "pasikudah": [
+  {
+   "file": "pasikudah-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Anuradha Dullewe Wijeyeratne, 168 / 7, Inner Flower Road, Colombo 7, Sri Lanka. ",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pasikudah_beach,_Sri_Lanka.jpg",
+   "title": "Pasikudah beach, Sri Lanka.jpg",
+   "desc": "Photograph of Pasikudah beach, Sri Lanka"
+  },
+  {
+   "file": "pasikudah-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Anton Croos",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pasikudah_beach.JPG",
+   "title": "Pasikudah beach.JPG",
+   "desc": "This media file was uploaded as a part of the TamilWiki Media Contest."
+  },
+  {
+   "file": "pasikudah-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Dr.S.Rajivraja",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pasikudah_Beach_evening_02.jpg",
+   "title": "Pasikudah Beach evening 02.jpg",
+   "desc": "Pasikudah Beach evening 02"
+  }
+ ],
+ "kalkudah": [
+  {
+   "file": "kalkudah-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "fazen",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kalkudah_Beach.jpg",
+   "title": "Kalkudah Beach.jpg",
+   "desc": "La spiaggia di Kalkudah"
+  },
+  {
+   "file": "kalkudah-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Alexey Komarov",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Kalkudah_Beach_2023-05-21-2.jpg",
+   "title": "Sunrise at Kalkudah Beach 2023-05-21-2.jpg",
+   "desc": "Sunrise at Kalkudah Beach"
+  },
+  {
+   "file": "kalkudah-3",
+   "w": 1280,
+   "h": 854,
+   "credit": "Alexey Komarov",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Kalkudah_Beach_2023-05-21-1.jpg",
+   "title": "Sunrise at Kalkudah Beach 2023-05-21-1.jpg",
+   "desc": "Sunrise at Kalkudah Beach"
+  }
+ ],
+ "kalpitiya": [
+  {
+   "file": "kalpitiya-1",
+   "w": 1280,
+   "h": 848,
+   "credit": "Raiyans",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kalpitiya_Beach.jpg",
+   "title": "Kalpitiya Beach.jpg",
+   "desc": "Kalpitiya, located in the North Western Province of Sri Lanka, is a collection of 14 islands and it is famous for its waterfront beauty. This place is often con"
+  },
+  {
+   "file": "kalpitiya-2",
+   "w": 1280,
+   "h": 661,
+   "credit": "Torbenbrinker",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:KalpitiyaSalzgarten.jpg",
+   "title": "KalpitiyaSalzgarten.jpg",
+   "desc": "Salt production near Kalpitiya, Puttalam District, Sri Lanka"
+  },
+  {
+   "file": "kalpitiya-3",
+   "w": 1280,
+   "h": 672,
+   "credit": "Torbenbrinker",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:KalpitiyaDutchReformedChurch1.jpg",
+   "title": "KalpitiyaDutchReformedChurch1.jpg",
+   "desc": "Dutch Reformed Church, Kalpitiya, Sri Lanka"
+  }
+ ],
+ "bentota": [
+  {
+   "file": "bentota-1",
+   "w": 1280,
+   "h": 850,
+   "credit": "Vincent van Zeijst",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Bentota,_beach_(2).JPG",
+   "title": "Sri Lanka, Bentota, beach (2).JPG",
+   "desc": "The beach at Bentota, Sri Lanka (about 38 miles south of Colombo)."
+  },
+  {
+   "file": "bentota-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Miniace",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bentota_Estuary.jpg",
+   "title": "Bentota Estuary.jpg",
+   "desc": "Bentota Estuary"
+  },
+  {
+   "file": "bentota-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Pavan Lulla",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bentota_Beach_-_panoramio_(1).jpg",
+   "title": "Bentota Beach - panoramio (1).jpg",
+   "desc": "Bentota Beach"
+  }
+ ],
+ "dickwella-beach": [
+  {
+   "file": "dickwella-beach-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Shamilapathirana",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dickwella_beach.jpg",
+   "title": "Dickwella beach.jpg",
+   "desc": "This is Dickwella beach in Dickwella town, Sri lanka and it's windy afternoon. Unedited mobile phone image."
+  },
+  {
+   "file": "dickwella-beach-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Nilan.iro",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Baydickwella.jpg",
+   "title": "Baydickwella.jpg",
+   "desc": "World famous surfing beach in Dickwella"
+  }
+ ],
+ "kudawella-beach": [
+  {
+   "file": "kudawella-beach-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Prasangika19",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hummanaya_srilanka.jpg",
+   "title": "Hummanaya srilanka.jpg",
+   "desc": "The water get pressured up because of the rocks in the sea. This shows a beautiful natural scenario."
+  },
+  {
+   "file": "kudawella-beach-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Thilanka Kasunjith",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hummanaya.jpg",
+   "title": "Hummanaya.jpg",
+   "desc": "Located in boundaries of Hambantota &amp; Matara District , Southern province. Easily approachable place. Some Seasons water wave is high &amp; in others low."
+  }
+ ],
+ "rekawa-beach": [],
+ "polhena-beach": [],
+ "dalawella-beach": [
+  {
+   "file": "dalawella-beach-1",
+   "w": 1280,
+   "h": 604,
+   "credit": "Umeshani Wickramanayake",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:White_sands_of_Dalawella.jpg",
+   "title": "White sands of Dalawella.jpg",
+   "desc": "Dalawella beach side of Sri Lanka"
+  },
+  {
+   "file": "dalawella-beach-2",
+   "w": 1280,
+   "h": 720,
+   "credit": "Frenchbread46",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nads_sunsets.jpg",
+   "title": "Nads sunsets.jpg",
+   "desc": "Sunset, Dalawella Beach"
+  },
+  {
+   "file": "dalawella-beach-3",
+   "w": 1280,
+   "h": 720,
+   "credit": "Frenchbread46",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nads_sunset_4.jpg",
+   "title": "Nads sunset 4.jpg",
+   "desc": "Beach in Dalawella"
+  }
+ ],
+ "jungle-beach": [
+  {
+   "file": "jungle-beach-1",
+   "w": 1280,
+   "h": 720,
+   "credit": "Kavindu96",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jungle_beach,_Galle.jpg",
+   "title": "Jungle beach, Galle.jpg",
+   "desc": "The Jungle Beach is not a large very popular beach length of 150 meters, which is located on the opposite side of the Bay of Galle near Unawatuna. Coral reef of"
+  },
+  {
+   "file": "jungle-beach-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Creator9434",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jungle_beach_unawatuna.jpg",
+   "title": "Jungle beach unawatuna.jpg",
+   "desc": "This image shows Jungle Beach in Unawatuna and Japanese Peace Pagoda."
+  },
+  {
+   "file": "jungle-beach-3",
+   "w": 1280,
+   "h": 722,
+   "credit": "Nuwantha123ediri",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jungle_Beach_in_Sri_Lanka.jpg",
+   "title": "Jungle Beach in Sri Lanka.jpg",
+   "desc": "The real Jungle Beach Unawatuna, however, is a small isolated beach close to Galle and Unawatuna Beach in Sri Lanka."
+  }
+ ],
+ "secret-beach-mirissa": [
+  {
+   "file": "secret-beach-mirissa-1",
+   "w": 1280,
+   "h": 854,
+   "credit": "Praveenshashika",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Secret_beach_-_Mirissa_Sri_Lanka.jpg",
+   "title": "Secret beach - Mirissa Sri Lanka.jpg",
+   "desc": "Secret beach - Mirissa Sri Lanka"
+  },
+  {
+   "file": "secret-beach-mirissa-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Alexey Komarov",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Secret_Beach,_Mirissa_2023-03-09-4.jpg",
+   "title": "Secret Beach, Mirissa 2023-03-09-4.jpg",
+   "desc": "Secret Beach, Mirissa, Sri Lanka"
+  },
+  {
+   "file": "secret-beach-mirissa-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Alexey Komarov",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Secret_Beach,_Mirissa_2023-03-09-3.jpg",
+   "title": "Secret Beach, Mirissa 2023-03-09-3.jpg",
+   "desc": "Secret Beach, Mirissa, Sri Lanka"
+  }
+ ],
+ "peanut-farm-beach": [],
+ "marble-beach": [
+  {
+   "file": "marble-beach-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Marble_beach.JPG",
+   "title": "Marble beach.JPG",
+   "desc": "Marble beach, Trincomalee"
+  },
+  {
+   "file": "marble-beach-2",
+   "w": 1080,
+   "h": 810,
+   "credit": "Salitha Kaweendra",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Marble_beach_Trincomalee.jpg",
+   "title": "Marble beach Trincomalee.jpg",
+   "desc": "මර්බ්ල් වෙරලතිරය ත්‍රිකුනාමලය"
+  },
+  {
+   "file": "marble-beach-3",
+   "w": 1280,
+   "h": 719,
+   "credit": "Tstriker7",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Marble_beach_Trincomalee_close_view.jpg",
+   "title": "Marble beach Trincomalee close view.jpg",
+   "desc": "Main reason name this beach as marble due to the sand is being mixed with marble which can be visible clearly."
+  }
+ ],
+ "casuarina-beach": [
+  {
+   "file": "casuarina-beach-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Vakeezan",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Casurina_Beach.jpg",
+   "title": "Casurina Beach.jpg",
+   "desc": "Casurina beach view, Karai Nagar, Jaffna, Sri Lanka"
+  },
+  {
+   "file": "casuarina-beach-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Madhu waran",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Casuarina_beach_Sri_Lanka.jpg",
+   "title": "Casuarina beach Sri Lanka.jpg",
+   "desc": "Casuarina beach Sri Lanka"
+  },
+  {
+   "file": "casuarina-beach-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Indi Samarajiva",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Casuarina_Beach.jpg",
+   "title": "Casuarina Beach.jpg",
+   "desc": "lighthouse in distance"
+  }
+ ],
+ "koggala-beach": [
+  {
+   "file": "koggala-beach-1",
+   "w": 1280,
+   "h": 855,
+   "credit": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fishermen_practicing_traditional_stilt_fishing_near_Galle,_southern_Sri_Lanka,_20260207_1420_9467.jpg",
+   "title": "Fishermen practicing traditional stilt fishing near Galle, southern Sri Lanka, 20260207 1420 9467.jpg",
+   "desc": "Fishermen practicing traditional stilt fishing in Koggala near Galle, southern Sri Lanka"
+  },
+  {
+   "file": "koggala-beach-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Astronomyinertia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Koggala.JPG",
+   "title": "Koggala.JPG",
+   "desc": "Near Koggala beach."
+  },
+  {
+   "file": "koggala-beach-3",
+   "w": 1280,
+   "h": 855,
+   "credit": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fishermen_practicing_traditional_stilt_fishing_near_Galle,_southern_Sri_Lanka,_20260207_1419_9448.jpg",
+   "title": "Fishermen practicing traditional stilt fishing near Galle, southern Sri Lanka, 20260207 1419 9448.jpg",
+   "desc": "Fishermen practicing traditional stilt fishing in Koggala near Galle, southern Sri Lanka"
+  }
+ ],
+ "anuradhapura": [
+  {
+   "file": "anuradhapura-1",
+   "w": 1280,
+   "h": 706,
+   "credit": "Nicolas Chadeville",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Abhayagiri_Dagoba_in_Anuradhapura,_Sri_Lanka.jpg",
+   "title": "Abhayagiri Dagoba in Anuradhapura, Sri Lanka.jpg",
+   "desc": "Abhayagiri Vihāra was a major monastery site of Mahayana, Theravada and Vajrayana Buddhism, located in Anuradhapura, Sri Lanka. It is one of the most extensive "
+  },
+  {
+   "file": "anuradhapura-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Exploreslk",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Thuparamaya_Stupa_and_Stone_Pillars.jpg",
+   "title": "Thuparamaya Stupa and Stone Pillars.jpg",
+   "desc": "The stone pillars around the stupa was the structural support for a dome that covered the stupa."
+  },
+  {
+   "file": "anuradhapura-3",
+   "w": 1280,
+   "h": 720,
+   "credit": "Nicolas Chadeville",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuttam_Pokuna_ponds_in_the_ancient_city_of_Anuradhapura,_Sri_Lanka.jpg",
+   "title": "Kuttam Pokuna ponds in the ancient city of Anuradhapura, Sri Lanka.jpg",
+   "desc": "One of the Kuttam Pokuna ponds, two of best specimens of bathing tanks or pools in ancient Sri Lanka"
+  }
+ ],
+ "polonnaruwa": [
+  {
+   "file": "polonnaruwa-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Polonnaruwa_01.jpg",
+   "title": "Polonnaruwa 01.jpg",
+   "desc": "Royal Palace, Polonnawura, Sri Lanka"
+  },
+  {
+   "file": "polonnaruwa-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Mlechanteur",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Polonnaruwa.jpg",
+   "title": "Polonnaruwa.jpg",
+   "desc": "Polonnaruwa Sri Lanka"
+  },
+  {
+   "file": "polonnaruwa-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ancient_City_of_Polonnaruwa,_Sri_Lanka_(3).jpg",
+   "title": "Ancient City of Polonnaruwa, Sri Lanka (3).jpg",
+   "desc": "Ancient City of Polonnaruwa, Sri Lanka"
+  }
+ ],
+ "dambulla-cave-temple": [
+  {
+   "file": "dambulla-cave-temple-1",
+   "w": 1280,
+   "h": 857,
+   "credit": "Philip Nalangan",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dambulla_Cave_1.jpg",
+   "title": "Dambulla Cave 1.jpg",
+   "desc": "Dambulla is the largest and best-preserved cave temple complex in Sri Lanka"
+  },
+  {
+   "file": "dambulla-cave-temple-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "3point1four1",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sleeping_Buddha_SLDCT2019_AS.jpg",
+   "title": "Sleeping Buddha SLDCT2019 AS.jpg",
+   "desc": "Sleeping Buddha statue inside cave 5"
+  },
+  {
+   "file": "dambulla-cave-temple-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Rod Waddington",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dambulla_Cave.jpg",
+   "title": "Dambulla Cave.jpg",
+   "desc": "Sri Lanka"
+  }
+ ],
+ "temple-of-the-tooth": [
+  {
+   "file": "temple-of-the-tooth-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "McKay Savage from Chennai, India",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_-_029_-_Kandy_Temple_of_the_Tooth.jpg",
+   "title": "Sri Lanka - 029 - Kandy Temple of the Tooth.jpg",
+   "desc": "The Temple of the Tooth in Kandy. This temple is one of the most holy sites in Sri Lanka reputed to contain an actual tooth of the Buddha on his 2nd visit to th"
+  },
+  {
+   "file": "temple-of-the-tooth-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "MediaJet",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Patthirippua_At_Sri_Dalada_Maligawa_Kandy_Srilanka.jpg",
+   "title": "Patthirippua At Sri Dalada Maligawa Kandy Srilanka.jpg",
+   "desc": "Patthirippua at Sri Dalada Maligawa Kandy,Sri Lanka"
+  },
+  {
+   "file": "temple-of-the-tooth-3",
+   "w": 1280,
+   "h": 857,
+   "credit": "Simon Frost",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Buddha_Statue,_Temple_of_the_Tooth_Relic,_Kandy,_Sri_Lanka.jpg",
+   "title": "Buddha Statue, Temple of the Tooth Relic, Kandy, Sri Lanka.jpg",
+   "desc": ""
+  }
+ ],
+ "galle-fort": [
+  {
+   "file": "galle-fort-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rovin Shanila",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Galle_Fort.jpg",
+   "title": "Galle Fort.jpg",
+   "desc": "This is the Galle Fort"
+  },
+  {
+   "file": "galle-fort-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fort_galle_2017-10-28_(3).jpg",
+   "title": "Fort galle 2017-10-28 (3).jpg",
+   "desc": "Galle Fort"
+  },
+  {
+   "file": "galle-fort-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Anja Leidel",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Galle_seaside.jpg",
+   "title": "Galle seaside.jpg",
+   "desc": "View across grass-clad walls to the sea. Galle, Sri Lanka."
+  }
+ ],
+ "mihintale": [
+  {
+   "file": "mihintale-1",
+   "w": 1280,
+   "h": 720,
+   "credit": "Dennis Sylvester Hurd",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mihintale_Rock.jpg",
+   "title": "Mihintale Rock.jpg",
+   "desc": "Missaka Pawwa in Mihintale, where the Arahath Mahinda landed. This is also known as Aradhana Gala."
+  },
+  {
+   "file": "mihintale-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Sampath s at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mihintale_Mahaseya.jpg",
+   "title": "Mihintale Mahaseya.jpg",
+   "desc": "Contributed by author"
+  },
+  {
+   "file": "mihintale-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Lospiettos",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MIHINTALE_5.JPG",
+   "title": "MIHINTALE 5.JPG",
+   "desc": "MIHINTALE"
+  }
+ ],
+ "ritigala": [
+  {
+   "file": "ritigala-1",
+   "w": 1280,
+   "h": 720,
+   "credit": "Wanni",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_resting_place_in_Ritigala.jpg",
+   "title": "A resting place in Ritigala.jpg",
+   "desc": "A resting place in Ritigala, Sri Lanka"
+  },
+  {
+   "file": "ritigala-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Cherubino",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ritigala_mountain_range_01.JPG",
+   "title": "Ritigala mountain range 01.JPG",
+   "desc": "Ritigala mountain range"
+  },
+  {
+   "file": "ritigala-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Kamilmkm",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Paddy_field_and_Ritigala_Mountain.jpg",
+   "title": "Paddy field and Ritigala Mountain.jpg",
+   "desc": "Paddy field and Ritigala Mountain from Nikawewa lake"
+  }
+ ],
+ "yapahuwa": [
+  {
+   "file": "yapahuwa-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Asiriu",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Yapahuwa_Fortress,_Sri_Lanka.JPG",
+   "title": "Yapahuwa Fortress, Sri Lanka.JPG",
+   "desc": "Yapahuwa Fortress, Sri Lanka"
+  },
+  {
+   "file": "yapahuwa-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Yapahuwa_(14).jpg",
+   "title": "Yapahuwa (14).jpg",
+   "desc": "Forteresse de Yapahuwa (Sri Lanka)"
+  },
+  {
+   "file": "yapahuwa-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Chindemaya at English Wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Yapahuwa_rock_top_1_cdm.jpg",
+   "title": "Yapahuwa rock top 1 cdm.jpg",
+   "desc": "View from Yapahuwa rock top"
+  }
+ ],
+ "mulkirigala": [
+  {
+   "file": "mulkirigala-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Dan arndt",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mulkirigala_Rock_Temple_-_D.jpg",
+   "title": "Mulkirigala Rock Temple - D.jpg",
+   "desc": "Raja Maha Vihara terrace at Mulkirigala Rock Temple"
+  },
+  {
+   "file": "mulkirigala-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "L Manju",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mulkirigala_temple_5.jpg",
+   "title": "Mulkirigala temple 5.jpg",
+   "desc": "Paintings at Mulkirigala temple"
+  },
+  {
+   "file": "mulkirigala-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "L Manju",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mulkirigala_Museum_1.jpg",
+   "title": "Mulkirigala Museum 1.jpg",
+   "desc": "Mulkirigala Museum at Mulkirigala vihara"
+  }
+ ],
+ "jaffna-fort": [
+  {
+   "file": "jaffna-fort-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jaffna_Fort_(2).jpg",
+   "title": "Jaffna Fort (2).jpg",
+   "desc": "Jaffna Fort, Sri Lanka."
+  },
+  {
+   "file": "jaffna-fort-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jaffna_Fort_(1).jpg",
+   "title": "Jaffna Fort (1).jpg",
+   "desc": "Jaffna Fort, Sri Lanka."
+  },
+  {
+   "file": "jaffna-fort-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jaffna_Fort_(3).jpg",
+   "title": "Jaffna Fort (3).jpg",
+   "desc": "Jaffna Fort, Sri Lanka."
+  }
+ ],
+ "nallur-kandaswamy-temple": [
+  {
+   "file": "nallur-kandaswamy-temple-1",
+   "w": 1024,
+   "h": 768,
+   "credit": "David Stanley from Nanaimo, Canada",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nallur_Kandaswamy_Kovil_(44292459955).jpg",
+   "title": "Nallur Kandaswamy Kovil (44292459955).jpg",
+   "desc": "Nallur Kandaswamy Kovil (1734) at Jaffna is one of the largest Hindu temples in Sri Lanka. Men are required to remove their shirts prior to entry."
+  },
+  {
+   "file": "nallur-kandaswamy-temple-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "உமாபதி",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NallurKandaswamyKovilGopuram.jpg",
+   "title": "NallurKandaswamyKovilGopuram.jpg",
+   "desc": "This media file was uploaded as a part of the TamilWiki Media Contest."
+  },
+  {
+   "file": "nallur-kandaswamy-temple-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Eleleleven from Bielefeld, Deutschland",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nallur-Kandaswamy-Tempel_(25467481736).jpg",
+   "title": "Nallur-Kandaswamy-Tempel (25467481736).jpg",
+   "desc": "in Jaffna auf Sri Lanka"
+  }
+ ],
+ "kelaniya-temple": [
+  {
+   "file": "kelaniya-temple-1",
+   "w": 1280,
+   "h": 850,
+   "credit": "Jorge Láscar from Australia",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kelaniya_Temple_(Kelaniya_Raja_Maha_Vihara)_(5440490106).jpg",
+   "title": "Kelaniya Temple (Kelaniya Raja Maha Vihara) (5440490106).jpg",
+   "desc": "The Kelaniya Raja Maha Vihara or Kelaniya Temple is a Buddhist temple in Kelaniya, Sri Lanka, seven miles from Colombo. The Chief Incumbent (Chief Priest) is Ko"
+  },
+  {
+   "file": "kelaniya-temple-2",
+   "w": 1280,
+   "h": 850,
+   "credit": "Jorge Láscar from Australia",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kelaniya_Temple_(Kelaniya_Raja_Maha_Vihara)_(5440496760).jpg",
+   "title": "Kelaniya Temple (Kelaniya Raja Maha Vihara) (5440496760).jpg",
+   "desc": "The Kelaniya Raja Maha Vihara or Kelaniya Temple is a Buddhist temple in Kelaniya, Sri Lanka, seven miles from Colombo. The Chief Incumbent (Chief Priest) is Ko"
+  },
+  {
+   "file": "kelaniya-temple-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Michael Gunther",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kelaniya_003.jpg",
+   "title": "Kelaniya 003.jpg",
+   "desc": "Many Buddhist temples in Sri Lanka contain a Bo tree, symbolizing the Buddha's enlightenment, within their sacred enclosures; Kelaniya is no exception."
+  }
+ ],
+ "ruwanwelisaya": [
+  {
+   "file": "ruwanwelisaya-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "AKS.9955",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_side_view.jpg",
+   "title": "Ruwanwelisaya side view.jpg",
+   "desc": "Ruwanwelisaya side view with boundary walls featuring elephant head sculptures."
+  },
+  {
+   "file": "ruwanwelisaya-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "AKS.9955",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_front_view.jpg",
+   "title": "Ruwanwelisaya front view.jpg",
+   "desc": "Ruwanwelisaya front view."
+  },
+  {
+   "file": "ruwanwelisaya-3",
+   "w": 1280,
+   "h": 829,
+   "credit": "AKS.9955",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_boundary_wall.jpg",
+   "title": "Ruwanwelisaya boundary wall.jpg",
+   "desc": "Ruwanwelisaya boundary walls featuring elephant head sculptures."
+  }
+ ],
+ "jetavanaramaya": [
+  {
+   "file": "jetavanaramaya-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Wimukthi Bandara",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jetavanaramaya_Stupa_profile.jpg",
+   "title": "Jetavanaramaya Stupa profile.jpg",
+   "desc": "Jetavanaramaya Stupa as seen from the east side"
+  },
+  {
+   "file": "jetavanaramaya-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "The original uploader was Ranabolt at English Wikipedia.",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jetavanaramaya.JPG",
+   "title": "Jetavanaramaya.JPG",
+   "desc": "Isura Ranatunga 2004. Jetawana Stupa is situated in Anuradhapura, Sri Lanka. Jetavanaramaya"
+  },
+  {
+   "file": "jetavanaramaya-3",
+   "w": 1280,
+   "h": 856,
+   "credit": "Nipuna Gamage",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jetavanaramaya_-_Anuradhapura.jpg",
+   "title": "Jetavanaramaya - Anuradhapura.jpg",
+   "desc": "The Jetavanaramaya is a stupa, or Buddhist reliquary monument, located in the ruins of Jetavana monastery in the world heritage city of Anuradhapura, Sri Lanka."
+  }
+ ],
+ "isurumuniya": [
+  {
+   "file": "isurumuniya-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Abhaya77 at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ISURUMUNIYA_ROCK_TEMPLE.JPG",
+   "title": "ISURUMUNIYA ROCK TEMPLE.JPG",
+   "desc": "Isurumuniya Rock Temple, Anuradhapura, Sri Lanka"
+  },
+  {
+   "file": "isurumuniya-2",
+   "w": 1280,
+   "h": 851,
+   "credit": "PIERRE ANDRE LECLERCQ",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Isurumuniya_Rock_Temple_(1).jpg",
+   "title": "Isurumuniya Rock Temple (1).jpg",
+   "desc": "Temple d'Isurumuniya à Anurâdhapura, au Sri Lanka."
+  },
+  {
+   "file": "isurumuniya-3",
+   "w": 1280,
+   "h": 641,
+   "credit": "Pierre André Leclercq",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Isurumuniya_Rock_Temple_Reclining_Buddha_2015-1(1).jpg",
+   "title": "Isurumuniya Rock Temple Reclining Buddha 2015-1(1).jpg",
+   "desc": "Reclining Buddha and his desciples at Isurumuniya a Buddhist temple situated in Anuradhapura, Sri Lanka. It was built by King Devanampiya Tissa (307 BC to 267 B"
+  }
+ ],
+ "gal-vihara": [
+  {
+   "file": "gal-vihara-1",
+   "w": 1280,
+   "h": 833,
+   "credit": "Jerzy Strzelecki",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gal_Vihara-_Reclining_image(js).jpg",
+   "title": "Gal Vihara- Reclining image(js).jpg",
+   "desc": "Gal Vihara, Sri Lanka, Reclining Buddha"
+  },
+  {
+   "file": "gal-vihara-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gal_Viharaya_02.jpg",
+   "title": "Gal Viharaya 02.jpg",
+   "desc": "Seated Buddha, Gal Viharaya, Polonnawura, Sri Lanka"
+  },
+  {
+   "file": "gal-vihara-3",
+   "w": 1280,
+   "h": 841,
+   "credit": "Philip Nalangan",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gal_Vihara_Polonnaruwa_1.jpg",
+   "title": "Gal Vihara Polonnaruwa 1.jpg",
+   "desc": "Gal Vihara is a rock temple constructed in the 12th century. The main feature of the shrine is the four images of the Buddha, which were carved into a large gra"
+  }
+ ],
+ "lankatilaka-temple": [
+  {
+   "file": "lankatilaka-temple-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "BluesyPete",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lankathilaka_Vhihara_-_Le_temple.JPG",
+   "title": "Lankathilaka Vhihara - Le temple.JPG",
+   "desc": "Lanakathilaka Vihara est un temple bouddhiste et hindouiste curieusement érigé sur un dôme rocheux à 10 km de Kandy - Sri Lanka"
+  },
+  {
+   "file": "lankatilaka-temple-2",
+   "w": 1280,
+   "h": 851,
+   "credit": "Pierre André Leclercq",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lankatilaka_Temple_(5).JPG",
+   "title": "Lankatilaka Temple (5).JPG",
+   "desc": "Statue of seated Siddhartha Gautama in Lankatilaka Viharaya"
+  },
+  {
+   "file": "lankatilaka-temple-3",
+   "w": 1280,
+   "h": 851,
+   "credit": "PIERRE ANDRE LECLERCQ",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lankatilaka_Temple_(2).JPG",
+   "title": "Lankatilaka Temple (2).JPG",
+   "desc": "Le temple Lankathilaka Viharaya à Kandy Sri Lanka.- Asie du Sud"
+  }
+ ],
+ "gadaladeniya-temple": [
+  {
+   "file": "gadaladeniya-temple-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Cherubino",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gadaladeniya_Viharaya_02.JPG",
+   "title": "Gadaladeniya Viharaya 02.JPG",
+   "desc": "Gadaladeniya Viharaya"
+  },
+  {
+   "file": "gadaladeniya-temple-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "PIERRE ANDRE LECLERCQ",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gadaladeniya_Temple,_Pilimatalawa_(2).JPG",
+   "title": "Gadaladeniya Temple, Pilimatalawa (2).JPG",
+   "desc": "Gadaladeniya Rajamaha Viharaya à Kandy Sri Lanka.- Asie du Sud"
+  },
+  {
+   "file": "gadaladeniya-temple-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Dinushan w77",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gadaladeniya_Vihara_Lord_Buddha_Statue.jpg",
+   "title": "Gadaladeniya Vihara Lord Buddha Statue.jpg",
+   "desc": "This Photo was captured in Gadaladeniya Vihara temple in Kandy Sri Lanka"
+  }
+ ],
+ "aukana-buddha": [
+  {
+   "file": "aukana-buddha-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Plpm2021",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:20230116_Avukana_Buddha_Statue_(1).jpg",
+   "title": "20230116 Avukana Buddha Statue (1).jpg",
+   "desc": "Avukana Buddha Statue photographed on 16 January 2023"
+  },
+  {
+   "file": "aukana-buddha-2",
+   "w": 1024,
+   "h": 768,
+   "credit": "Mahesh Kularatne from Piliyandala, Sri Lanka",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aukana_Buddha.jpg",
+   "title": "Aukana Buddha.jpg",
+   "desc": "Aukana Buddha Statue"
+  },
+  {
+   "file": "aukana-buddha-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Cherubino",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Avukana_Buddha_Statue_12.JPG",
+   "title": "Avukana Buddha Statue 12.JPG",
+   "desc": "Avukana Buddha Statue"
+  }
+ ],
+ "dondra-head-lighthouse": [
+  {
+   "file": "dondra-head-lighthouse-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "vivali",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D0%B0%D1%80%D0%B0._%D0%9C%D0%B0%D1%8F%D0%BA._-_panoramio.jpg",
+   "title": "Матара. Маяк. - panoramio.jpg",
+   "desc": "Матара. Маяк."
+  },
+  {
+   "file": "dondra-head-lighthouse-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Charaka Ranasinghe",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dondra_Head_lighthouse.jpg",
+   "title": "Dondra Head lighthouse.jpg",
+   "desc": "Lighthouse at Dondra Head (Devundara Thuduwa) – the southernmost point of Sri Lanka"
+  },
+  {
+   "file": "dondra-head-lighthouse-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Steffen Schmitz (more photos)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Devinuwara,_Dondra_Head_Lighthouse,_2025-08_CN-02.jpg",
+   "title": "Devinuwara, Dondra Head Lighthouse, 2025-08 CN-02.jpg",
+   "desc": "Dondra Head Lighthouse in Devinuwara (Dondra), Sri Lanka"
+  }
+ ],
+ "nuwara-eliya": [
+  {
+   "file": "nuwara-eliya-1",
+   "w": 1280,
+   "h": 851,
+   "credit": "žába",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nuwara_Eliya,_Sri_Lanka_-_panoramio_(10).jpg",
+   "title": "Nuwara Eliya, Sri Lanka - panoramio (10).jpg",
+   "desc": "Nuwara Eliya, Sri Lanka"
+  },
+  {
+   "file": "nuwara-eliya-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Abdul malik77",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NuwaraEliya_from_top.jpg",
+   "title": "NuwaraEliya from top.jpg",
+   "desc": "It's the view of NuwaraEliya from top of the mountain"
+  },
+  {
+   "file": "nuwara-eliya-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Department of Foreign Affairs and Trade",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tea_Estates_in_Nuwara_Eliya,_Sri_Lanka._(10728283805).jpg",
+   "title": "Tea Estates in Nuwara Eliya, Sri Lanka. (10728283805).jpg",
+   "desc": "Tea Estates in Nuwara Eliya, Sri Lanka."
+  }
+ ],
+ "hatton": [
+  {
+   "file": "hatton-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hatton_railway_station_(Sri_Lanka).jpg",
+   "title": "Hatton railway station (Sri Lanka).jpg",
+   "desc": "Hatton railway station (Sri Lanka)"
+  },
+  {
+   "file": "hatton-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hatton_sri_lanka_2017-10-22_(2).jpg",
+   "title": "Hatton sri lanka 2017-10-22 (2).jpg",
+   "desc": "Hatton in Sri Lanka"
+  },
+  {
+   "file": "hatton-3",
+   "w": 1280,
+   "h": 719,
+   "credit": "Z thomas",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bahnhof_hatton_2017-10-21_-_3.jpg",
+   "title": "Bahnhof hatton 2017-10-21 - 3.jpg",
+   "desc": "Personwaggon im Bahnhof Hatton, Sri Lanka"
+  }
+ ],
+ "bandarawela": [
+  {
+   "file": "bandarawela-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Adam Jones from Kelowna, BC, Canada",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Countryside_around_Bandarawela_-_Hill_Country_-_Sri_Lanka_(14141957703).jpg",
+   "title": "Countryside around Bandarawela - Hill Country - Sri Lanka (14141957703).jpg",
+   "desc": "Countryside around Bandarawela - Hill Country - Sri Lanka"
+  },
+  {
+   "file": "bandarawela-2",
+   "w": 1280,
+   "h": 718,
+   "credit": "Kavindalb",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bandarawela,_Porawagala.jpg",
+   "title": "Bandarawela, Porawagala.jpg",
+   "desc": "Porawagala is most suitable place to observe Bandarawela, Sri lanka."
+  },
+  {
+   "file": "bandarawela-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "calflier001",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BANDARAWELA_STATION_SRI_LANKA_JUNE_2011.jpg",
+   "title": "BANDARAWELA STATION SRI LANKA JUNE 2011.jpg",
+   "desc": "BANDARAWELA STATION SRI LANKA JUNE 2011"
+  }
+ ],
+ "talawakele": [
+  {
+   "file": "talawakele-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Najath nazar",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tea_plantation_talawakele.jpg",
+   "title": "Tea plantation talawakele.jpg",
+   "desc": "A tea estate photograph was taken on road to nuwara eliya"
+  },
+  {
+   "file": "talawakele-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Luboš Holič",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nuwara_Eliya,_Sri_Lanka_-_panoramio_(5).jpg",
+   "title": "Nuwara Eliya, Sri Lanka - panoramio (5).jpg",
+   "desc": "Nuwara Eliya, Sri Lanka"
+  },
+  {
+   "file": "talawakele-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UpperKotmaleDam-Srilanka-April2011-1.jpg",
+   "title": "UpperKotmaleDam-Srilanka-April2011-1.jpg",
+   "desc": "The Upper Kotmale Dam in Talawakele, Sri Lanka."
+  }
+ ],
+ "pedro-tea-estate": [
+  {
+   "file": "pedro-tea-estate-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Keshani Kaveesha",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_log.jpg",
+   "title": "A log.jpg",
+   "desc": "A log surrounded by the Pedro Tea Estate."
+  }
+ ],
+ "damro-labookellie": [
+  {
+   "file": "damro-labookellie-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mackwoods_Labookellie_tea_plantations_(1).jpg",
+   "title": "Mackwoods Labookellie tea plantations (1).jpg",
+   "desc": "Plantations de thé sur le domaine Mackwoods Labookellie (Nuwara Eliya, Sri Lanka)"
+  },
+  {
+   "file": "damro-labookellie-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mackwoods_Labookellie_Tea_Centre_(1).jpg",
+   "title": "Mackwoods Labookellie Tea Centre (1).jpg",
+   "desc": "Sri Lanka, Nuwara Eliya : Mackwoods Labookellie Tea Centre"
+  },
+  {
+   "file": "damro-labookellie-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mackwoods_Labookellie_Tea_Centre_(12).jpg",
+   "title": "Mackwoods Labookellie Tea Centre (12).jpg",
+   "desc": "Sri Lanka, Nuwara Eliya : Mackwoods Labookellie Tea Centre"
+  }
+ ],
+ "bluefield-tea-gardens": [
+  {
+   "file": "bluefield-tea-gardens-1",
+   "w": 1280,
+   "h": 852,
+   "credit": "Dan arndt",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bluefields_Tea_04.jpg",
+   "title": "Bluefields Tea 04.jpg",
+   "desc": "Blue Fields Tea Factory, Mount Harrow, Ramboda, Nuwara Eliya"
+  },
+  {
+   "file": "bluefield-tea-gardens-2",
+   "w": 1280,
+   "h": 852,
+   "credit": "Dan arndt",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bluefields_Tea_03.jpg",
+   "title": "Bluefields Tea 03.jpg",
+   "desc": "Blue Fields Tea Factory, Mount Harrow, Ramboda, Nuwara Eliya"
+  },
+  {
+   "file": "bluefield-tea-gardens-3",
+   "w": 1280,
+   "h": 852,
+   "credit": "Dan arndt",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Field_Teach_Factory_(interior)_05.jpg",
+   "title": "Blue Field Teach Factory (interior) 05.jpg",
+   "desc": "Interior of Blue Field Tea Factory, Ramboda, Nuwara Eliya"
+  }
+ ],
+ "gregory-lake": [
+  {
+   "file": "gregory-lake-1",
+   "w": 1280,
+   "h": 859,
+   "credit": "NIRMAL99430",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gregory_lake_-_Nuwara_Eliya.jpg",
+   "title": "Gregory lake - Nuwara Eliya.jpg",
+   "desc": "Reflection and beauty"
+  },
+  {
+   "file": "gregory-lake-2",
+   "w": 1280,
+   "h": 852,
+   "credit": "Dan arndt",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_Gregory_1.jpg",
+   "title": "Lake Gregory 1.jpg",
+   "desc": "The waters edge at Lake Gregory in Nuwara Eliya, Sri Lanka"
+  },
+  {
+   "file": "gregory-lake-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Lahiru Ruhunage",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Evening_at_Gregory_Lake.jpg",
+   "title": "Evening at Gregory Lake.jpg",
+   "desc": "Evening at Gregory Lake in Nuwaraeliya"
+  }
+ ],
+ "castlereagh-reservoir": [
+  {
+   "file": "castlereagh-reservoir-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "gruffler",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CastlereighReservoir-SriLanka-1.jpg",
+   "title": "CastlereighReservoir-SriLanka-1.jpg",
+   "desc": "The Castlereigh Reservoir, Sri Lanka."
+  },
+  {
+   "file": "castlereagh-reservoir-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_2018-03-24_-_Castlereigh_Reservoir_(1).jpg",
+   "title": "UG-LK Photowalk - 2018-03-24 - Castlereigh Reservoir (1).jpg",
+   "desc": "This photo was taken as part of a photo project by Wikimedia Community User Group Sri Lanka, covering current/future hydroelectric dams (and its surroundings) i"
+  },
+  {
+   "file": "castlereagh-reservoir-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_2018-03-24_-_Castlereigh_Dam_(2).jpg",
+   "title": "UG-LK Photowalk - 2018-03-24 - Castlereigh Dam (2).jpg",
+   "desc": "This photo was taken as part of a photo project by Wikimedia Community User Group Sri Lanka, covering current/future hydroelectric dams (and its surroundings) i"
+  }
+ ],
+ "st-clairs-tea-estate": [
+  {
+   "file": "st-clairs-tea-estate-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Venushka Fonseka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Castle_tea.jpg",
+   "title": "Castle tea.jpg",
+   "desc": "Located in thalawakale along side the road and can be visited. A vast choice of tea packets can be purchased as well"
+  }
+ ],
+ "ambewela": [
+  {
+   "file": "ambewela-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "A-wiki-guest-user",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ambewela_farm_(Cattle).jpg",
+   "title": "Ambewela farm (Cattle).jpg",
+   "desc": "Ambewela farm (Cattle)"
+  },
+  {
+   "file": "ambewela-2",
+   "w": 1280,
+   "h": 851,
+   "credit": "A-wiki-guest-user",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ambewela_farm_(New_Zealand_Farm).jpg",
+   "title": "Ambewela farm (New Zealand Farm).jpg",
+   "desc": "Ambewela farm (New Zealand Farm)"
+  },
+  {
+   "file": "ambewela-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Wijja",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ambewela_Nuwara_Eliya_Sri_Lanka_by_NWA.jpg",
+   "title": "Ambewela Nuwara Eliya Sri Lanka by NWA.jpg",
+   "desc": "This is Ambewela Windmills and surrounding area located in Nuwara Eliya District, Sri Lanka."
+  }
+ ],
+ "pattipola": [
+  {
+   "file": "pattipola-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Samantha Weerasinghe",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pattipola_railway_station_2017.jpg",
+   "title": "Pattipola railway station 2017.jpg",
+   "desc": "Pattipola railway station on the Sri Lanka Main Line in December 2017, part of the Rail Pa collection by Samantha Weerasinghe"
+  },
+  {
+   "file": "pattipola-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Cherubino",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pattipola_railway_station_05.JPG",
+   "title": "Pattipola railway station 05.JPG",
+   "desc": "Pattipola railway station"
+  },
+  {
+   "file": "pattipola-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Venushka Fonseka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pattipola_summit_point.jpg",
+   "title": "Pattipola summit point.jpg",
+   "desc": "Srilanka's highest railway point"
+  }
+ ],
+ "kitulgala": [
+  {
+   "file": "kitulgala-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:KitulgalaRafting-March2013-02.JPG",
+   "title": "KitulgalaRafting-March2013-02.JPG",
+   "desc": "Rafting atKitulgala, Sri Lanka."
+  },
+  {
+   "file": "kitulgala-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:KitulgalaRafting-March2013-01.JPG",
+   "title": "KitulgalaRafting-March2013-01.JPG",
+   "desc": "Rafting atKitulgala, Sri Lanka."
+  },
+  {
+   "file": "kitulgala-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Pol van den Scheetek…",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ferry_at_Kithulgala_Rest_House_2012_-_panoramio_(1).jpg",
+   "title": "Ferry at Kithulgala Rest House 2012 - panoramio (1).jpg",
+   "desc": "Ferry at Kithulgala Rest House 2012"
+  }
+ ],
+ "trincomalee": [
+  {
+   "file": "trincomalee-1",
+   "w": 1280,
+   "h": 852,
+   "credit": "Kondephy",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bay_of_Trincomalee.jpg",
+   "title": "Bay of Trincomalee.jpg",
+   "desc": "Bay of Trincomalee"
+  },
+  {
+   "file": "trincomalee-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Adam Jones",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trincomalee_War_Cemetery_10.jpg",
+   "title": "Trincomalee War Cemetery 10.jpg",
+   "desc": "Trincomalee War Cemetery - Uppuveli - Near Trincomalee - Sri Lanka"
+  },
+  {
+   "file": "trincomalee-3",
+   "w": 1280,
+   "h": 795,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ravana%27s_Cleft.JPG",
+   "title": "Ravana's Cleft.JPG",
+   "desc": "Ravana's Cleft or Lovers' Leap in Koneswaram temple, Trincomalee. Seen from sea (East)"
+  }
+ ],
+ "flying-ravana": [],
+ "bolgoda-lake": [
+  {
+   "file": "bolgoda-lake-1",
+   "w": 1280,
+   "h": 846,
+   "credit": "Sahan.kulathunge",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BOLGODA.jpg",
+   "title": "BOLGODA.jpg",
+   "desc": "sunset at Bolgoda lake Sri Lanka"
+  },
+  {
+   "file": "bolgoda-lake-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Dharshankandiah",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolgoda_Lake_(Sri_Lanka).jpg",
+   "title": "Bolgoda Lake (Sri Lanka).jpg",
+   "desc": "Boat in a lake"
+  },
+  {
+   "file": "bolgoda-lake-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Kaveen Weerarathna",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolgoda_Lake,_Sri_Lanka.jpg",
+   "title": "Bolgoda Lake, Sri Lanka.jpg",
+   "desc": "Bolgoda Lake is situated in the South West of Sri Lanka, 19 kilometres from Colombo. The lake consists of two major water bodies and covers 374 square kilometre"
+  }
+ ],
+ "koggala-lake": [
+  {
+   "file": "koggala-lake-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Richtr Jan",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_Koggala_mangroves.jpg",
+   "title": "Lake Koggala mangroves.jpg",
+   "desc": "Koggala Lagoon"
+  },
+  {
+   "file": "koggala-lake-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Richtr Jan",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_Koggala.jpg",
+   "title": "Lake Koggala.jpg",
+   "desc": "Koggala Lagoon"
+  },
+  {
+   "file": "koggala-lake-3",
+   "w": 864,
+   "h": 648,
+   "credit": "Gayandream",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kathaluwa_Bridge_Koggala.jpg",
+   "title": "Kathaluwa Bridge Koggala.jpg",
+   "desc": "Kathaluwa Bridge at Pol-oya outlet, Koggala Lagoon"
+  }
+ ],
+ "madu-river": [
+  {
+   "file": "madu-river-1",
+   "w": 960,
+   "h": 720,
+   "credit": "Kalaiarasy",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Madu_Ganga.jpg",
+   "title": "Madu_Ganga.jpg",
+   "desc": ""
+  },
+  {
+   "file": "madu-river-2",
+   "w": 960,
+   "h": 640,
+   "credit": "Knthabrew",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kothduwa_Island_in_Madu_Ganga.jpg",
+   "title": "Kothduwa_Island_in_Madu_Ganga.jpg",
+   "desc": ""
+  },
+  {
+   "file": "madu-river-3",
+   "w": 960,
+   "h": 720,
+   "credit": "Kalaiarasy",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maduganga_Mangrove.jpg",
+   "title": "Maduganga_Mangrove.jpg",
+   "desc": ""
+  }
+ ],
+ "delft-island": [
+  {
+   "file": "delft-island-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wild_horses_(Delft_Island).JPG",
+   "title": "Wild horses (Delft Island).JPG",
+   "desc": "Wild horses in Delft Island (Nedunthivu). They consider as wild ponies too"
+  },
+  {
+   "file": "delft-island-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Baobab_(Adansonia_digitata),_Neduntheevu.JPG",
+   "title": "Baobab (Adansonia digitata), Neduntheevu.JPG",
+   "desc": "Baobab (Adansonia digitata), native to East Africa. Arabian sailors introduced in Neduntheevu during the seventh century AD"
+  },
+  {
+   "file": "delft-island-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coral_walls_of_Neduntheevu.JPG",
+   "title": "Coral walls of Neduntheevu.JPG",
+   "desc": "Coral walls, commonly use in Neduntheevu"
+  }
+ ],
+ "nainativu": [
+  {
+   "file": "nainativu-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Dr.S.Rajivraja",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nainativu_Nagapooshani_Amman_Temple.jpg",
+   "title": "Nainativu Nagapooshani Amman Temple.jpg",
+   "desc": "Nainativu Nagapooshani Amman Temple"
+  },
+  {
+   "file": "nainativu-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ghostface Buddha",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nagapooshani_Amman_Temple.jpg",
+   "title": "Nagapooshani Amman Temple.jpg",
+   "desc": "Nagapooshani Amman Kovil, the Hindu temple on Nainativu island"
+  },
+  {
+   "file": "nainativu-3",
+   "w": 1280,
+   "h": 722,
+   "credit": "Indi Samarajiva",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nagadeepa_Boat.jpg",
+   "title": "Nagadeepa Boat.jpg",
+   "desc": "thing is packed like a slave ship"
+  }
+ ],
+ "mannar-island": [
+  {
+   "file": "mannar-island-1",
+   "w": 1024,
+   "h": 768,
+   "credit": "David Stanley from Nanaimo, Canada",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mannar_Island_Bridge_(44434886994).jpg",
+   "title": "Mannar Island Bridge (44434886994).jpg",
+   "desc": "A three-kilometer bridge and causeway links Mannar Island to mainland Sri Lanka."
+  },
+  {
+   "file": "mannar-island-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MannarIsland-January2012-01.JPG",
+   "title": "MannarIsland-January2012-01.JPG",
+   "desc": "Mannar Island, Mannar District, Sri Lanka."
+  },
+  {
+   "file": "mannar-island-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Gavin karunaratne",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Talaimannar_pier.jpg",
+   "title": "Talaimannar pier.jpg",
+   "desc": "Prior to the severe destructions by a cyclone in December 1964, it was the terminus of a ferry service to India across the very shallow Palk Bay. The ferry serv"
+  }
+ ],
+ "baththalangunduwa": [
+  {
+   "file": "baththalangunduwa-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Sandaruwan Herath",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PSX_20200304_002438.jpg",
+   "title": "PSX 20200304 002438.jpg",
+   "desc": "Baththalangunduwa beach sri lanka.."
+  },
+  {
+   "file": "baththalangunduwa-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Diwyanjalee Wanigasekara",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Baththalangunduwa_beach.jpg",
+   "title": "Baththalangunduwa beach.jpg",
+   "desc": "Sri Lanka is an island.. It has amazing beaches and sea around our island. It also called pearl of the indian ocean"
+  },
+  {
+   "file": "baththalangunduwa-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Lalith nawarathna1",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Evening_at_baththalangunduwa_island_kalpitiya.jpg",
+   "title": "Evening at baththalangunduwa island kalpitiya.jpg",
+   "desc": "Baththalngunduwa is the Only sand island in srilanka.this is the evening pink sky of the island"
+  }
+ ],
+ "taprobane-island": [
+  {
+   "file": "taprobane-island-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "calflier001",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TAPROBANE_ISLAND_NEAR_KOGGLA_SRI_LANKA_AT_SUNRISE_JAN2013_(8510160462).jpg",
+   "title": "TAPROBANE ISLAND NEAR KOGGLA SRI LANKA AT SUNRISE JAN2013 (8510160462).jpg",
+   "desc": "PRIVATE ISLAND WITH A BEAUTIFUL HOUSE BUILT ON IT."
+  },
+  {
+   "file": "taprobane-island-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "calflier001",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TAPROBANE_ISLAND_NEAR_KOGGLA_SRI_LANKA_JAN_2013_(8491428227).jpg",
+   "title": "TAPROBANE ISLAND NEAR KOGGLA SRI LANKA JAN 2013 (8491428227).jpg",
+   "desc": "PRIVATE ISLAND IN THE INDIAN OCEAN,WITH A BEAUTIFUL HOUSE BUILT ON IT,THE NEXT LANDMASS SOUTH FROM THIS POINT IS ANTARTICA !"
+  }
+ ],
+ "madol-duwa": [],
+ "sembuwatta-lake": [
+  {
+   "file": "sembuwatta-lake-1",
+   "w": 1280,
+   "h": 854,
+   "credit": "Sivanandhan Dishanthan",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sembuwatte_Lake,_Matale.jpg",
+   "title": "Sembuwatte Lake, Matale.jpg",
+   "desc": "Sembuwatte Lake located in Matale. It is one of the famous touristic spot in Matale."
+  },
+  {
+   "file": "sembuwatta-lake-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "THORpanda69",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sembuwatta_Lake_view.jpg",
+   "title": "Sembuwatta Lake view.jpg",
+   "desc": "Sembuwatta Lake, a private owned lake and a theme park(sort of) in the hill country with some spectacular views."
+  },
+  {
+   "file": "sembuwatta-lake-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Iamdjceylon",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sembuwatta_Lake_1.jpg",
+   "title": "Sembuwatta Lake 1.jpg",
+   "desc": "Sembuwatta Lake is a tourist attraction situated at Elkaduwa in the Matale District of Sri Lanka."
+  }
+ ],
+ "parakrama-samudraya": [
+  {
+   "file": "parakrama-samudraya-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Udeshika Jayapali",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Reflection_of_the_sky_in_Parakrama_Samudraya.jpg",
+   "title": "Reflection of the sky in Parakrama Samudraya.jpg",
+   "desc": "Reflection of the sky in Prarakrama Samudraya"
+  },
+  {
+   "file": "parakrama-samudraya-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Naveendridesilva",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Parakrama_Samudra.jpg",
+   "title": "Parakrama Samudra.jpg",
+   "desc": "Parakrama Samudra too is such a construction built in Polonnaruwa by King Parakramabahu the first who ruled there from 1153 AD to 1153 AD."
+  },
+  {
+   "file": "parakrama-samudraya-3",
+   "w": 1280,
+   "h": 724,
+   "credit": "Sam777biz",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Evening_at_parakrama_samudraya.jpg",
+   "title": "Evening at parakrama samudraya.jpg",
+   "desc": "Sunset at polonnaruwa ( Parakrama samudraya)"
+  }
+ ],
+ "kala-wewa": [
+  {
+   "file": "kala-wewa-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Pjohoofanasterix",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kala_Wewa.jpg",
+   "title": "Kala Wewa.jpg",
+   "desc": "This is a resevoir named 'Kala weva' in Sri Lanka built by King Dhatusena in 307 BC."
+  },
+  {
+   "file": "kala-wewa-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Nuwaiza Naseem",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kala_wewa_tank.jpg",
+   "title": "Kala wewa tank.jpg",
+   "desc": "Kala Wewa, built by the King Datusena in 460 A.D, is a twin reservoir complex which has a capacity of 123 million cubic meters. This reservoir complex has facil"
+  },
+  {
+   "file": "kala-wewa-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "HutchND",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kala_Wewa_Sri_Lanka.jpg",
+   "title": "Kala Wewa Sri Lanka.jpg",
+   "desc": "Kalawewa reservoir morning."
+  }
+ ],
+ "tissa-wewa": [
+  {
+   "file": "tissa-wewa-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Michael Gunther",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissa_Wewa,_Anuradhapura_088.jpg",
+   "title": "Tissa Wewa, Anuradhapura 088.jpg",
+   "desc": "The constructed nature of the reservoir is obvious at this point on the eastern shore, that is contained within a raised embankment and protected by a breakwate"
+  },
+  {
+   "file": "tissa-wewa-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Udeshika Jayapali",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Thisa_lake_and_Ruwanwelisaya.jpg",
+   "title": "Thisa lake and Ruwanwelisaya.jpg",
+   "desc": "\"Wewai dagabai, gamai pansalai\" which indicates the lake and stupa"
+  },
+  {
+   "file": "tissa-wewa-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Michael Gunther",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissa_Wewa,_Anuradhapura_089.jpg",
+   "title": "Tissa Wewa, Anuradhapura 089.jpg",
+   "desc": "The extensive \"lake\" in this photograph is actually a man-made reservoir, built by and named after King Devanampiya Tissa - \"Lake Tissa,\" as we would call it."
+  }
+ ],
+ "kandalama-lake": [
+  {
+   "file": "kandalama-lake-1",
+   "w": 1280,
+   "h": 850,
+   "credit": "Shakir Jamaldeen",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kandalama_Lake_in_Dambulla_DSC496.jpg",
+   "title": "Kandalama Lake in Dambulla DSC496.jpg",
+   "desc": "This is a solitary tree at the bank of the Kandalama Lake beside the famous eco-hotel, Kandalama Hotel in Dambulla, Sri Lanka"
+  },
+  {
+   "file": "kandalama-lake-2",
+   "w": 1280,
+   "h": 859,
+   "credit": "Gihan Jayaweera",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kandalama_Reservoir_in_dry_season.jpg",
+   "title": "Kandalama Reservoir in dry season.jpg",
+   "desc": "Kandalama Reservoir in dry season"
+  },
+  {
+   "file": "kandalama-lake-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:KandalamaReservoir-June2008-2.jpg",
+   "title": "KandalamaReservoir-June2008-2.jpg",
+   "desc": "The Kandalama Reservoir, as seen from Heritance Kandalama, Sri Lanka."
+  }
+ ],
+ "negombo-lagoon": [
+  {
+   "file": "negombo-lagoon-1",
+   "w": 1280,
+   "h": 851,
+   "credit": "Steffen Schmitz (more photos)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Negombo,_Lagoon,_2025-08_CN-07.jpg",
+   "title": "Negombo, Lagoon, 2025-08 CN-07.jpg",
+   "desc": "Fishing boats in the Negombo Lagoon, Sri Lanka, view from the Kothalawala Bridge"
+  },
+  {
+   "file": "negombo-lagoon-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Steffen Schmitz (more photos)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Negombo,_Lagoon,_2025-08_CN-03.jpg",
+   "title": "Negombo, Lagoon, 2025-08 CN-03.jpg",
+   "desc": "Negombo Lagoon, Sri Lanka, view from Pitipana Bridge"
+  },
+  {
+   "file": "negombo-lagoon-3",
+   "w": 1280,
+   "h": 720,
+   "credit": "Achim Ebenau",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Negombo_Lagoon_natural_harbour.jpg",
+   "title": "Negombo Lagoon natural harbour.jpg",
+   "desc": "Bootsfahrt durch die Lagune bei Negombo."
+  }
+ ],
+ "puttalam-lagoon": [
+  {
+   "file": "puttalam-lagoon-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "anjana.sudam",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boats_at_Puttalama_-_panoramio.jpg",
+   "title": "Boats at Puttalama - panoramio.jpg",
+   "desc": "Boats at Puttalama"
+  },
+  {
+   "file": "puttalam-lagoon-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "anjana.sudam",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Travelling_on_Fishing_Boats_-_panoramio.jpg",
+   "title": "Travelling on Fishing Boats - panoramio.jpg",
+   "desc": "Travelling on Fishing Boats"
+  },
+  {
+   "file": "puttalam-lagoon-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PuttalamLagoon01.JPG",
+   "title": "PuttalamLagoon01.JPG",
+   "desc": "Low tide at the Puttalam Lagoon."
+  }
+ ],
+ "batticaloa-lagoon": [
+  {
+   "file": "batticaloa-lagoon-1",
+   "w": 1280,
+   "h": 859,
+   "credit": "Anton Croos",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Batticaloa_lagoon,_fishing_boats.jpg",
+   "title": "Batticaloa lagoon, fishing boats.jpg",
+   "desc": "This media file was uploaded as a part of the TamilWiki Media Contest."
+  },
+  {
+   "file": "batticaloa-lagoon-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Anton Croos",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Batticaloa_lagoon,_sunset.jpg",
+   "title": "Batticaloa lagoon, sunset.jpg",
+   "desc": "This media file was uploaded as a part of the TamilWiki Media Contest."
+  },
+  {
+   "file": "batticaloa-lagoon-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Anton Croos",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kallady_Bridge_Batticaloa.jpg",
+   "title": "Kallady Bridge Batticaloa.jpg",
+   "desc": "Kallady Bridge: It is one of the longest bridges of Sri Lanka. The bridge was built in 1924 during the time of Sir William Henry Manning - Governor of British C"
+  }
+ ],
+ "diyasaru-park": [
+  {
+   "file": "diyasaru-park-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Randikachat",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diyasaru.jpg",
+   "title": "Diyasaru.jpg",
+   "desc": "Diyasaru park is a wetland park situated in the garden capital of Sri Lanka"
+  },
+  {
+   "file": "diyasaru-park-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Malitha Daminda",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue-tailed_Bee-eater_at_Diyasaru_Park,_Sri_Lanka_IMG_0215a.jpg",
+   "title": "Blue-tailed Bee-eater at Diyasaru Park, Sri Lanka IMG 0215a.jpg",
+   "desc": "A Blue-tailed Bee-eater waiting at Diyasaru Park for its meal"
+  }
+ ],
+ "peradeniya-botanical-gardens": [
+  {
+   "file": "peradeniya-botanical-gardens-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Botanical_Garden_of_Peradeniya_03.jpg",
+   "title": "Botanical Garden of Peradeniya 03.jpg",
+   "desc": "Botanical Garden of Peradeniya, Sri Lanka"
+  },
+  {
+   "file": "peradeniya-botanical-gardens-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Royal Botanic Gardens, Peradeniya",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Conservatory_near_the_Palmyra_palm_avenue.jpg",
+   "title": "Conservatory near the Palmyra palm avenue.jpg",
+   "desc": "Conservatory near the Palmyra palm avenue"
+  },
+  {
+   "file": "peradeniya-botanical-gardens-3",
+   "w": 1280,
+   "h": 848,
+   "credit": "Royal Botanic Gardens, Peradeniya",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:At_the_Main_Gate.jpg",
+   "title": "At the Main Gate.jpg",
+   "desc": "At the Main Gate"
+  }
+ ],
+ "hakgala-botanical-garden": [
+  {
+   "file": "hakgala-botanical-garden-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Yercaud-elango",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hakgala_botanical_garden-2-nuwara_eliya-Sri_Lanka.jpg",
+   "title": "Hakgala botanical garden-2-nuwara eliya-Sri Lanka.jpg",
+   "desc": "Hakgala Botanical Garden,Sri Lanka."
+  },
+  {
+   "file": "hakgala-botanical-garden-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Yercaud-elango",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hakgala_botanical_garden-7-nuwara_eliya-Sri_Lanka.jpg",
+   "title": "Hakgala botanical garden-7-nuwara eliya-Sri Lanka.jpg",
+   "desc": "கக்கலை தாவரவியல் பூங்கா,இலங்கை."
+  },
+  {
+   "file": "hakgala-botanical-garden-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Yercaud-elango",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hakgala_botanical_garden-1-nuwara_eliya-Sri_Lanka.jpg",
+   "title": "Hakgala botanical garden-1-nuwara eliya-Sri Lanka.jpg",
+   "desc": "கக்கலை தாவரவியல் பூங்கா,இலங்கை."
+  }
+ ],
+ "seethawaka-botanical-garden": [
+  {
+   "file": "seethawaka-botanical-garden-1",
+   "w": 1280,
+   "h": 720,
+   "credit": "Varuna Harshana",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Seethawaka_Botanical_Garden,_July_2016.jpg",
+   "title": "Seethawaka Botanical Garden, July 2016.jpg",
+   "desc": "Seethawaka Botanical Garden of Sri Lanka, July 2016"
+  },
+  {
+   "file": "seethawaka-botanical-garden-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Madhawa Dunuwila",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Seethawaka_Wet_Zone_Botanical_Garden,_Sri_Lanka.jpg",
+   "title": "Seethawaka Wet Zone Botanical Garden, Sri Lanka.jpg",
+   "desc": "Seethawaka Botanical Garden, or Seethawaka Wet Zone Botanic Garden is a botanical garden located in Sri Lanka which mainly serves as a research area and a conse"
+  },
+  {
+   "file": "seethawaka-botanical-garden-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Nisal Senanayaka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Seethawaka_Botanical_Garden_view.jpg",
+   "title": "Seethawaka Botanical Garden view.jpg",
+   "desc": "Seethawaka Botanical Garden, or Seethawaka Wet Zone Botanic Garden is a botanical garden located in Sri Lanka which mainly serves as a research area and a conse"
+  }
+ ],
+ "brief-garden": [],
+ "lunuganga": [
+  {
+   "file": "lunuganga-1",
+   "w": 1280,
+   "h": 720,
+   "credit": "Eco2004",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lunuganga_-_Bungalow_Back.jpg",
+   "title": "Lunuganga - Bungalow Back.jpg",
+   "desc": "A picture of the backside of the main Bungalow of Lunuganga, the Country house of Sri Lankan architect Geoffrey Bawa"
+  },
+  {
+   "file": "lunuganga-2",
+   "w": 1280,
+   "h": 720,
+   "credit": "Eco2004",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lunuganga_-_Cinnamon_Hill.jpg",
+   "title": "Lunuganga - Cinnamon Hill.jpg",
+   "desc": "The final resting place of Sri Lankan architect Geoffrey Bawa on Cinnamon Hill at his country estate of Lunuganga"
+  },
+  {
+   "file": "lunuganga-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Labeet",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lunuganga,_Bentota,_Sri_Lanka..JPG",
+   "title": "Lunuganga, Bentota, Sri Lanka..JPG",
+   "desc": "From the Sri Lankan architect Geoffrey Bawa's house and garden Lunuganga in Bentota, Sri Lanka"
+  }
+ ],
+ "victoria-park-nuwara-eliya": [
+  {
+   "file": "victoria-park-nuwara-eliya-1",
+   "w": 1280,
+   "h": 849,
+   "credit": "Alexey Komarov",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Victoria_park,_Nuwara_Eliya_-_panoramio.jpg",
+   "title": "Victoria park, Nuwara Eliya - panoramio.jpg",
+   "desc": "Victoria park, Nuwara Eliya"
+  },
+  {
+   "file": "victoria-park-nuwara-eliya-2",
+   "w": 1280,
+   "h": 811,
+   "credit": "Sandunruki at English Wikipedia",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Victoria_Park,_by_Sandunruki.jpg",
+   "title": "Victoria Park, by Sandunruki.jpg",
+   "desc": "Victoria Park in Nuwara Eliya"
+  },
+  {
+   "file": "victoria-park-nuwara-eliya-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Mayurakrish",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Victoria_park_3.jpg",
+   "title": "Victoria park 3.jpg",
+   "desc": "this picture was taken from Nuwareliya Victoria park. 2015 I've shoot this image"
+  }
+ ],
+ "viharamahadevi-park": [
+  {
+   "file": "viharamahadevi-park-1",
+   "w": 1280,
+   "h": 852,
+   "credit": "Kondephy",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Viharamahadevi_Park_incl._Town_Hall.jpg",
+   "title": "Viharamahadevi Park incl. Town Hall.jpg",
+   "desc": "Viharamahadevi Park (view towards Town Hall)"
+  },
+  {
+   "file": "viharamahadevi-park-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rehman Abubakr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_Viharamahadevi_Park_-_2017-03-09_(1).jpg",
+   "title": "UG-LK Photowalk - Viharamahadevi Park - 2017-03-09 (1).jpg",
+   "desc": "Photo of a Buddhist statue at Viharamahadevi Park taken during a photowalk by User:Rehman and User:Azeez as part of the Wikimedia Community User Group Sri Lanka"
+  },
+  {
+   "file": "viharamahadevi-park-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Honeplus",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Viharamahadevi_Park.jpg",
+   "title": "Viharamahadevi Park.jpg",
+   "desc": "Viharamahadevi Park, Colombo, Sri Lanka"
+  }
+ ],
+ "pinnawala-elephant-orphanage": [
+  {
+   "file": "pinnawala-elephant-orphanage-1",
+   "w": 1280,
+   "h": 840,
+   "credit": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pinnawala_01.jpg",
+   "title": "Pinnawala 01.jpg",
+   "desc": "Elephant orphanage at Pinnawala, Sri Lanka"
+  },
+  {
+   "file": "pinnawala-elephant-orphanage-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Sahan177",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pinnawala_elephant_orphanage_with_tusker.jpg",
+   "title": "Pinnawala elephant orphanage with tusker.jpg",
+   "desc": "Pinnawala elephant orphanage"
+  },
+  {
+   "file": "pinnawala-elephant-orphanage-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "McKay Savage from Chennai, India",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elephant_orphanage_near_Kandy,_Sri_Lanka.jpg",
+   "title": "Elephant orphanage near Kandy, Sri Lanka.jpg",
+   "desc": "The beautiful elephants at the Elephant Orphanage near Kandy for their daily swim and drinking session. I am not a particular wildlife person, but I could watch"
+  }
+ ],
+ "millennium-elephant-foundation": [
+  {
+   "file": "millennium-elephant-foundation-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Minilenami",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elephant_Sri_Lanka.jpg",
+   "title": "Elephant Sri Lanka.jpg",
+   "desc": "Feeding time. Asian Elephant at the Millennium Elephant Foundation, Sri Lanka_2025"
+  }
+ ],
+ "elephant-transit-home": [
+  {
+   "file": "elephant-transit-home-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Udawalawe_Elephant_Transit_Home_2017-10-27_(4).jpg",
+   "title": "Udawalawe Elephant Transit Home 2017-10-27 (4).jpg",
+   "desc": "Sri-Lanka-Elefanten im Udawalawe Elephant Transit Home"
+  },
+  {
+   "file": "elephant-transit-home-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Udawalawe_Elephant_Transit_Home_2017-10-27_(28).jpg",
+   "title": "Udawalawe Elephant Transit Home 2017-10-27 (28).jpg",
+   "desc": "Sri-Lanka-Elefanten im Udawalawe Elephant Transit Home"
+  },
+  {
+   "file": "elephant-transit-home-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Z thomas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Udawalawe_Elephant_Transit_Home_2017-10-27_(10).jpg",
+   "title": "Udawalawe Elephant Transit Home 2017-10-27 (10).jpg",
+   "desc": "Sri-Lanka-Elefanten im Udawalawe Elephant Transit Home"
+  }
+ ],
+ "kosgoda-turtle": [
+  {
+   "file": "kosgoda-turtle-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Jerzy Strzelecki",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kosgoda_turtle_hatchery_01(js0.jpg",
+   "title": "Kosgoda turtle hatchery 01(js0.jpg",
+   "desc": "Wylęgarnia żółwi, Kosgoda"
+  },
+  {
+   "file": "kosgoda-turtle-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Antony Stanley from Gloucester, UK",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Turtle_Sanctuary,_Kosgoda_(9824634943).jpg",
+   "title": "Turtle Sanctuary, Kosgoda (9824634943).jpg",
+   "desc": "Victor Hasselblad Turtle Hatchery"
+  },
+  {
+   "file": "kosgoda-turtle-3",
+   "w": 1280,
+   "h": 840,
+   "credit": "Jerzy Strzelecki",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hawksbill-sea-turtle2(js).jpg",
+   "title": "Hawksbill-sea-turtle2(js).jpg",
+   "desc": "Hawksbill sea turtle, Kosgoda Turtle Hatchery, Sri Lanka"
+  }
+ ],
+ "jaffna": [
+  {
+   "file": "jaffna-1",
+   "w": 1280,
+   "h": 852,
+   "credit": "Anton Croos",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Public_Library,_Jaffna.JPG",
+   "title": "Public Library, Jaffna.JPG",
+   "desc": "யாழ்ப்பாணம் பொது நூலகம்"
+  },
+  {
+   "file": "jaffna-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "{{{1}}}",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St._James%27_Church,_Gurunagar.jpg",
+   "title": "St. James' Church, Gurunagar.jpg",
+   "desc": "St. James' church, Jaffna"
+  },
+  {
+   "file": "jaffna-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ghostface Buddha",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mosque_in_Jaffna.jpg",
+   "title": "Mosque in Jaffna.jpg",
+   "desc": "Mosque in a bombed-out part of Jaffna, Sri Lanka. Circa 2010."
+  }
+ ],
+ "keerimalai-springs": [
+  {
+   "file": "keerimalai-springs-1",
+   "w": 1280,
+   "h": 851,
+   "credit": "Anton Croos",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Keerimalai_Pond,_Jaffna.JPG",
+   "title": "Keerimalai Pond, Jaffna.JPG",
+   "desc": "கீரிமலை"
+  },
+  {
+   "file": "keerimalai-springs-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Yercaud-elango",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Keerimalai_beach-2-jaffna-Sri_Lanka.jpg",
+   "title": "Keerimalai beach-2-jaffna-Sri Lanka.jpg",
+   "desc": "கீரிமலை கடற்கரை. Beach close to Keerimalai Spring (behind the blue wall)."
+  },
+  {
+   "file": "keerimalai-springs-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Walidh97sm",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Keerimalai_Hot_springs_jaffna.jpg",
+   "title": "Keerimalai Hot springs jaffna.jpg",
+   "desc": "this a nice envirmnt plac to look and also u can see the beauyu of the sri lanka"
+  }
+ ],
+ "nagadeepa-temple": [
+  {
+   "file": "nagadeepa-temple-1",
+   "w": 1062,
+   "h": 860,
+   "credit": "derivative work: Taprobanus (talk) NainathivuNahaVihara.JPG: Regunathan Umapathy",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nainathivunakaviharai_2.jpg",
+   "title": "Nainathivunakaviharai 2.jpg",
+   "desc": "Screen shot Nainathivu Naha Vihara"
+  },
+  {
+   "file": "nagadeepa-temple-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Ghostface Buddha",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nagadipa_temple.jpg",
+   "title": "Nagadipa temple.jpg",
+   "desc": "Nagadipa Buddhist temple, Nainativu island"
+  }
+ ],
+ "point-pedro": [
+  {
+   "file": "point-pedro-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "NavaaneethaSarma MurugananthaSarma",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Point_Pedro_Beach.jpg",
+   "title": "Point Pedro Beach.jpg",
+   "desc": "This beach located in Pointpedro, Jaffna."
+  },
+  {
+   "file": "point-pedro-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Rattwrite",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Point_Pedro_Lighthouse.jpg",
+   "title": "Point Pedro Lighthouse.jpg",
+   "desc": "Photo was taken in Point Pedro, Jaffna, Sri Lanka"
+  },
+  {
+   "file": "point-pedro-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Paranikanth02",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Point_pedro.jpg",
+   "title": "Point pedro.jpg",
+   "desc": "Natural"
+  }
+ ],
+ "charty-beach": [
+  {
+   "file": "charty-beach-1",
+   "w": 1000,
+   "h": 667,
+   "credit": "Mahinthan So",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%9A%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF_%E0%AE%95%E0%AE%9F%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88.jpg",
+   "title": "சாட்டி கடற்கரை.jpg",
+   "desc": "Saddi Beach, Jaffna"
+  },
+  {
+   "file": "charty-beach-2",
+   "w": 1280,
+   "h": 851,
+   "credit": "Anton Croos",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Velanai_Beach.JPG",
+   "title": "Velanai Beach.JPG",
+   "desc": "வேலனை கடற்கரை (யாழ்ப்பாணம்)"
+  }
+ ],
+ "manalkadu-sand-dunes": [
+  {
+   "file": "manalkadu-sand-dunes-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Hardscarf",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Manalkadu_-_Saint_Anthony%27s_Church_(6).jpg",
+   "title": "Manalkadu - Saint Anthony's Church (6).jpg",
+   "desc": "De voormalige Sint-Anthonykerk in Manalkadu in Sri Lanka"
+  },
+  {
+   "file": "manalkadu-sand-dunes-2",
+   "w": 1280,
+   "h": 720,
+   "credit": "Hardscarf",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Manalkadu_-_Saint_Anthony%27s_Church_(2).jpg",
+   "title": "Manalkadu - Saint Anthony's Church (2).jpg",
+   "desc": "De voormalige Sint-Anthonykerk in Manalkadu in Sri Lanka"
+  },
+  {
+   "file": "manalkadu-sand-dunes-3",
+   "w": 1280,
+   "h": 720,
+   "credit": "Hardscarf",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Manalkadu_-_Saint_Anthony%27s_Church_(1).jpg",
+   "title": "Manalkadu - Saint Anthony's Church (1).jpg",
+   "desc": "De voormalige Sint-Anthonykerk in Manalkadu in Sri Lanka"
+  }
+ ],
+ "kankesanthurai-beach": [
+  {
+   "file": "kankesanthurai-beach-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Hiran66",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kankesanthurai_Beach.jpg",
+   "title": "Kankesanthurai Beach.jpg",
+   "desc": "Kankesanthurai Beach"
+  },
+  {
+   "file": "kankesanthurai-beach-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Sendaru Perera",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beaut_of_Jaffna_Beach.jpg",
+   "title": "Beaut of Jaffna Beach.jpg",
+   "desc": "The Kankesanthurai Beach or more popularly known as the KKS is one of the famous beaches of the northern province of the country of Sri Lanka. The beach is one "
+  }
+ ],
+ "adams-bridge": [
+  {
+   "file": "adams-bridge-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Charith Gunarathna from Kandy, Sri Lanka",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Adam%27s_Bridge_-_Mannar_-_Sri_Lanka_(28605256837).jpg",
+   "title": "Adam's Bridge - Mannar - Sri Lanka (28605256837).jpg",
+   "desc": "Adam's Bridge - Mannar - Sri Lanka"
+  },
+  {
+   "file": "adams-bridge-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Charith Gunarathna from Kandy, Sri Lanka",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Adam%27s_Bridge_-_Mannar_-_Sri_Lanka_(28606539637).jpg",
+   "title": "Adam's Bridge - Mannar - Sri Lanka (28606539637).jpg",
+   "desc": "Adam's Bridge - Mannar - Sri Lanka"
+  },
+  {
+   "file": "adams-bridge-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Charith Gunarathna from Kandy, Sri Lanka",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Adam%27s_Bridge_-_Mannar_-_Sri_Lanka_(42588066275).jpg",
+   "title": "Adam's Bridge - Mannar - Sri Lanka (42588066275).jpg",
+   "desc": "Adam's Bridge - Mannar - Sri Lanka"
+  }
+ ],
+ "talaimannar-lighthouse": [
+  {
+   "file": "talaimannar-lighthouse-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Adam Jones",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lighthouse,_Talaimannar.jpg",
+   "title": "Lighthouse, Talaimannar.jpg",
+   "desc": "Lighthouse Looking Out on Adam's Bridge - Talaimannar - Sri Lanka"
+  },
+  {
+   "file": "talaimannar-lighthouse-2",
+   "w": 1024,
+   "h": 768,
+   "credit": "David Stanley from Nanaimo, Canada",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Talaimannar_Lighthouse_(44447985264).jpg",
+   "title": "Talaimannar Lighthouse (44447985264).jpg",
+   "desc": "A bridge between Tamil Nadu, India, and Mannar Island, Sri Lanka, was proposed in 1894 but never built. A ferry and train service operated here from 1914 to 198"
+  },
+  {
+   "file": "talaimannar-lighthouse-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "ALHATHIR",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tali_Mannar_Pier_Light_House_-_panoramio.jpg",
+   "title": "Tali Mannar Pier Light House - panoramio.jpg",
+   "desc": "Tali Mannar Pier Light House"
+  }
+ ],
+ "pottuvil": [
+  {
+   "file": "pottuvil-1",
+   "w": 1280,
+   "h": 852,
+   "credit": "Shamli071",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fishing_in_pottuvil,_Sri_lanka.jpg",
+   "title": "Fishing in pottuvil, Sri lanka.jpg",
+   "desc": "fisherman trying to catch fish, at Pottuvil Sri Lanka"
+  },
+  {
+   "file": "pottuvil-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "Kalana Jayatilake",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whiskey_Point_2.jpg",
+   "title": "Whiskey Point 2.jpg",
+   "desc": "Whiskey Point in Arugam Bay, Sri Lanka is a popular surfing spot."
+  },
+  {
+   "file": "pottuvil-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Tharique",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pottuvil_beach.jpg",
+   "title": "Pottuvil beach.jpg",
+   "desc": "This media file was uploaded as a part of the TamilWiki Media Contest."
+  }
+ ],
+ "panama": [
+  {
+   "file": "panama-1",
+   "w": 1280,
+   "h": 810,
+   "credit": "Steffen Schmitz (more photos)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Panama,_Beach,_2025-07_CN-09.jpg",
+   "title": "Panama, Beach, 2025-07 CN-09.jpg",
+   "desc": "Panama Beach, Sri Lanka"
+  },
+  {
+   "file": "panama-2",
+   "w": 1280,
+   "h": 765,
+   "credit": "Steffen Schmitz (more photos)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Panama,_Beach,_2025-07_CN-06.jpg",
+   "title": "Panama, Beach, 2025-07 CN-06.jpg",
+   "desc": "Panama Beach, Sri Lanka"
+  },
+  {
+   "file": "panama-3",
+   "w": 1280,
+   "h": 783,
+   "credit": "Steffen Schmitz (more photos)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Panama,_Beach,_2025-07_CN-11.jpg",
+   "title": "Panama, Beach, 2025-07 CN-11.jpg",
+   "desc": "Dunes on the Panama Beach, Sri Lanka"
+  }
+ ],
+ "batticaloa": [
+  {
+   "file": "batticaloa-1",
+   "w": 1280,
+   "h": 860,
+   "credit": "Anton",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Batticaloa_Gate,_Batticaloa.JPG",
+   "title": "Batticaloa Gate, Batticaloa.JPG",
+   "desc": "Batticaloa Gate is monument, which was used as port to connect Puliyanthivu (island) with the mainland of Batticaloa, Sri Lanka."
+  },
+  {
+   "file": "batticaloa-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Anton Croos",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Batticaloa_view.jpg",
+   "title": "Batticaloa view.jpg",
+   "desc": "Part of Batticaloa town (Batticaloa lagoon too) seen from Portuguese Fort, Batticaloa, Sri Lanka"
+  },
+  {
+   "file": "batticaloa-3",
+   "w": 1280,
+   "h": 860,
+   "credit": "Luboš Holič",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Batticaloa,_Sri_Lanka_-_panoramio_(1).jpg",
+   "title": "Batticaloa, Sri Lanka - panoramio (1).jpg",
+   "desc": "Batticaloa, Sri Lanka"
+  }
+ ],
+ "fort-frederick": [
+  {
+   "file": "fort-frederick-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fort_Fredrick,_entrance.JPG",
+   "title": "Fort Fredrick, entrance.JPG",
+   "desc": "Fort Fredrick, entrance"
+  },
+  {
+   "file": "fort-frederick-2",
+   "w": 1280,
+   "h": 853,
+   "credit": "Utilisateur:Bel Adone",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fort_Fredrick05.jpg",
+   "title": "Fort Fredrick05.jpg",
+   "desc": "en:Fort Fredrick in en:Trincomalee, en:Sri Lanka"
+  },
+  {
+   "file": "fort-frederick-3",
+   "w": 1280,
+   "h": 853,
+   "credit": "Alexey Komarov",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tufted_gray_langurs_in_Fort_Frederick_in_Trincomalee.jpg",
+   "title": "Tufted gray langurs in Fort Frederick in Trincomalee.jpg",
+   "desc": "Tufted gray langurs in Fort Frederick in Trincomalee"
+  }
+ ],
+ "swami-rock": [
+  {
+   "file": "swami-rock-1",
+   "w": 1280,
+   "h": 853,
+   "credit": "Shamli071",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spiritual_16.jpg",
+   "title": "Spiritual 16.jpg",
+   "desc": "The Lord Koneswara, at Koneswara Temple, Trincomalee, Sri Lanka."
+  },
+  {
+   "file": "swami-rock-2",
+   "w": 1280,
+   "h": 860,
+   "credit": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ravana%27s_Cleft,_Trincomalee.JPG",
+   "title": "Ravana's Cleft, Trincomalee.JPG",
+   "desc": "Ravana's Cleft, Trincomalee. Seen from the Swami rock (West)."
+  },
+  {
+   "file": "swami-rock-3",
+   "w": 1131,
+   "h": 695,
+   "credit": "Ceylon Hunt",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Koneswaram_Temple_-_Sri_Lanka.jpg",
+   "title": "Koneswaram Temple - Sri Lanka.jpg",
+   "desc": "Koneswaram Temple is a Hindu temple located atop Swami Rock inside Fort Fredrick in Trincomalee, Sri Lanka, at a distance of 3 kilometers from Trincomalee Railw"
+  }
+ ],
+ "kuchchaveli": []
+}
