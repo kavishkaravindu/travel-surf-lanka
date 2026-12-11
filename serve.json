@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/travel-booking",
+      "destination": "http://localhost\\:4100/",
+      "type": 302
+    },
+    {
+      "source": "/travel-booking/**",
+      "destination": "http://localhost\\:4100/",
+      "type": 302
+    }
+  ]
+}

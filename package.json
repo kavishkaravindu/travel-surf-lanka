@@ -5,7 +5,8 @@
   "description": "Travel Surf Lanka static website",
   "scripts": {
     "start": "serve .",
-    "dev": "serve ."
+    "dev": "serve .",
+    "travel-booking": "npm --prefix ../backend start"
   },
   "devDependencies": {
     "serve": "^14.2.4",
