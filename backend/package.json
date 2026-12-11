@@ -1,0 +1,23 @@
+{
+  "name": "tsl-travel-booking-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Travel Surf Lanka travel booking backend: API on MongoDB for fixed packages, custom tours and daily vehicle hire. Also serves the customer booking site and the admin dashboard.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mammoth": "^1.9.0",
+    "mongodb": "^7.0.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.13",
+    "pdf-parse": "^2.4.5"
+  }
+}

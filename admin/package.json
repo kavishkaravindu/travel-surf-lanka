@@ -1,0 +1,11 @@
+{
+  "name": "tsl-travel-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Travel Surf Lanka travel admin dashboard. Static pages served by ../backend at /admin/.",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs --watch",
+    "start": "node dev.mjs"
+  }
+}
